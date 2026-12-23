@@ -115,10 +115,6 @@ Files marked as generated are overwritten on every build.
 
 Point any static host at `dist`. No build command is needed.
 
-## Rights
-
-Copyright Aditi Abhilash. The code is shared for viewing, and no license is granted to reuse the project content or images. Company and institution names belong to their owners. The Inter typeface is included under the [SIL Open Font License](dist/assets/fonts/OFL.txt).
-
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/aabhilash6/) | [GitHub](https://github.com/aditiabhilash)
