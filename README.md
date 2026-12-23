@@ -14,7 +14,7 @@ A personal portfolio covering product, engineering and research work, designed i
 | Robotic motion control | Georgia Tech | MATLAB, experimental validation |
 | Bloodworm eversion and soft robotics | Hu Lab | Kinematics, [published research](https://doi.org/10.1088/1748-3190/ae5e34) |
 | Product analytics | IDREEM Lab | Clustering, survey design |
-| Robotic manufacturing | Boeing MDC | Digital modeling, fixture design |
+| Robotic manufacturing | Boeing MRDC | Digital modeling, fixture design |
 | Systems modeling | ASDL / NASA AAM | SysML, systems engineering |
 
 Two further projects, signal and relay, are in progress.
