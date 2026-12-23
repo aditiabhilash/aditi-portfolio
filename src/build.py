@@ -11,7 +11,7 @@ cases={
 'motion-control':('robotic motion control','Georgia Tech · experimental analysis','03-motion-control-trace','Engineering'),
 'bloodworm-eversion':('bloodworm eversion & soft robotics','Hu Lab · biomechanics','01-bloodworm-eversion','Research'),
 'product-analytics':('product analytics','IDREEM Lab · design research','02-product-analytics','Research'),
-'robotic-manufacturing':('manufacturing','Boeing MDC · advanced manufacturing','03-robotic-manufacturing','Research'),
+'robotic-manufacturing':('manufacturing','Boeing MRDC · advanced manufacturing','03-robotic-manufacturing','Research'),
 'systems-modeling':('systems modeling','ASDL · NASA AAM research','04-systems-modeling','Research')}
 # Contact links are easily updated without changing the portfolio layout.
 contact_file=ROOT/'src/contact.json'
