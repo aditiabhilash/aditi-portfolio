@@ -1,0 +1,46 @@
+{
+ "992e034d7b1d3429d2a59ca3625d843ec84f3830": {
+  "still": "/assets/home/harvard-square.webp",
+  "loop": "/assets/home/harvard-square-loop.webp"
+ },
+ "070db94ee60215d6664104436927d3aa731bfc96": {
+  "still": "/assets/home/01-workcell-wireframe.webp",
+  "loop": "/assets/home/01-workcell-wireframe-loop.webp"
+ },
+ "50af119654e37902085ef21a07a326f7fbb570b5": {
+  "still": "/assets/home/02-autonomous-wireframe.webp",
+  "loop": "/assets/home/02-autonomous-wireframe-loop.webp"
+ },
+ "a83f2b36c1ed683d4eb3871b24c924c63110fe63": {
+  "still": "/assets/home/03-motion-control-trace.webp",
+  "loop": "/assets/home/03-motion-control-trace-loop.webp"
+ },
+ "08dcdb596aebc47ae5842c89c7026e7cae57ceba": {
+  "still": "/assets/home/05-emg-biofeedback.webp",
+  "loop": "/assets/home/05-emg-biofeedback-loop.webp"
+ },
+ "7432c752f681a84d071112b0408d22c99ce3a921": {
+  "still": "/assets/home/01-bloodworm-eversion.webp",
+  "loop": "/assets/home/01-bloodworm-eversion-loop.webp"
+ },
+ "d5b917e7df370a8fd518cd45dc3649ed38b524c5": {
+  "still": "/assets/home/02-product-analytics.webp",
+  "loop": "/assets/home/02-product-analytics-loop.webp"
+ },
+ "5d32a3b8ca2eaa77570918d7c1416d162a18b533": {
+  "still": "/assets/home/03-robotic-manufacturing.webp",
+  "loop": "/assets/home/03-robotic-manufacturing-loop.webp"
+ },
+ "2557bc4f49e91ed6b95a5d9c5200ce2484ceab9f": {
+  "still": "/assets/home/04-systems-modeling.webp",
+  "loop": "/assets/home/04-systems-modeling-loop.webp"
+ },
+ "1e2a2a5fcc06e5954b40d9d341c65e3c2d7f2446": {
+  "still": "/assets/home/signal.webp",
+  "loop": "/assets/home/signal-loop.webp"
+ },
+ "83b34c36889d2286d6f6efae6ac360fcac2d3706": {
+  "still": "/assets/home/relay.webp",
+  "loop": "/assets/home/relay-loop.webp"
+ }
+}

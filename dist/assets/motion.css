@@ -1,0 +1,88 @@
+/* Interaction layer, shared by the homepage and case studies. Layout and type live elsewhere.
+   html.motion is set only when scripts run and the visitor has not asked for reduced motion. */
+:root{--out:cubic-bezier(.16,1,.3,1);--both:cubic-bezier(.65,0,.35,1)}
+
+html:not(.ready){scroll-behavior:auto}
+
+/* Arrows: the glyph leaves in the direction it points and a second one follows it in. */
+.go{display:inline-block;font-style:normal;clip-path:inset(0 -.12em)}
+.go b{position:relative;display:inline-block;font-weight:inherit;--x:120%;--y:-120%}
+.go b::after{content:attr(data-a);position:absolute;left:calc(-1*var(--x));top:calc(-1*var(--y))}
+.go [data-a="↓"]{--x:0%;--y:110%}.go [data-a="↑"]{--x:0%;--y:-110%}.go [data-a="←"]{--x:-130%;--y:0%}
+.go [data-a="→"]{--x:130%;--y:0%}
+.scroll-arrow .go,.top-arrow .go{clip-path:inset(0 -.3em)}
+
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+.go b{transition:transform .5s var(--out)}
+a:hover>.go b,a:hover [data-n] .go b,a[data-n]:hover .go b{transform:translate(var(--x),var(--y))}
+}
+@media(hover:hover){
+/* Underlines draw in from the left. */
+a.project-card .card-caption>:first-child,.publication strong,.hero nav a>[data-n]{background:linear-gradient(currentColor,currentColor) 0 94%/0 max(1px,.055em) no-repeat;transition:background-size .5s var(--out),color .2s}
+a.project-card:hover .card-caption>:first-child,.publication:hover strong,.hero nav a:hover>[data-n]{background-size:100% max(1px,.055em)}
+.contact-row>[data-n]:not(.external){transition:translate .5s var(--out),color .2s}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.contact-row:hover>[data-n]:not(.external){translate:.12em 0}}
+a:active .media{opacity:.92}
+
+/* Reveals: headings and media wipe in once; reading text is never animated. */
+.motion .display,.motion .case-section:not(.case-intro) .case-heading{clip-path:inset(-5% -5% 100% -5%);translate:0 .16em;transition:clip-path .9s var(--out),translate .9s var(--out)}
+.motion .display.in,.motion .case-section .case-heading.in{clip-path:inset(-5% -5% -25% -5%);translate:none}
+/* A mask, not clip-path: a clipped card cannot be clicked until the wipe ends. */
+.motion .project-card .media{-webkit-mask:linear-gradient(#000 0 0) 0 0/100% 0 no-repeat;mask:linear-gradient(#000 0 0) 0 0/100% 0 no-repeat;transition:-webkit-mask-size .9s var(--out) var(--d,0s),mask-size .9s var(--out) var(--d,0s)}
+.motion .project-card.in .media{-webkit-mask-size:100% 100%;mask-size:100% 100%}
+.motion .project-card :is(.card-caption,.card-subtitle){opacity:0;transition:opacity .6s ease calc(var(--d,0s) + .2s)}
+.motion .project-card.in :is(.card-caption,.card-subtitle){opacity:1}
+.motion .rule{transform:scaleX(0);transform-origin:0 0;transition:transform 1s var(--both)}.motion .rule.in{transform:none}
+.motion .case-section:not(.case-intro) :is(.case-wrap>.node.row,.case-wrap>.case-photo){opacity:0;translate:0 14px;transition:opacity .6s ease,translate .8s var(--out)}
+.motion .case-section:not(.case-intro) :is(.case-wrap>.node.row,.case-wrap>.case-photo).in{opacity:1;translate:none}
+.motion .now{transition:none!important}
+
+/* Counting metrics hold their final width, so nothing around them moves. */
+.count{display:inline-grid;font-variant-numeric:tabular-nums}.count>*{grid-area:1/1}.count>:first-child{visibility:hidden}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Case studies: reading progress and section links. */
+.progress{position:fixed;z-index:20;inset:0 0 auto;height:2px;background:var(--olive);transform:scaleX(0);transform-origin:0 0;pointer-events:none;transition:background .3s}
+.progress.on-dark{background:var(--sage)}
+.ticks,.toc{display:none}
+.case-section{scroll-margin-top:0}
+@media(min-width:1100px){
+.ticks{position:fixed;z-index:19;right:14px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column}
+.ticks a{position:relative;display:flex;align-items:center;justify-content:flex-end;width:28px;height:20px;padding-right:4px;color:var(--olive)}
+.ticks a::after{content:"";width:8px;height:1.5px;background:currentColor;opacity:.55;transition:width .35s var(--out),opacity .2s}
+.ticks a.on-dark{color:var(--cream)}
+.ticks a:hover::after,.ticks a:focus-visible::after{width:14px;opacity:1}.ticks a[aria-current]::after{width:20px;opacity:1}
+.ticks span{position:absolute;right:32px;padding:5px 9px;background:var(--ink);color:var(--cream);font-size:13px;font-weight:600;line-height:1.2;letter-spacing:-.01em;white-space:nowrap;opacity:0;visibility:hidden;translate:4px 0;transition:opacity .2s,translate .35s var(--out),visibility .2s}
+.ticks a.on-dark span{background:var(--cream);color:var(--ink)}
+.ticks a:hover span,.ticks a:focus-visible span{opacity:1;visibility:visible;translate:none}
+.ticks a:focus-visible{outline-offset:-2px}
+}
+@media(max-width:1099.98px){
+.toc{position:fixed;z-index:19;right:16px;bottom:max(16px,env(safe-area-inset-bottom));display:block;font-size:14px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--cream);visibility:hidden;opacity:0;transition:opacity .25s,visibility .25s}
+.toc.shown{opacity:1;visibility:visible}
+.toc details{display:flex;flex-direction:column}
+.toc summary{list-style:none;cursor:pointer;min-width:64px;padding:13px 14px;margin-left:auto;width:max-content;text-align:center;background:var(--ink);line-height:18px;outline:1px solid #82966d66}
+.toc summary::-webkit-details-marker{display:none}
+.toc ol{position:absolute;right:0;bottom:calc(100% + 1px);list-style:none;margin:0;padding:8px 0;width:min(300px,calc(100vw - 32px));max-height:60vh;overflow:auto;background:var(--ink);outline:1px solid #82966d66}
+.toc li a{display:block;padding:11px 16px;line-height:1.25}.toc a[aria-current]{color:var(--accent)}
+.toc summary:focus-visible{outline:2px solid var(--accent)}
+}
+@media print{.progress,.ticks,.toc{display:none!important}}
+
+/* Page transitions: a case study rises over the homepage and is lowered away again.
+   Browsers without cross-page view transitions simply load the next page. */
+@media(prefers-reduced-motion:no-preference){
+@view-transition{navigation:auto}
+::view-transition{background:var(--ink)}
+::view-transition-group(root){animation-duration:.6s}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal;animation-duration:.6s;animation-timing-function:var(--both);animation-fill-mode:both}
+:root:active-view-transition-type(open)::view-transition-new(root){animation-name:vt-rise}
+:root:active-view-transition-type(open)::view-transition-old(root){animation-name:vt-under}
+:root:active-view-transition-type(close)::view-transition-old(root){animation-name:vt-lower;z-index:2}
+:root:active-view-transition-type(close)::view-transition-new(root){animation-name:vt-back}
+}
+@keyframes vt-rise{from{transform:translateY(100vh)}}
+@keyframes vt-under{to{transform:translateY(-12vh);opacity:.55}}
+@keyframes vt-lower{to{transform:translateY(100vh)}}
+@keyframes vt-back{from{transform:translateY(-12vh);opacity:.55}}

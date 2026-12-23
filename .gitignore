@@ -1,0 +1,14 @@
+# Secrets
+.env
+.env.*
+
+# Local files
+.DS_Store
+__pycache__/
+*.pyc
+*.tmp
+venv/
+.venv/
+.vscode/
+.idea/
+.claude/

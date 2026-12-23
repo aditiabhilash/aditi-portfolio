@@ -1,0 +1,17 @@
+{
+  "file": "APUPBDRzVc7cxyBy6jQLVU",
+  "frame": "10:150",
+  "sections": {"1:2": "top", "1:59": "product", "4:2": "engineering", "9:83": "research", "7:4": "about", "9:121": "contact"},
+  "cards": {
+    "4:6": "emg-biofeedback",
+    "4:37": "workcell-optimization",
+    "4:38": "autonomous-robot",
+    "4:39": "motion-control",
+    "9:88": "bloodworm-eversion",
+    "9:89": "product-analytics",
+    "9:90": "robotic-manufacturing",
+    "9:92": "systems-modeling",
+    "9:94": "emg-biofeedback"
+  },
+  "publication": "https://doi.org/10.1088/1748-3190/ae5e34"
+}

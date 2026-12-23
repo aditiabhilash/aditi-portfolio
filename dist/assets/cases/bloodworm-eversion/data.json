@@ -1,0 +1,6623 @@
+{
+ "type": "FRAME",
+ "name": "Hu Lab — Bloodworm kinematics / Research case study",
+ "width": 1440,
+ "height": 6636,
+ "x": 0,
+ "y": 0,
+ "children": [
+  {
+   "type": "FRAME",
+   "name": "Project header",
+   "width": 1440,
+   "height": 818,
+   "x": 0,
+   "y": 0,
+   "children": [
+    {
+     "type": "FRAME",
+     "name": "Page navigation",
+     "width": 1328,
+     "height": 32,
+     "x": 0,
+     "y": 0,
+     "children": [
+      {
+       "type": "TEXT",
+       "name": "Back link",
+       "width": 219,
+       "height": 32,
+       "x": 0,
+       "y": 0,
+       "children": [],
+       "characters": "← back to portfolio",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.34901960784313724,
+          "g": 0.4196078431372549,
+          "b": 0.27058823529411763
+         }
+        }
+       ],
+       "fontName": {
+        "family": "Inter",
+        "style": "Medium"
+       },
+       "fontSize": 24.0,
+       "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0.0
+       },
+       "lineHeight": {
+        "unit": "PERCENT",
+        "value": 135.0
+       },
+       "textAutoResize": "WIDTH_AND_HEIGHT"
+      },
+      {
+       "type": "TEXT",
+       "name": "Category",
+       "width": 314,
+       "height": 24,
+       "x": 0,
+       "y": 0,
+       "children": [],
+       "characters": "RESEARCH / DATA ANALYTICS",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.34901960784313724,
+          "g": 0.4196078431372549,
+          "b": 0.27058823529411763
+         }
+        }
+       ],
+       "fontName": {
+        "family": "Inter",
+        "style": "Medium"
+       },
+       "fontSize": 20.0,
+       "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 4.0
+       },
+       "lineHeight": {
+        "unit": "PERCENT",
+        "value": 120.0
+       },
+       "textAutoResize": "WIDTH_AND_HEIGHT"
+      }
+     ],
+     "characters": "",
+     "fills": [],
+     "layoutMode": "HORIZONTAL",
+     "primaryAxisSizingMode": "FIXED",
+     "counterAxisSizingMode": "AUTO",
+     "itemSpacing": 24.0,
+     "primaryAxisAlignItems": "SPACE_BETWEEN",
+     "counterAxisAlignItems": "MIN",
+     "clipsContent": false,
+     "paddingTop": 0.0,
+     "paddingRight": 0.0,
+     "paddingBottom": 0.0,
+     "paddingLeft": 0.0
+    },
+    {
+     "type": "RECTANGLE",
+     "name": "Divider",
+     "width": 1328,
+     "height": 1,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.7098039215686275,
+        "g": 0.7333333333333333,
+        "b": 0.6823529411764706
+       }
+      }
+     ]
+    },
+    {
+     "type": "TEXT",
+     "name": "Affiliation",
+     "width": 1328,
+     "height": 24,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "HU LAB  /  GEORGIA TECH",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.34901960784313724,
+        "g": 0.4196078431372549,
+        "b": 0.27058823529411763
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Medium"
+     },
+     "fontSize": 20.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 5.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 120.0
+     },
+     "textAutoResize": "HEIGHT"
+    },
+    {
+     "type": "TEXT",
+     "name": "Project title",
+     "width": 1328,
+     "height": 250,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "Bloodworm\neversion.",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.09019607843137255,
+        "g": 0.10196078431372549,
+        "b": 0.08235294117647059
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Black"
+     },
+     "fontSize": 128.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -6.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 98.0
+     },
+     "textAutoResize": "HEIGHT",
+     "segments": [
+      {
+       "end": 18,
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.09019607843137255,
+          "g": 0.10196078431372549,
+          "b": 0.08235294117647059
+         }
+        }
+       ],
+       "fontName": {
+        "family": "Inter",
+        "style": "Black"
+       },
+       "fontSize": 128.0,
+       "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -6.0
+       },
+       "lineHeight": {
+        "unit": "PERCENT",
+        "value": 98.0
+       }
+      },
+      {
+       "end": 19,
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.34901960784313724,
+          "g": 0.4196078431372549,
+          "b": 0.27058823529411763
+         }
+        }
+       ],
+       "fontName": {
+        "family": "Inter",
+        "style": "Black"
+       },
+       "fontSize": 128.0,
+       "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -6.0
+       },
+       "lineHeight": {
+        "unit": "PERCENT",
+        "value": 98.0
+       }
+      }
+     ]
+    },
+    {
+     "type": "TEXT",
+     "name": "Research summary",
+     "width": 1140,
+     "height": 104,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "turning biological motion into quantitative evidence through frame-by-frame kinematic analysis and data visualization.",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.09019607843137255,
+        "g": 0.10196078431372549,
+        "b": 0.08235294117647059
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Regular"
+     },
+     "fontSize": 36.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -1.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 145.0
+     },
+     "textAutoResize": "HEIGHT"
+    },
+    {
+     "type": "FRAME",
+     "name": "Project metadata",
+     "width": 1328,
+     "height": 97,
+     "x": 0,
+     "y": 0,
+     "children": [
+      {
+       "type": "FRAME",
+       "name": "ROLE",
+       "width": 421.33,
+       "height": 97,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "TEXT",
+         "name": "Metadata label",
+         "width": 421.33,
+         "height": 19,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "ROLE",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.34901960784313724,
+            "g": 0.4196078431372549,
+            "b": 0.27058823529411763
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Medium"
+         },
+         "fontSize": 16.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 5.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 120.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Metadata value",
+         "width": 421.33,
+         "height": 70,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "undergraduate researcher / co-author",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.09019607843137255,
+            "g": 0.10196078431372549,
+            "b": 0.08235294117647059
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Semi Bold"
+         },
+         "fontSize": 27.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -2.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 130.0
+         },
+         "textAutoResize": "HEIGHT"
+        }
+       ],
+       "characters": "",
+       "fills": [],
+       "layoutMode": "VERTICAL",
+       "primaryAxisSizingMode": "AUTO",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 8.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 0.0,
+       "paddingRight": 0.0,
+       "paddingBottom": 0.0,
+       "paddingLeft": 0.0
+      },
+      {
+       "type": "FRAME",
+       "name": "OWNERSHIP",
+       "width": 421.33,
+       "height": 62,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "TEXT",
+         "name": "Metadata label",
+         "width": 421.33,
+         "height": 19,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "OWNERSHIP",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.34901960784313724,
+            "g": 0.4196078431372549,
+            "b": 0.27058823529411763
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Medium"
+         },
+         "fontSize": 16.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 5.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 120.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Metadata value",
+         "width": 421.33,
+         "height": 35,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "kinematics analysis & graphs",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.09019607843137255,
+            "g": 0.10196078431372549,
+            "b": 0.08235294117647059
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Semi Bold"
+         },
+         "fontSize": 27.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -2.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 130.0
+         },
+         "textAutoResize": "HEIGHT"
+        }
+       ],
+       "characters": "",
+       "fills": [],
+       "layoutMode": "VERTICAL",
+       "primaryAxisSizingMode": "AUTO",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 8.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 0.0,
+       "paddingRight": 0.0,
+       "paddingBottom": 0.0,
+       "paddingLeft": 0.0
+      },
+      {
+       "type": "FRAME",
+       "name": "DOMAIN",
+       "width": 421.33,
+       "height": 97,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "TEXT",
+         "name": "Metadata label",
+         "width": 421.33,
+         "height": 19,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "DOMAIN",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.34901960784313724,
+            "g": 0.4196078431372549,
+            "b": 0.27058823529411763
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Medium"
+         },
+         "fontSize": 16.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 5.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 120.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Metadata value",
+         "width": 421.33,
+         "height": 70,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "biomechanics / bioinspired robotics",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.09019607843137255,
+            "g": 0.10196078431372549,
+            "b": 0.08235294117647059
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Semi Bold"
+         },
+         "fontSize": 27.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -2.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 130.0
+         },
+         "textAutoResize": "HEIGHT"
+        }
+       ],
+       "characters": "",
+       "fills": [],
+       "layoutMode": "VERTICAL",
+       "primaryAxisSizingMode": "AUTO",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 8.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 0.0,
+       "paddingRight": 0.0,
+       "paddingBottom": 0.0,
+       "paddingLeft": 0.0
+      }
+     ],
+     "characters": "",
+     "fills": [],
+     "layoutMode": "HORIZONTAL",
+     "primaryAxisSizingMode": "FIXED",
+     "counterAxisSizingMode": "AUTO",
+     "itemSpacing": 32.0,
+     "primaryAxisAlignItems": "MIN",
+     "counterAxisAlignItems": "MIN",
+     "clipsContent": false,
+     "paddingTop": 0.0,
+     "paddingRight": 0.0,
+     "paddingBottom": 0.0,
+     "paddingLeft": 0.0
+    },
+    {
+     "type": "TEXT",
+     "name": "Publication link",
+     "width": 1328,
+     "height": 30,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "Bioinspiration & Biomimetics  ·  Published 22 Oct 2026  ↗",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.34901960784313724,
+        "g": 0.4196078431372549,
+        "b": 0.27058823529411763
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Medium"
+     },
+     "fontSize": 22.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 135.0
+     },
+     "hyperlink": {
+      "type": "URL",
+      "value": "https://doi.org/10.1088/1748-3190/ae5e34"
+     },
+     "textAutoResize": "HEIGHT"
+    }
+   ],
+   "characters": "",
+   "fills": [
+    {
+     "type": "SOLID",
+     "color": {
+      "r": 0.9450980392156862,
+      "g": 0.9490196078431372,
+      "b": 0.9254901960784314
+     }
+    }
+   ],
+   "layoutMode": "VERTICAL",
+   "primaryAxisSizingMode": "AUTO",
+   "counterAxisSizingMode": "FIXED",
+   "itemSpacing": 28.0,
+   "primaryAxisAlignItems": "MIN",
+   "counterAxisAlignItems": "MIN",
+   "clipsContent": false,
+   "paddingTop": 56.0,
+   "paddingRight": 56.0,
+   "paddingBottom": 56.0,
+   "paddingLeft": 56.0
+  },
+  {
+   "type": "FRAME",
+   "name": "Research overview",
+   "width": 1440,
+   "height": 824,
+   "x": 0,
+   "y": 0,
+   "children": [
+    {
+     "type": "TEXT",
+     "name": "Section label",
+     "width": 1328,
+     "height": 19,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "01 / RESEARCH QUESTION",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.5098039215686274,
+        "g": 0.5882352941176471,
+        "b": 0.42745098039215684
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Medium"
+     },
+     "fontSize": 16.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 7.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 120.0
+     },
+     "textAutoResize": "HEIGHT"
+    },
+    {
+     "type": "TEXT",
+     "name": "Section heading",
+     "width": 1328,
+     "height": 90,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "Turning inside out.",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.9450980392156862,
+        "g": 0.9490196078431372,
+        "b": 0.9254901960784314
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Black"
+     },
+     "fontSize": 86.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -5.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 105.0
+     },
+     "textAutoResize": "HEIGHT",
+     "segments": [
+      {
+       "end": 18,
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.9450980392156862,
+          "g": 0.9490196078431372,
+          "b": 0.9254901960784314
+         }
+        }
+       ],
+       "fontName": {
+        "family": "Inter",
+        "style": "Black"
+       },
+       "fontSize": 86.0,
+       "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -5.0
+       },
+       "lineHeight": {
+        "unit": "PERCENT",
+        "value": 105.0
+       }
+      },
+      {
+       "end": 19,
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.5098039215686274,
+          "g": 0.5882352941176471,
+          "b": 0.42745098039215684
+         }
+        }
+       ],
+       "fontName": {
+        "family": "Inter",
+        "style": "Black"
+       },
+       "fontSize": 86.0,
+       "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -5.0
+       },
+       "lineHeight": {
+        "unit": "PERCENT",
+        "value": 105.0
+       }
+      }
+     ]
+    },
+    {
+     "type": "TEXT",
+     "name": "Context",
+     "width": 1328,
+     "height": 132,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "Bloodworms deploy an internal feeding organ by turning it outward. Understanding how this soft structure extends and retracts under resistance offers a biological reference for pressure-driven robotics.",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.9450980392156862,
+        "g": 0.9490196078431372,
+        "b": 0.9254901960784314
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Regular"
+     },
+     "fontSize": 30.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -1.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 145.0
+     },
+     "textAutoResize": "HEIGHT"
+    },
+    {
+     "type": "FRAME",
+     "name": "Study at a glance",
+     "width": 1328,
+     "height": 330,
+     "x": 0,
+     "y": 0,
+     "children": [
+      {
+       "type": "FRAME",
+       "name": "Worms in kinematics study",
+       "width": 408,
+       "height": 330,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "TEXT",
+         "name": "Value",
+         "width": 360,
+         "height": 82,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "12",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Black"
+         },
+         "fontSize": 78.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -5.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 105.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Metric label",
+         "width": 360,
+         "height": 34,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Worms in kinematics study",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Semi Bold"
+         },
+         "fontSize": 28.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -2.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 120.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Context",
+         "width": 360,
+         "height": 58,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "One filmed trial per worm: six in air and six in gelatin.",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.7098039215686275,
+            "g": 0.7333333333333333,
+            "b": 0.6823529411764706
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Regular"
+         },
+         "fontSize": 20.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 145.0
+         },
+         "textAutoResize": "HEIGHT"
+        }
+       ],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.20784313725490197,
+          "g": 0.24705882352941178,
+          "b": 0.16862745098039217
+         }
+        }
+       ],
+       "layoutMode": "VERTICAL",
+       "primaryAxisSizingMode": "FIXED",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 12.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 24.0,
+       "paddingRight": 24.0,
+       "paddingBottom": 24.0,
+       "paddingLeft": 24.0
+      },
+      {
+       "type": "FRAME",
+       "name": "Analysis sampling",
+       "width": 408,
+       "height": 330,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "TEXT",
+         "name": "Value",
+         "width": 360,
+         "height": 82,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "10 fps",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Black"
+         },
+         "fontSize": 78.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -5.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 105.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Metric label",
+         "width": 360,
+         "height": 34,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Analysis sampling",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Semi Bold"
+         },
+         "fontSize": 28.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -2.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 120.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Context",
+         "width": 360,
+         "height": 58,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Video sequences were processed at ten frames per second.",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.7098039215686275,
+            "g": 0.7333333333333333,
+            "b": 0.6823529411764706
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Regular"
+         },
+         "fontSize": 20.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 145.0
+         },
+         "textAutoResize": "HEIGHT"
+        }
+       ],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.20784313725490197,
+          "g": 0.24705882352941178,
+          "b": 0.16862745098039217
+         }
+        }
+       ],
+       "layoutMode": "VERTICAL",
+       "primaryAxisSizingMode": "FIXED",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 12.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 24.0,
+       "paddingRight": 24.0,
+       "paddingBottom": 24.0,
+       "paddingLeft": 24.0
+      },
+      {
+       "type": "FRAME",
+       "name": "Slower in gelatin",
+       "width": 408,
+       "height": 330,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "TEXT",
+         "name": "Value",
+         "width": 360,
+         "height": 82,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "~10×",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Black"
+         },
+         "fontSize": 78.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -5.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 105.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Metric label",
+         "width": 360,
+         "height": 34,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Slower in gelatin",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Semi Bold"
+         },
+         "fontSize": 28.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -2.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 120.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Context",
+         "width": 360,
+         "height": 58,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Relative to the fastest extension events measured in air.",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.7098039215686275,
+            "g": 0.7333333333333333,
+            "b": 0.6823529411764706
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Regular"
+         },
+         "fontSize": 20.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 145.0
+         },
+         "textAutoResize": "HEIGHT"
+        }
+       ],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.20784313725490197,
+          "g": 0.24705882352941178,
+          "b": 0.16862745098039217
+         }
+        }
+       ],
+       "layoutMode": "VERTICAL",
+       "primaryAxisSizingMode": "FIXED",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 12.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 24.0,
+       "paddingRight": 24.0,
+       "paddingBottom": 24.0,
+       "paddingLeft": 24.0
+      }
+     ],
+     "characters": "",
+     "fills": [],
+     "layoutMode": "HORIZONTAL",
+     "primaryAxisSizingMode": "FIXED",
+     "counterAxisSizingMode": "AUTO",
+     "itemSpacing": 52.0,
+     "primaryAxisAlignItems": "MIN",
+     "counterAxisAlignItems": "MIN",
+     "clipsContent": false,
+     "paddingTop": 0.0,
+     "paddingRight": 0.0,
+     "paddingBottom": 0.0,
+     "paddingLeft": 0.0
+    },
+    {
+     "type": "TEXT",
+     "name": "Verification / context note",
+     "width": 1328,
+     "height": 29,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "Source: Kim et al. (2026), sections 2.2 and 4.3. These are study-level measurements, not individual performance metrics.",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.7098039215686275,
+        "g": 0.7333333333333333,
+        "b": 0.6823529411764706
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Medium"
+     },
+     "fontSize": 20.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 145.0
+     },
+     "textAutoResize": "HEIGHT"
+    }
+   ],
+   "characters": "",
+   "fills": [
+    {
+     "type": "SOLID",
+     "color": {
+      "r": 0.09019607843137255,
+      "g": 0.10196078431372549,
+      "b": 0.08235294117647059
+     }
+    }
+   ],
+   "layoutMode": "VERTICAL",
+   "primaryAxisSizingMode": "AUTO",
+   "counterAxisSizingMode": "FIXED",
+   "itemSpacing": 28.0,
+   "primaryAxisAlignItems": "MIN",
+   "counterAxisAlignItems": "MIN",
+   "clipsContent": false,
+   "paddingTop": 56.0,
+   "paddingRight": 56.0,
+   "paddingBottom": 56.0,
+   "paddingLeft": 56.0
+  },
+  {
+   "type": "FRAME",
+   "name": "Research contribution",
+   "width": 1440,
+   "height": 1123,
+   "x": 0,
+   "y": 0,
+   "children": [
+    {
+     "type": "TEXT",
+     "name": "Section label",
+     "width": 1328,
+     "height": 19,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "02 / MY CONTRIBUTION",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.34901960784313724,
+        "g": 0.4196078431372549,
+        "b": 0.27058823529411763
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Medium"
+     },
+     "fontSize": 16.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 7.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 120.0
+     },
+     "textAutoResize": "HEIGHT"
+    },
+    {
+     "type": "TEXT",
+     "name": "Section heading",
+     "width": 1328,
+     "height": 90,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "From footage to findings.",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.09019607843137255,
+        "g": 0.10196078431372549,
+        "b": 0.08235294117647059
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Black"
+     },
+     "fontSize": 86.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -5.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 105.0
+     },
+     "textAutoResize": "HEIGHT",
+     "segments": [
+      {
+       "end": 24,
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.09019607843137255,
+          "g": 0.10196078431372549,
+          "b": 0.08235294117647059
+         }
+        }
+       ],
+       "fontName": {
+        "family": "Inter",
+        "style": "Black"
+       },
+       "fontSize": 86.0,
+       "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -5.0
+       },
+       "lineHeight": {
+        "unit": "PERCENT",
+        "value": 105.0
+       }
+      },
+      {
+       "end": 25,
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.34901960784313724,
+          "g": 0.4196078431372549,
+          "b": 0.27058823529411763
+         }
+        }
+       ],
+       "fontName": {
+        "family": "Inter",
+        "style": "Black"
+       },
+       "fontSize": 86.0,
+       "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -5.0
+       },
+       "lineHeight": {
+        "unit": "PERCENT",
+        "value": 105.0
+       }
+      }
+     ]
+    },
+    {
+     "type": "TEXT",
+     "name": "Ownership",
+     "width": 1328,
+     "height": 123,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "The kinematics data-analysis workstream was my responsibility, including quantitative analysis and creation of the associated graphs. The broader study combined these observations with other researchers’ anatomical, pressure and material-characterization work.",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.09019607843137255,
+        "g": 0.10196078431372549,
+        "b": 0.08235294117647059
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Regular"
+     },
+     "fontSize": 28.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -1.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 145.0
+     },
+     "textAutoResize": "HEIGHT"
+    },
+    {
+     "type": "FRAME",
+     "name": "Contribution cards",
+     "width": 1328,
+     "height": 250,
+     "x": 0,
+     "y": 0,
+     "children": [
+      {
+       "type": "FRAME",
+       "name": "Extract",
+       "width": 421,
+       "height": 250,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "TEXT",
+         "name": "Title",
+         "width": 365.33,
+         "height": 38,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Extract",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Bold"
+         },
+         "fontSize": 34.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -3.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 112.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Description",
+         "width": 365.33,
+         "height": 105,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Convert recorded movement into measurable changes in geometry and time.",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Regular"
+         },
+         "fontSize": 24.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -1.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 145.0
+         },
+         "textAutoResize": "HEIGHT"
+        }
+       ],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.20784313725490197,
+          "g": 0.24705882352941178,
+          "b": 0.16862745098039217
+         }
+        }
+       ],
+       "layoutMode": "VERTICAL",
+       "primaryAxisSizingMode": "FIXED",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 16.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 28.0,
+       "paddingRight": 28.0,
+       "paddingBottom": 28.0,
+       "paddingLeft": 28.0
+      },
+      {
+       "type": "FRAME",
+       "name": "Analyze",
+       "width": 422,
+       "height": 250,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "TEXT",
+         "name": "Title",
+         "width": 365.33,
+         "height": 38,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Analyze",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Bold"
+         },
+         "fontSize": 34.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -3.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 112.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Description",
+         "width": 365.33,
+         "height": 105,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Compare extension and retraction behavior across the two environments.",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Regular"
+         },
+         "fontSize": 24.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -1.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 145.0
+         },
+         "textAutoResize": "HEIGHT"
+        }
+       ],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.20784313725490197,
+          "g": 0.24705882352941178,
+          "b": 0.16862745098039217
+         }
+        }
+       ],
+       "layoutMode": "VERTICAL",
+       "primaryAxisSizingMode": "FIXED",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 16.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 28.0,
+       "paddingRight": 28.0,
+       "paddingBottom": 28.0,
+       "paddingLeft": 28.0
+      },
+      {
+       "type": "FRAME",
+       "name": "Communicate",
+       "width": 421.33,
+       "height": 250,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "TEXT",
+         "name": "Title",
+         "width": 365.33,
+         "height": 38,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Communicate",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Bold"
+         },
+         "fontSize": 34.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -3.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 112.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Description",
+         "width": 365.33,
+         "height": 140,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Create graphs that make temporal patterns and environmental differences interpretable.",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Regular"
+         },
+         "fontSize": 24.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -1.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 145.0
+         },
+         "textAutoResize": "HEIGHT"
+        }
+       ],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.20784313725490197,
+          "g": 0.24705882352941178,
+          "b": 0.16862745098039217
+         }
+        }
+       ],
+       "layoutMode": "VERTICAL",
+       "primaryAxisSizingMode": "AUTO",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 16.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 28.0,
+       "paddingRight": 28.0,
+       "paddingBottom": 28.0,
+       "paddingLeft": 28.0
+      }
+     ],
+     "characters": "",
+     "fills": [],
+     "layoutMode": "HORIZONTAL",
+     "primaryAxisSizingMode": "FIXED",
+     "counterAxisSizingMode": "AUTO",
+     "itemSpacing": 32.0,
+     "primaryAxisAlignItems": "MIN",
+     "counterAxisAlignItems": "MIN",
+     "clipsContent": false,
+     "paddingTop": 0.0,
+     "paddingRight": 0.0,
+     "paddingBottom": 0.0,
+     "paddingLeft": 0.0
+    },
+    {
+     "type": "TEXT",
+     "name": "Scope and collaborators",
+     "width": 1328,
+     "height": 41,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "Scope and collaborators",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.09019607843137255,
+        "g": 0.10196078431372549,
+        "b": 0.08235294117647059
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Bold"
+     },
+     "fontSize": 36.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -3.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 115.0
+     },
+     "textAutoResize": "HEIGHT"
+    },
+    {
+     "type": "FRAME",
+     "name": "Editable table",
+     "width": 1328,
+     "height": 348,
+     "x": 0,
+     "y": 0,
+     "children": [
+      {
+       "type": "FRAME",
+       "name": "Table header",
+       "width": 1328,
+       "height": 56,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "FRAME",
+         "name": "Cell 1",
+         "width": 315,
+         "height": 56,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 283,
+           "height": 24,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "WORKSTREAM",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.34901960784313724,
+              "g": 0.4196078431372549,
+              "b": 0.27058823529411763
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Bold"
+           },
+           "fontSize": 17.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 2.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        },
+        {
+         "type": "FRAME",
+         "name": "Cell 2",
+         "width": 570,
+         "height": 56,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 538,
+           "height": 24,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "PURPOSE",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.34901960784313724,
+              "g": 0.4196078431372549,
+              "b": 0.27058823529411763
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Bold"
+           },
+           "fontSize": 17.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 2.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        },
+        {
+         "type": "FRAME",
+         "name": "Cell 3",
+         "width": 443,
+         "height": 56,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 411,
+           "height": 24,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "ATTRIBUTION",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.34901960784313724,
+              "g": 0.4196078431372549,
+              "b": 0.27058823529411763
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Bold"
+           },
+           "fontSize": 17.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 2.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        }
+       ],
+       "characters": "",
+       "fills": [],
+       "layoutMode": "HORIZONTAL",
+       "primaryAxisSizingMode": "FIXED",
+       "counterAxisSizingMode": "AUTO",
+       "itemSpacing": 0.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 0.0,
+       "paddingRight": 0.0,
+       "paddingBottom": 0.0,
+       "paddingLeft": 0.0
+      },
+      {
+       "type": "RECTANGLE",
+       "name": "Divider",
+       "width": 1328,
+       "height": 1,
+       "x": 0,
+       "y": 0,
+       "children": [],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.7098039215686275,
+          "g": 0.7333333333333333,
+          "b": 0.6823529411764706
+         }
+        }
+       ]
+      },
+      {
+       "type": "FRAME",
+       "name": "Row 1",
+       "width": 1328,
+       "height": 96,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "FRAME",
+         "name": "Cell 1",
+         "width": 315,
+         "height": 96,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 283,
+           "height": 64,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "Kinematics & data visualization",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.09019607843137255,
+              "g": 0.10196078431372549,
+              "b": 0.08235294117647059
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Semi Bold"
+           },
+           "fontSize": 23.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": -1.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        },
+        {
+         "type": "FRAME",
+         "name": "Cell 2",
+         "width": 570,
+         "height": 96,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 538,
+           "height": 64,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "Measure motion and translate observations into quantitative findings.",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.09019607843137255,
+              "g": 0.10196078431372549,
+              "b": 0.08235294117647059
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Regular"
+           },
+           "fontSize": 23.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": -1.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        },
+        {
+         "type": "FRAME",
+         "name": "Cell 3",
+         "width": 443,
+         "height": 64,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 411,
+           "height": 32,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "My ownership",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.09019607843137255,
+              "g": 0.10196078431372549,
+              "b": 0.08235294117647059
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Regular"
+           },
+           "fontSize": 23.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": -1.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        }
+       ],
+       "characters": "",
+       "fills": [],
+       "layoutMode": "HORIZONTAL",
+       "primaryAxisSizingMode": "FIXED",
+       "counterAxisSizingMode": "AUTO",
+       "itemSpacing": 0.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 0.0,
+       "paddingRight": 0.0,
+       "paddingBottom": 0.0,
+       "paddingLeft": 0.0
+      },
+      {
+       "type": "RECTANGLE",
+       "name": "Divider",
+       "width": 1328,
+       "height": 1,
+       "x": 0,
+       "y": 0,
+       "children": [],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.7098039215686275,
+          "g": 0.7333333333333333,
+          "b": 0.6823529411764706
+         }
+        }
+       ]
+      },
+      {
+       "type": "FRAME",
+       "name": "Row 2",
+       "width": 1328,
+       "height": 96,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "FRAME",
+         "name": "Cell 1",
+         "width": 315,
+         "height": 96,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 283,
+           "height": 64,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "Anatomy, pressure & material properties",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.09019607843137255,
+              "g": 0.10196078431372549,
+              "b": 0.08235294117647059
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Semi Bold"
+           },
+           "fontSize": 23.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": -1.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        },
+        {
+         "type": "FRAME",
+         "name": "Cell 2",
+         "width": 570,
+         "height": 96,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 538,
+           "height": 64,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "Relate movement to the biological structure and mechanical constraints.",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.09019607843137255,
+              "g": 0.10196078431372549,
+              "b": 0.08235294117647059
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Regular"
+           },
+           "fontSize": 23.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": -1.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        },
+        {
+         "type": "FRAME",
+         "name": "Cell 3",
+         "width": 443,
+         "height": 64,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 411,
+           "height": 32,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "Collaborative study",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.09019607843137255,
+              "g": 0.10196078431372549,
+              "b": 0.08235294117647059
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Regular"
+           },
+           "fontSize": 23.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": -1.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        }
+       ],
+       "characters": "",
+       "fills": [],
+       "layoutMode": "HORIZONTAL",
+       "primaryAxisSizingMode": "FIXED",
+       "counterAxisSizingMode": "AUTO",
+       "itemSpacing": 0.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 0.0,
+       "paddingRight": 0.0,
+       "paddingBottom": 0.0,
+       "paddingLeft": 0.0
+      },
+      {
+       "type": "RECTANGLE",
+       "name": "Divider",
+       "width": 1328,
+       "height": 1,
+       "x": 0,
+       "y": 0,
+       "children": [],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.7098039215686275,
+          "g": 0.7333333333333333,
+          "b": 0.6823529411764706
+         }
+        }
+       ]
+      },
+      {
+       "type": "FRAME",
+       "name": "Row 3",
+       "width": 1328,
+       "height": 96,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "FRAME",
+         "name": "Cell 1",
+         "width": 315,
+         "height": 64,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 283,
+           "height": 32,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "Synthesis & publication",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.09019607843137255,
+              "g": 0.10196078431372549,
+              "b": 0.08235294117647059
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Semi Bold"
+           },
+           "fontSize": 23.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": -1.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        },
+        {
+         "type": "FRAME",
+         "name": "Cell 2",
+         "width": 570,
+         "height": 96,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 538,
+           "height": 64,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "Connect the evidence to mechanisms of eversion and soft robotic design.",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.09019607843137255,
+              "g": 0.10196078431372549,
+              "b": 0.08235294117647059
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Regular"
+           },
+           "fontSize": 23.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": -1.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        },
+        {
+         "type": "FRAME",
+         "name": "Cell 3",
+         "width": 443,
+         "height": 64,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 411,
+           "height": 32,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "Co-authored research",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.09019607843137255,
+              "g": 0.10196078431372549,
+              "b": 0.08235294117647059
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Regular"
+           },
+           "fontSize": 23.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": -1.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        }
+       ],
+       "characters": "",
+       "fills": [],
+       "layoutMode": "HORIZONTAL",
+       "primaryAxisSizingMode": "FIXED",
+       "counterAxisSizingMode": "AUTO",
+       "itemSpacing": 0.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 0.0,
+       "paddingRight": 0.0,
+       "paddingBottom": 0.0,
+       "paddingLeft": 0.0
+      },
+      {
+       "type": "RECTANGLE",
+       "name": "Divider",
+       "width": 1328,
+       "height": 1,
+       "x": 0,
+       "y": 0,
+       "children": [],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.7098039215686275,
+          "g": 0.7333333333333333,
+          "b": 0.6823529411764706
+         }
+        }
+       ]
+      }
+     ],
+     "characters": "",
+     "fills": [],
+     "layoutMode": "VERTICAL",
+     "primaryAxisSizingMode": "AUTO",
+     "counterAxisSizingMode": "FIXED",
+     "itemSpacing": 0.0,
+     "primaryAxisAlignItems": "MIN",
+     "counterAxisAlignItems": "MIN",
+     "clipsContent": false,
+     "paddingTop": 0.0,
+     "paddingRight": 0.0,
+     "paddingBottom": 0.0,
+     "paddingLeft": 0.0
+    }
+   ],
+   "characters": "",
+   "fills": [
+    {
+     "type": "SOLID",
+     "color": {
+      "r": 0.9450980392156862,
+      "g": 0.9490196078431372,
+      "b": 0.9254901960784314
+     }
+    }
+   ],
+   "layoutMode": "VERTICAL",
+   "primaryAxisSizingMode": "AUTO",
+   "counterAxisSizingMode": "FIXED",
+   "itemSpacing": 28.0,
+   "primaryAxisAlignItems": "MIN",
+   "counterAxisAlignItems": "MIN",
+   "clipsContent": false,
+   "paddingTop": 56.0,
+   "paddingRight": 56.0,
+   "paddingBottom": 56.0,
+   "paddingLeft": 56.0
+  },
+  {
+   "type": "FRAME",
+   "name": "Kinematics workflow",
+   "width": 1440,
+   "height": 1085,
+   "x": 0,
+   "y": 0,
+   "children": [
+    {
+     "type": "TEXT",
+     "name": "Section label",
+     "width": 1328,
+     "height": 19,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "03 / METHODOLOGY",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.34901960784313724,
+        "g": 0.4196078431372549,
+        "b": 0.27058823529411763
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Medium"
+     },
+     "fontSize": 16.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 7.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 120.0
+     },
+     "textAutoResize": "HEIGHT"
+    },
+    {
+     "type": "TEXT",
+     "name": "Section heading",
+     "width": 1328,
+     "height": 90,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "Quantifying motion.",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.09019607843137255,
+        "g": 0.10196078431372549,
+        "b": 0.08235294117647059
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Black"
+     },
+     "fontSize": 86.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -5.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 105.0
+     },
+     "textAutoResize": "HEIGHT",
+     "segments": [
+      {
+       "end": 18,
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.09019607843137255,
+          "g": 0.10196078431372549,
+          "b": 0.08235294117647059
+         }
+        }
+       ],
+       "fontName": {
+        "family": "Inter",
+        "style": "Black"
+       },
+       "fontSize": 86.0,
+       "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -5.0
+       },
+       "lineHeight": {
+        "unit": "PERCENT",
+        "value": 105.0
+       }
+      },
+      {
+       "end": 19,
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.34901960784313724,
+          "g": 0.4196078431372549,
+          "b": 0.27058823529411763
+         }
+        }
+       ],
+       "fontName": {
+        "family": "Inter",
+        "style": "Black"
+       },
+       "fontSize": 86.0,
+       "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -5.0
+       },
+       "lineHeight": {
+        "unit": "PERCENT",
+        "value": 105.0
+       }
+      }
+     ]
+    },
+    {
+     "type": "TEXT",
+     "name": "Methods summary",
+     "width": 1328,
+     "height": 82,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "The published workflow used video analysis to compare extension in air with extension in seawater gelatin, a model of sediment resistance.",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.09019607843137255,
+        "g": 0.10196078431372549,
+        "b": 0.08235294117647059
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Regular"
+     },
+     "fontSize": 28.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -1.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 145.0
+     },
+     "textAutoResize": "HEIGHT"
+    },
+    {
+     "type": "FRAME",
+     "name": "Workflow",
+     "width": 1328,
+     "height": 215,
+     "x": 0,
+     "y": 0,
+     "children": [
+      {
+       "type": "FRAME",
+       "name": "Video input",
+       "width": 307,
+       "height": 215,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "TEXT",
+         "name": "Title",
+         "width": 258,
+         "height": 38,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Video input",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Bold"
+         },
+         "fontSize": 34.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -3.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 112.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Description",
+         "width": 258,
+         "height": 70,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "12 trials across two environments.",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Regular"
+         },
+         "fontSize": 24.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -1.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 145.0
+         },
+         "textAutoResize": "HEIGHT"
+        }
+       ],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.20784313725490197,
+          "g": 0.24705882352941178,
+          "b": 0.16862745098039217
+         }
+        }
+       ],
+       "layoutMode": "VERTICAL",
+       "primaryAxisSizingMode": "FIXED",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 16.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 28.0,
+       "paddingRight": 28.0,
+       "paddingBottom": 28.0,
+       "paddingLeft": 28.0
+      },
+      {
+       "type": "FRAME",
+       "name": "Preprocess",
+       "width": 314,
+       "height": 215,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "TEXT",
+         "name": "Title",
+         "width": 258,
+         "height": 38,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Preprocess",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Bold"
+         },
+         "fontSize": 34.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -3.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 112.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Description",
+         "width": 258,
+         "height": 105,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Standardize video to 10 fps; isolate the proboscis.",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Regular"
+         },
+         "fontSize": 24.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -1.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 145.0
+         },
+         "textAutoResize": "HEIGHT"
+        }
+       ],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.34901960784313724,
+          "g": 0.4196078431372549,
+          "b": 0.27058823529411763
+         }
+        }
+       ],
+       "layoutMode": "VERTICAL",
+       "primaryAxisSizingMode": "AUTO",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 16.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 28.0,
+       "paddingRight": 28.0,
+       "paddingBottom": 28.0,
+       "paddingLeft": 28.0
+      },
+      {
+       "type": "FRAME",
+       "name": "Measure",
+       "width": 314,
+       "height": 215,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "TEXT",
+         "name": "Title",
+         "width": 258,
+         "height": 38,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Measure",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Bold"
+         },
+         "fontSize": 34.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -3.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 112.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Description",
+         "width": 258,
+         "height": 105,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Use ImageJ to quantify length and projected area.",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Regular"
+         },
+         "fontSize": 24.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -1.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 145.0
+         },
+         "textAutoResize": "HEIGHT"
+        }
+       ],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.20784313725490197,
+          "g": 0.24705882352941178,
+          "b": 0.16862745098039217
+         }
+        }
+       ],
+       "layoutMode": "VERTICAL",
+       "primaryAxisSizingMode": "AUTO",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 16.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 28.0,
+       "paddingRight": 28.0,
+       "paddingBottom": 28.0,
+       "paddingLeft": 28.0
+      },
+      {
+       "type": "FRAME",
+       "name": "Analyze",
+       "width": 314,
+       "height": 215,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "TEXT",
+         "name": "Title",
+         "width": 258,
+         "height": 38,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Analyze",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Bold"
+         },
+         "fontSize": 34.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -3.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 112.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Description",
+         "width": 258,
+         "height": 105,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Estimate volume and compare displacement over time.",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Regular"
+         },
+         "fontSize": 24.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -1.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 145.0
+         },
+         "textAutoResize": "HEIGHT"
+        }
+       ],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.34901960784313724,
+          "g": 0.4196078431372549,
+          "b": 0.27058823529411763
+         }
+        }
+       ],
+       "layoutMode": "VERTICAL",
+       "primaryAxisSizingMode": "AUTO",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 16.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 28.0,
+       "paddingRight": 28.0,
+       "paddingBottom": 28.0,
+       "paddingLeft": 28.0
+      }
+     ],
+     "characters": "",
+     "fills": [],
+     "layoutMode": "HORIZONTAL",
+     "primaryAxisSizingMode": "FIXED",
+     "counterAxisSizingMode": "AUTO",
+     "itemSpacing": 24.0,
+     "primaryAxisAlignItems": "MIN",
+     "counterAxisAlignItems": "MIN",
+     "clipsContent": false,
+     "paddingTop": 0.0,
+     "paddingRight": 0.0,
+     "paddingBottom": 0.0,
+     "paddingLeft": 0.0
+    },
+    {
+     "type": "TEXT",
+     "name": "Geometry and assumptions",
+     "width": 1328,
+     "height": 41,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "Geometry and assumptions",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.09019607843137255,
+        "g": 0.10196078431372549,
+        "b": 0.08235294117647059
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Bold"
+     },
+     "fontSize": 36.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -3.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 115.0
+     },
+     "textAutoResize": "HEIGHT"
+    },
+    {
+     "type": "FRAME",
+     "name": "Measurement cards",
+     "width": 1328,
+     "height": 386,
+     "x": 0,
+     "y": 0,
+     "children": [
+      {
+       "type": "FRAME",
+       "name": "Original schematic / geometry",
+       "width": 648,
+       "height": 383,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "SVG",
+         "name": "Editable cylinder / schematic",
+         "width": 600,
+         "height": 240,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "",
+         "fills": [],
+         "clipsContent": true,
+         "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"240\" viewBox=\"0 0 600 240\"><g fill=\"none\" stroke=\"#82966D\" stroke-width=\"2\"><path d=\"M125 86 L460 86 Q494 120 460 154 L125 154 Q91 120 125 86 Z\"/><ellipse cx=\"125\" cy=\"120\" rx=\"20\" ry=\"34\"/><path d=\"M460 86 Q420 120 460 154\" stroke-dasharray=\"6 5\"/><path d=\"M125 120 L460 120\" stroke-dasharray=\"5 7\"/></g><g fill=\"none\" stroke=\"#F1F2EC\" stroke-width=\"2\"><path d=\"M125 48 V63 M460 48 V63 M125 55 H460 M136 48 L125 55 L136 62 M449 48 L460 55 L449 62\"/><path d=\"M507 86 H523 M507 154 H523 M515 86 V154 M508 98 L515 86 L522 98 M508 142 L515 154 L522 142\"/></g></svg>"
+        },
+        {
+         "type": "TEXT",
+         "name": "Measurement labels",
+         "width": 600,
+         "height": 30,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "L = axial length     2R = estimated width",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Medium"
+         },
+         "fontSize": 22.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 135.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Verification / context note",
+         "width": 600,
+         "height": 29,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Conceptual geometry, not a microscopy image.",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.7098039215686275,
+            "g": 0.7333333333333333,
+            "b": 0.6823529411764706
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Medium"
+         },
+         "fontSize": 20.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 145.0
+         },
+         "textAutoResize": "HEIGHT"
+        }
+       ],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.09019607843137255,
+          "g": 0.10196078431372549,
+          "b": 0.08235294117647059
+         }
+        }
+       ],
+       "layoutMode": "VERTICAL",
+       "primaryAxisSizingMode": "AUTO",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 18.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 24.0,
+       "paddingRight": 24.0,
+       "paddingBottom": 24.0,
+       "paddingLeft": 24.0
+      },
+      {
+       "type": "FRAME",
+       "name": "Volume estimation",
+       "width": 648,
+       "height": 386,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "TEXT",
+         "name": "Heading",
+         "width": 592,
+         "height": 46,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Estimate volume",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.09019607843137255,
+            "g": 0.10196078431372549,
+            "b": 0.08235294117647059
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Bold"
+         },
+         "fontSize": 34.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 135.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Formula",
+         "width": 592,
+         "height": 70,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "V ≈ πR²L",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.09019607843137255,
+            "g": 0.10196078431372549,
+            "b": 0.08235294117647059
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Black"
+         },
+         "fontSize": 64.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -4.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 110.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Assumption",
+         "width": 592,
+         "height": 108,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "The observed shape is approximated by a cylinder. Projected area and length provide an estimate of radius and therefore volume.",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.09019607843137255,
+            "g": 0.10196078431372549,
+            "b": 0.08235294117647059
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Regular"
+         },
+         "fontSize": 25.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -1.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 145.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Verification / context note",
+         "width": 592,
+         "height": 58,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "An approximation for analysis, not an exact reconstruction of the organ.",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.20784313725490197,
+            "g": 0.24705882352941178,
+            "b": 0.16862745098039217
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Medium"
+         },
+         "fontSize": 20.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 145.0
+         },
+         "textAutoResize": "HEIGHT"
+        }
+       ],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.7098039215686275,
+          "g": 0.7333333333333333,
+          "b": 0.6823529411764706
+         }
+        }
+       ],
+       "layoutMode": "VERTICAL",
+       "primaryAxisSizingMode": "AUTO",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 16.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 28.0,
+       "paddingRight": 28.0,
+       "paddingBottom": 28.0,
+       "paddingLeft": 28.0
+      }
+     ],
+     "characters": "",
+     "fills": [],
+     "layoutMode": "HORIZONTAL",
+     "primaryAxisSizingMode": "FIXED",
+     "counterAxisSizingMode": "AUTO",
+     "itemSpacing": 32.0,
+     "primaryAxisAlignItems": "MIN",
+     "counterAxisAlignItems": "MIN",
+     "clipsContent": false,
+     "paddingTop": 0.0,
+     "paddingRight": 0.0,
+     "paddingBottom": 0.0,
+     "paddingLeft": 0.0
+    }
+   ],
+   "characters": "",
+   "fills": [
+    {
+     "type": "SOLID",
+     "color": {
+      "r": 0.9450980392156862,
+      "g": 0.9490196078431372,
+      "b": 0.9254901960784314
+     }
+    }
+   ],
+   "layoutMode": "VERTICAL",
+   "primaryAxisSizingMode": "AUTO",
+   "counterAxisSizingMode": "FIXED",
+   "itemSpacing": 28.0,
+   "primaryAxisAlignItems": "MIN",
+   "counterAxisAlignItems": "MIN",
+   "clipsContent": false,
+   "paddingTop": 56.0,
+   "paddingRight": 56.0,
+   "paddingBottom": 56.0,
+   "paddingLeft": 56.0
+  },
+  {
+   "type": "FRAME",
+   "name": "Kinematic findings",
+   "width": 1440,
+   "height": 1220,
+   "x": 0,
+   "y": 0,
+   "children": [
+    {
+     "type": "TEXT",
+     "name": "Section label",
+     "width": 1328,
+     "height": 19,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "04 / RESULTS",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.5098039215686274,
+        "g": 0.5882352941176471,
+        "b": 0.42745098039215684
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Medium"
+     },
+     "fontSize": 16.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 7.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 120.0
+     },
+     "textAutoResize": "HEIGHT"
+    },
+    {
+     "type": "TEXT",
+     "name": "Section heading",
+     "width": 1328,
+     "height": 90,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "Environment changes motion.",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.9450980392156862,
+        "g": 0.9490196078431372,
+        "b": 0.9254901960784314
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Black"
+     },
+     "fontSize": 86.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -5.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 105.0
+     },
+     "textAutoResize": "HEIGHT",
+     "segments": [
+      {
+       "end": 26,
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.9450980392156862,
+          "g": 0.9490196078431372,
+          "b": 0.9254901960784314
+         }
+        }
+       ],
+       "fontName": {
+        "family": "Inter",
+        "style": "Black"
+       },
+       "fontSize": 86.0,
+       "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -5.0
+       },
+       "lineHeight": {
+        "unit": "PERCENT",
+        "value": 105.0
+       }
+      },
+      {
+       "end": 27,
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.5098039215686274,
+          "g": 0.5882352941176471,
+          "b": 0.42745098039215684
+         }
+        }
+       ],
+       "fontName": {
+        "family": "Inter",
+        "style": "Black"
+       },
+       "fontSize": 86.0,
+       "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -5.0
+       },
+       "lineHeight": {
+        "unit": "PERCENT",
+        "value": 105.0
+       }
+      }
+     ]
+    },
+    {
+     "type": "TEXT",
+     "name": "Interpretation",
+     "width": 1328,
+     "height": 88,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "The gel imposed greater resistance, and observed extension was shorter and slower than in air. The time histories also reveal an extension phase, a pause and a distinct retraction phase.",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.9450980392156862,
+        "g": 0.9490196078431372,
+        "b": 0.9254901960784314
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Regular"
+     },
+     "fontSize": 30.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -1.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 145.0
+     },
+     "textAutoResize": "HEIGHT"
+    },
+    {
+     "type": "FRAME",
+     "name": "Editable result charts",
+     "width": 1328,
+     "height": 325,
+     "x": 0,
+     "y": 0,
+     "children": [
+      {
+       "type": "FRAME",
+       "name": "Observed length comparison",
+       "width": 648,
+       "height": 320,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "TEXT",
+         "name": "Chart heading",
+         "width": 592,
+         "height": 43,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Maximum observed length",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Bold"
+         },
+         "fontSize": 32.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 135.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Units",
+         "width": 592,
+         "height": 27,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Approximate values, mm",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.7098039215686275,
+            "g": 0.7333333333333333,
+            "b": 0.6823529411764706
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Regular"
+         },
+         "fontSize": 20.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 135.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "FRAME",
+         "name": "Bar row / Air",
+         "width": 592,
+         "height": 32,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Category",
+           "width": 115,
+           "height": 31,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "Air",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.9450980392156862,
+              "g": 0.9490196078431372,
+              "b": 0.9254901960784314
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Medium"
+           },
+           "fontSize": 23.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 135.0
+           },
+           "textAutoResize": "HEIGHT"
+          },
+          {
+           "type": "FRAME",
+           "name": "Bar track",
+           "width": 340,
+           "height": 30,
+           "x": 0,
+           "y": 0,
+           "children": [
+            {
+             "type": "RECTANGLE",
+             "name": "Editable data bar",
+             "width": 340,
+             "height": 30,
+             "x": 0,
+             "y": 0,
+             "children": [],
+             "characters": "",
+             "fills": [
+              {
+               "type": "SOLID",
+               "color": {
+                "r": 0.5098039215686274,
+                "g": 0.5882352941176471,
+                "b": 0.42745098039215684
+               }
+              }
+             ]
+            }
+           ],
+           "characters": "",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.09019607843137255,
+              "g": 0.10196078431372549,
+              "b": 0.08235294117647059
+             }
+            }
+           ],
+           "clipsContent": false
+          },
+          {
+           "type": "TEXT",
+           "name": "Value",
+           "width": 105,
+           "height": 32,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "~50",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.9450980392156862,
+              "g": 0.9490196078431372,
+              "b": 0.9254901960784314
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Semi Bold"
+           },
+           "fontSize": 24.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 135.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "HORIZONTAL",
+         "primaryAxisSizingMode": "FIXED",
+         "counterAxisSizingMode": "AUTO",
+         "itemSpacing": 12.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "CENTER",
+         "clipsContent": false,
+         "paddingTop": 0.0,
+         "paddingRight": 0.0,
+         "paddingBottom": 0.0,
+         "paddingLeft": 0.0
+        },
+        {
+         "type": "FRAME",
+         "name": "Bar row / Gelatin",
+         "width": 592,
+         "height": 32,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Category",
+           "width": 115,
+           "height": 31,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "Gelatin",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.9450980392156862,
+              "g": 0.9490196078431372,
+              "b": 0.9254901960784314
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Medium"
+           },
+           "fontSize": 23.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 135.0
+           },
+           "textAutoResize": "HEIGHT"
+          },
+          {
+           "type": "FRAME",
+           "name": "Bar track",
+           "width": 340,
+           "height": 30,
+           "x": 0,
+           "y": 0,
+           "children": [
+            {
+             "type": "RECTANGLE",
+             "name": "Editable data bar",
+             "width": 136,
+             "height": 30,
+             "x": 0,
+             "y": 0,
+             "children": [],
+             "characters": "",
+             "fills": [
+              {
+               "type": "SOLID",
+               "color": {
+                "r": 0.7098039215686275,
+                "g": 0.7333333333333333,
+                "b": 0.6823529411764706
+               }
+              }
+             ]
+            }
+           ],
+           "characters": "",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.09019607843137255,
+              "g": 0.10196078431372549,
+              "b": 0.08235294117647059
+             }
+            }
+           ],
+           "clipsContent": false
+          },
+          {
+           "type": "TEXT",
+           "name": "Value",
+           "width": 105,
+           "height": 32,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "~20",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.9450980392156862,
+              "g": 0.9490196078431372,
+              "b": 0.9254901960784314
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Semi Bold"
+           },
+           "fontSize": 24.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 135.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "HORIZONTAL",
+         "primaryAxisSizingMode": "FIXED",
+         "counterAxisSizingMode": "AUTO",
+         "itemSpacing": 12.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "CENTER",
+         "clipsContent": false,
+         "paddingTop": 0.0,
+         "paddingRight": 0.0,
+         "paddingBottom": 0.0,
+         "paddingLeft": 0.0
+        },
+        {
+         "type": "TEXT",
+         "name": "Verification / context note",
+         "width": 592,
+         "height": 58,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Re-charted from published summary values. These are observed maxima, not means.",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.7098039215686275,
+            "g": 0.7333333333333333,
+            "b": 0.6823529411764706
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Medium"
+         },
+         "fontSize": 20.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 145.0
+         },
+         "textAutoResize": "HEIGHT"
+        }
+       ],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.20784313725490197,
+          "g": 0.24705882352941178,
+          "b": 0.16862745098039217
+         }
+        }
+       ],
+       "layoutMode": "VERTICAL",
+       "primaryAxisSizingMode": "AUTO",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 18.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 28.0,
+       "paddingRight": 28.0,
+       "paddingBottom": 28.0,
+       "paddingLeft": 28.0
+      },
+      {
+       "type": "FRAME",
+       "name": "Kinematic sequence",
+       "width": 648,
+       "height": 325,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "TEXT",
+         "name": "Chart heading",
+         "width": 592,
+         "height": 43,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "A three-phase sequence",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.9450980392156862,
+            "g": 0.9490196078431372,
+            "b": 0.9254901960784314
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Bold"
+         },
+         "fontSize": 32.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 135.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "FRAME",
+         "name": "Phase 1",
+         "width": 592,
+         "height": 32,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Index",
+           "width": 44,
+           "height": 27,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "01",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.5098039215686274,
+              "g": 0.5882352941176471,
+              "b": 0.42745098039215684
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Bold"
+           },
+           "fontSize": 20.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 135.0
+           },
+           "textAutoResize": "HEIGHT"
+          },
+          {
+           "type": "TEXT",
+           "name": "Phase",
+           "width": 536,
+           "height": 32,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "Extension — rapid lengthening",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.9450980392156862,
+              "g": 0.9490196078431372,
+              "b": 0.9254901960784314
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Medium"
+           },
+           "fontSize": 24.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 135.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "HORIZONTAL",
+         "primaryAxisSizingMode": "FIXED",
+         "counterAxisSizingMode": "AUTO",
+         "itemSpacing": 12.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 0.0,
+         "paddingRight": 0.0,
+         "paddingBottom": 0.0,
+         "paddingLeft": 0.0
+        },
+        {
+         "type": "FRAME",
+         "name": "Phase 2",
+         "width": 592,
+         "height": 32,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Index",
+           "width": 44,
+           "height": 27,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "02",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.5098039215686274,
+              "g": 0.5882352941176471,
+              "b": 0.42745098039215684
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Bold"
+           },
+           "fontSize": 20.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 135.0
+           },
+           "textAutoResize": "HEIGHT"
+          },
+          {
+           "type": "TEXT",
+           "name": "Phase",
+           "width": 536,
+           "height": 32,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "Pause — near peak extension",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.9450980392156862,
+              "g": 0.9490196078431372,
+              "b": 0.9254901960784314
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Medium"
+           },
+           "fontSize": 24.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 135.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "HORIZONTAL",
+         "primaryAxisSizingMode": "FIXED",
+         "counterAxisSizingMode": "AUTO",
+         "itemSpacing": 12.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 0.0,
+         "paddingRight": 0.0,
+         "paddingBottom": 0.0,
+         "paddingLeft": 0.0
+        },
+        {
+         "type": "FRAME",
+         "name": "Phase 3",
+         "width": 592,
+         "height": 32,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Index",
+           "width": 44,
+           "height": 27,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "03",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.5098039215686274,
+              "g": 0.5882352941176471,
+              "b": 0.42745098039215684
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Bold"
+           },
+           "fontSize": 20.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 135.0
+           },
+           "textAutoResize": "HEIGHT"
+          },
+          {
+           "type": "TEXT",
+           "name": "Phase",
+           "width": 536,
+           "height": 32,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "Retraction — slower withdrawal",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.9450980392156862,
+              "g": 0.9490196078431372,
+              "b": 0.9254901960784314
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Medium"
+           },
+           "fontSize": 24.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 135.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "HORIZONTAL",
+         "primaryAxisSizingMode": "FIXED",
+         "counterAxisSizingMode": "AUTO",
+         "itemSpacing": 12.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 0.0,
+         "paddingRight": 0.0,
+         "paddingBottom": 0.0,
+         "paddingLeft": 0.0
+        },
+        {
+         "type": "TEXT",
+         "name": "Verification / context note",
+         "width": 592,
+         "height": 58,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Text reconstruction of the behavior discussed in the paper, not a digitized time series.",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.7098039215686275,
+            "g": 0.7333333333333333,
+            "b": 0.6823529411764706
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Medium"
+         },
+         "fontSize": 20.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 145.0
+         },
+         "textAutoResize": "HEIGHT"
+        }
+       ],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.20784313725490197,
+          "g": 0.24705882352941178,
+          "b": 0.16862745098039217
+         }
+        }
+       ],
+       "layoutMode": "VERTICAL",
+       "primaryAxisSizingMode": "AUTO",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 18.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 28.0,
+       "paddingRight": 28.0,
+       "paddingBottom": 28.0,
+       "paddingLeft": 28.0
+      }
+     ],
+     "characters": "",
+     "fills": [],
+     "layoutMode": "HORIZONTAL",
+     "primaryAxisSizingMode": "FIXED",
+     "counterAxisSizingMode": "AUTO",
+     "itemSpacing": 32.0,
+     "primaryAxisAlignItems": "MIN",
+     "counterAxisAlignItems": "MIN",
+     "clipsContent": false,
+     "paddingTop": 0.0,
+     "paddingRight": 0.0,
+     "paddingBottom": 0.0,
+     "paddingLeft": 0.0
+    },
+    {
+     "type": "TEXT",
+     "name": "What the analysis reveals",
+     "width": 1328,
+     "height": 41,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "What the analysis reveals",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.9450980392156862,
+        "g": 0.9490196078431372,
+        "b": 0.9254901960784314
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Bold"
+     },
+     "fontSize": 36.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -3.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 115.0
+     },
+     "textAutoResize": "HEIGHT"
+    },
+    {
+     "type": "FRAME",
+     "name": "Editable table",
+     "width": 1328,
+     "height": 348,
+     "x": 0,
+     "y": 0,
+     "children": [
+      {
+       "type": "FRAME",
+       "name": "Table header",
+       "width": 1328,
+       "height": 56,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "FRAME",
+         "name": "Cell 1",
+         "width": 375,
+         "height": 56,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 343,
+           "height": 24,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "OBSERVATION",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.7098039215686275,
+              "g": 0.7333333333333333,
+              "b": 0.6823529411764706
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Bold"
+           },
+           "fontSize": 17.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 2.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        },
+        {
+         "type": "FRAME",
+         "name": "Cell 2",
+         "width": 495,
+         "height": 56,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 463,
+           "height": 24,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "INTERPRETATION",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.7098039215686275,
+              "g": 0.7333333333333333,
+              "b": 0.6823529411764706
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Bold"
+           },
+           "fontSize": 17.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 2.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        },
+        {
+         "type": "FRAME",
+         "name": "Cell 3",
+         "width": 458,
+         "height": 56,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 426,
+           "height": 24,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "EVIDENCE",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.7098039215686275,
+              "g": 0.7333333333333333,
+              "b": 0.6823529411764706
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Bold"
+           },
+           "fontSize": 17.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 2.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        }
+       ],
+       "characters": "",
+       "fills": [],
+       "layoutMode": "HORIZONTAL",
+       "primaryAxisSizingMode": "FIXED",
+       "counterAxisSizingMode": "AUTO",
+       "itemSpacing": 0.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 0.0,
+       "paddingRight": 0.0,
+       "paddingBottom": 0.0,
+       "paddingLeft": 0.0
+      },
+      {
+       "type": "RECTANGLE",
+       "name": "Divider",
+       "width": 1328,
+       "height": 1,
+       "x": 0,
+       "y": 0,
+       "children": [],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.34901960784313724,
+          "g": 0.4196078431372549,
+          "b": 0.27058823529411763
+         }
+        }
+       ]
+      },
+      {
+       "type": "FRAME",
+       "name": "Row 1",
+       "width": 1328,
+       "height": 96,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "FRAME",
+         "name": "Cell 1",
+         "width": 375,
+         "height": 64,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 343,
+           "height": 32,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "Slower movement in gel",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.9450980392156862,
+              "g": 0.9490196078431372,
+              "b": 0.9254901960784314
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Semi Bold"
+           },
+           "fontSize": 23.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": -1.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        },
+        {
+         "type": "FRAME",
+         "name": "Cell 2",
+         "width": 495,
+         "height": 96,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 463,
+           "height": 64,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "External resistance influences the eversion process.",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.9450980392156862,
+              "g": 0.9490196078431372,
+              "b": 0.9254901960784314
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Regular"
+           },
+           "fontSize": 23.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": -1.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        },
+        {
+         "type": "FRAME",
+         "name": "Cell 3",
+         "width": 458,
+         "height": 64,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 426,
+           "height": 32,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "~3.4 ± 1.5 mm/s in gelatin",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.9450980392156862,
+              "g": 0.9490196078431372,
+              "b": 0.9254901960784314
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Regular"
+           },
+           "fontSize": 23.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": -1.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        }
+       ],
+       "characters": "",
+       "fills": [],
+       "layoutMode": "HORIZONTAL",
+       "primaryAxisSizingMode": "FIXED",
+       "counterAxisSizingMode": "AUTO",
+       "itemSpacing": 0.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 0.0,
+       "paddingRight": 0.0,
+       "paddingBottom": 0.0,
+       "paddingLeft": 0.0
+      },
+      {
+       "type": "RECTANGLE",
+       "name": "Divider",
+       "width": 1328,
+       "height": 1,
+       "x": 0,
+       "y": 0,
+       "children": [],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.34901960784313724,
+          "g": 0.4196078431372549,
+          "b": 0.27058823529411763
+         }
+        }
+       ]
+      },
+      {
+       "type": "FRAME",
+       "name": "Row 2",
+       "width": 1328,
+       "height": 96,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "FRAME",
+         "name": "Cell 1",
+         "width": 375,
+         "height": 64,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 343,
+           "height": 32,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "Distinct extension and return",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.9450980392156862,
+              "g": 0.9490196078431372,
+              "b": 0.9254901960784314
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Semi Bold"
+           },
+           "fontSize": 23.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": -1.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        },
+        {
+         "type": "FRAME",
+         "name": "Cell 2",
+         "width": 495,
+         "height": 96,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 463,
+           "height": 64,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "Retraction is not simply the reverse of extension.",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.9450980392156862,
+              "g": 0.9490196078431372,
+              "b": 0.9254901960784314
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Regular"
+           },
+           "fontSize": 23.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": -1.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        },
+        {
+         "type": "FRAME",
+         "name": "Cell 3",
+         "width": 458,
+         "height": 96,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 426,
+           "height": 64,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "Representative event: ~4 s out, ~8 s back",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.9450980392156862,
+              "g": 0.9490196078431372,
+              "b": 0.9254901960784314
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Regular"
+           },
+           "fontSize": 23.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": -1.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        }
+       ],
+       "characters": "",
+       "fills": [],
+       "layoutMode": "HORIZONTAL",
+       "primaryAxisSizingMode": "FIXED",
+       "counterAxisSizingMode": "AUTO",
+       "itemSpacing": 0.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 0.0,
+       "paddingRight": 0.0,
+       "paddingBottom": 0.0,
+       "paddingLeft": 0.0
+      },
+      {
+       "type": "RECTANGLE",
+       "name": "Divider",
+       "width": 1328,
+       "height": 1,
+       "x": 0,
+       "y": 0,
+       "children": [],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.34901960784313724,
+          "g": 0.4196078431372549,
+          "b": 0.27058823529411763
+         }
+        }
+       ]
+      },
+      {
+       "type": "FRAME",
+       "name": "Row 3",
+       "width": 1328,
+       "height": 96,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "FRAME",
+         "name": "Cell 1",
+         "width": 375,
+         "height": 96,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 343,
+           "height": 64,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "Variation across individual worms",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.9450980392156862,
+              "g": 0.9490196078431372,
+              "b": 0.9254901960784314
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Semi Bold"
+           },
+           "fontSize": 23.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": -1.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        },
+        {
+         "type": "FRAME",
+         "name": "Cell 2",
+         "width": 495,
+         "height": 96,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 463,
+           "height": 64,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "Behavior should be assessed across trials, not a single example.",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.9450980392156862,
+              "g": 0.9490196078431372,
+              "b": 0.9254901960784314
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Regular"
+           },
+           "fontSize": 23.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": -1.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        },
+        {
+         "type": "FRAME",
+         "name": "Cell 3",
+         "width": 458,
+         "height": 64,
+         "x": 0,
+         "y": 0,
+         "children": [
+          {
+           "type": "TEXT",
+           "name": "Cell text",
+           "width": 426,
+           "height": 32,
+           "x": 0,
+           "y": 0,
+           "children": [],
+           "characters": "Six independent animals per medium",
+           "fills": [
+            {
+             "type": "SOLID",
+             "color": {
+              "r": 0.9450980392156862,
+              "g": 0.9490196078431372,
+              "b": 0.9254901960784314
+             }
+            }
+           ],
+           "fontName": {
+            "family": "Inter",
+            "style": "Regular"
+           },
+           "fontSize": 23.0,
+           "letterSpacing": {
+            "unit": "PERCENT",
+            "value": -1.0
+           },
+           "lineHeight": {
+            "unit": "PERCENT",
+            "value": 140.0
+           },
+           "textAutoResize": "HEIGHT"
+          }
+         ],
+         "characters": "",
+         "fills": [],
+         "layoutMode": "VERTICAL",
+         "primaryAxisSizingMode": "AUTO",
+         "counterAxisSizingMode": "FIXED",
+         "itemSpacing": 0.0,
+         "primaryAxisAlignItems": "MIN",
+         "counterAxisAlignItems": "MIN",
+         "clipsContent": false,
+         "paddingTop": 16.0,
+         "paddingRight": 16.0,
+         "paddingBottom": 16.0,
+         "paddingLeft": 16.0
+        }
+       ],
+       "characters": "",
+       "fills": [],
+       "layoutMode": "HORIZONTAL",
+       "primaryAxisSizingMode": "FIXED",
+       "counterAxisSizingMode": "AUTO",
+       "itemSpacing": 0.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 0.0,
+       "paddingRight": 0.0,
+       "paddingBottom": 0.0,
+       "paddingLeft": 0.0
+      },
+      {
+       "type": "RECTANGLE",
+       "name": "Divider",
+       "width": 1328,
+       "height": 1,
+       "x": 0,
+       "y": 0,
+       "children": [],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.34901960784313724,
+          "g": 0.4196078431372549,
+          "b": 0.27058823529411763
+         }
+        }
+       ]
+      }
+     ],
+     "characters": "",
+     "fills": [],
+     "layoutMode": "VERTICAL",
+     "primaryAxisSizingMode": "AUTO",
+     "counterAxisSizingMode": "FIXED",
+     "itemSpacing": 0.0,
+     "primaryAxisAlignItems": "MIN",
+     "counterAxisAlignItems": "MIN",
+     "clipsContent": false,
+     "paddingTop": 0.0,
+     "paddingRight": 0.0,
+     "paddingBottom": 0.0,
+     "paddingLeft": 0.0
+    },
+    {
+     "type": "TEXT",
+     "name": "Verification / context note",
+     "width": 1328,
+     "height": 29,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "Published results: Kim et al. (2026), section 4.3, figure 5. No raw trajectories are fabricated.",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.7098039215686275,
+        "g": 0.7333333333333333,
+        "b": 0.6823529411764706
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Medium"
+     },
+     "fontSize": 20.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 145.0
+     },
+     "textAutoResize": "HEIGHT"
+    }
+   ],
+   "characters": "",
+   "fills": [
+    {
+     "type": "SOLID",
+     "color": {
+      "r": 0.09019607843137255,
+      "g": 0.10196078431372549,
+      "b": 0.08235294117647059
+     }
+    }
+   ],
+   "layoutMode": "VERTICAL",
+   "primaryAxisSizingMode": "AUTO",
+   "counterAxisSizingMode": "FIXED",
+   "itemSpacing": 28.0,
+   "primaryAxisAlignItems": "MIN",
+   "counterAxisAlignItems": "MIN",
+   "clipsContent": false,
+   "paddingTop": 56.0,
+   "paddingRight": 56.0,
+   "paddingBottom": 56.0,
+   "paddingLeft": 56.0
+  },
+  {
+   "type": "FRAME",
+   "name": "Implications",
+   "width": 1440,
+   "height": 799,
+   "x": 0,
+   "y": 0,
+   "children": [
+    {
+     "type": "TEXT",
+     "name": "Section label",
+     "width": 1328,
+     "height": 19,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "05 / IMPLICATIONS",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.34901960784313724,
+        "g": 0.4196078431372549,
+        "b": 0.27058823529411763
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Medium"
+     },
+     "fontSize": 16.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 7.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 120.0
+     },
+     "textAutoResize": "HEIGHT"
+    },
+    {
+     "type": "TEXT",
+     "name": "Section heading",
+     "width": 1328,
+     "height": 90,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "Biology as a design reference.",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.09019607843137255,
+        "g": 0.10196078431372549,
+        "b": 0.08235294117647059
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Black"
+     },
+     "fontSize": 86.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -5.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 105.0
+     },
+     "textAutoResize": "HEIGHT",
+     "segments": [
+      {
+       "end": 29,
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.09019607843137255,
+          "g": 0.10196078431372549,
+          "b": 0.08235294117647059
+         }
+        }
+       ],
+       "fontName": {
+        "family": "Inter",
+        "style": "Black"
+       },
+       "fontSize": 86.0,
+       "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -5.0
+       },
+       "lineHeight": {
+        "unit": "PERCENT",
+        "value": 105.0
+       }
+      },
+      {
+       "end": 30,
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.34901960784313724,
+          "g": 0.4196078431372549,
+          "b": 0.27058823529411763
+         }
+        }
+       ],
+       "fontName": {
+        "family": "Inter",
+        "style": "Black"
+       },
+       "fontSize": 86.0,
+       "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -5.0
+       },
+       "lineHeight": {
+        "unit": "PERCENT",
+        "value": 105.0
+       }
+      }
+     ]
+    },
+    {
+     "type": "TEXT",
+     "name": "Study-level significance",
+     "width": 1328,
+     "height": 123,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "The larger study links kinematics to the mechanical limits of the soft feeding organ. The collaborative analysis suggests substantial margins against pressure-induced rupture and bending failure during natural extension.",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.09019607843137255,
+        "g": 0.10196078431372549,
+        "b": 0.08235294117647059
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Regular"
+     },
+     "fontSize": 28.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -1.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 145.0
+     },
+     "textAutoResize": "HEIGHT"
+    },
+    {
+     "type": "FRAME",
+     "name": "Study predictions",
+     "width": 1328,
+     "height": 314,
+     "x": 0,
+     "y": 0,
+     "children": [
+      {
+       "type": "FRAME",
+       "name": "Predicted pressure margin",
+       "width": 429,
+       "height": 314,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "TEXT",
+         "name": "Value",
+         "width": 365.33,
+         "height": 64,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "~50×",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.09019607843137255,
+            "g": 0.10196078431372549,
+            "b": 0.08235294117647059
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Black"
+         },
+         "fontSize": 56.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -4.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 115.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Title",
+         "width": 365.33,
+         "height": 38,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Predicted pressure margin",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.09019607843137255,
+            "g": 0.10196078431372549,
+            "b": 0.08235294117647059
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Bold"
+         },
+         "fontSize": 28.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 135.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Details",
+         "width": 365.33,
+         "height": 96,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Estimated failure pressure compared with observed operating pressure.",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.09019607843137255,
+            "g": 0.10196078431372549,
+            "b": 0.08235294117647059
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Regular"
+         },
+         "fontSize": 22.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -1.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 145.0
+         },
+         "textAutoResize": "HEIGHT"
+        }
+       ],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.7098039215686275,
+          "g": 0.7333333333333333,
+          "b": 0.6823529411764706
+         }
+        }
+       ],
+       "layoutMode": "VERTICAL",
+       "primaryAxisSizingMode": "FIXED",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 14.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 28.0,
+       "paddingRight": 28.0,
+       "paddingBottom": 28.0,
+       "paddingLeft": 28.0
+      },
+      {
+       "type": "FRAME",
+       "name": "Predicted bending margin",
+       "width": 429,
+       "height": 314,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "TEXT",
+         "name": "Value",
+         "width": 365.33,
+         "height": 64,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "~3×",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.09019607843137255,
+            "g": 0.10196078431372549,
+            "b": 0.08235294117647059
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Black"
+         },
+         "fontSize": 56.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -4.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 115.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Title",
+         "width": 365.33,
+         "height": 38,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Predicted bending margin",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.09019607843137255,
+            "g": 0.10196078431372549,
+            "b": 0.08235294117647059
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Bold"
+         },
+         "fontSize": 28.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 135.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Details",
+         "width": 365.33,
+         "height": 64,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Estimated failure strain relative to natural bending strain.",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.09019607843137255,
+            "g": 0.10196078431372549,
+            "b": 0.08235294117647059
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Regular"
+         },
+         "fontSize": 22.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -1.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 145.0
+         },
+         "textAutoResize": "HEIGHT"
+        }
+       ],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.7098039215686275,
+          "g": 0.7333333333333333,
+          "b": 0.6823529411764706
+         }
+        }
+       ],
+       "layoutMode": "VERTICAL",
+       "primaryAxisSizingMode": "FIXED",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 14.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 28.0,
+       "paddingRight": 28.0,
+       "paddingBottom": 28.0,
+       "paddingLeft": 28.0
+      },
+      {
+       "type": "FRAME",
+       "name": "Design implication",
+       "width": 429,
+       "height": 314,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "TEXT",
+         "name": "Value",
+         "width": 365.33,
+         "height": 64,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Soft robotics",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.09019607843137255,
+            "g": 0.10196078431372549,
+            "b": 0.08235294117647059
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Black"
+         },
+         "fontSize": 56.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -4.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 115.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Title",
+         "width": 365.33,
+         "height": 38,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Design implication",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.09019607843137255,
+            "g": 0.10196078431372549,
+            "b": 0.08235294117647059
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Bold"
+         },
+         "fontSize": 28.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 135.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Details",
+         "width": 365.33,
+         "height": 128,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "Consider both deployment and controlled retraction when developing pressure-driven systems.",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.09019607843137255,
+            "g": 0.10196078431372549,
+            "b": 0.08235294117647059
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Regular"
+         },
+         "fontSize": 22.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -1.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 145.0
+         },
+         "textAutoResize": "HEIGHT"
+        }
+       ],
+       "characters": "",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.7098039215686275,
+          "g": 0.7333333333333333,
+          "b": 0.6823529411764706
+         }
+        }
+       ],
+       "layoutMode": "VERTICAL",
+       "primaryAxisSizingMode": "AUTO",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 14.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 28.0,
+       "paddingRight": 28.0,
+       "paddingBottom": 28.0,
+       "paddingLeft": 28.0
+      }
+     ],
+     "characters": "",
+     "fills": [],
+     "layoutMode": "HORIZONTAL",
+     "primaryAxisSizingMode": "FIXED",
+     "counterAxisSizingMode": "AUTO",
+     "itemSpacing": 32.0,
+     "primaryAxisAlignItems": "MIN",
+     "counterAxisAlignItems": "MIN",
+     "clipsContent": false,
+     "paddingTop": 0.0,
+     "paddingRight": 0.0,
+     "paddingBottom": 0.0,
+     "paddingLeft": 0.0
+    },
+    {
+     "type": "TEXT",
+     "name": "Verification / context note",
+     "width": 1328,
+     "height": 29,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "These are collective paper findings and prospective design implications, not personal inventions or validated robot performance.",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.20784313725490197,
+        "g": 0.24705882352941178,
+        "b": 0.16862745098039217
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Medium"
+     },
+     "fontSize": 20.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 145.0
+     },
+     "textAutoResize": "HEIGHT"
+    }
+   ],
+   "characters": "",
+   "fills": [
+    {
+     "type": "SOLID",
+     "color": {
+      "r": 0.9450980392156862,
+      "g": 0.9490196078431372,
+      "b": 0.9254901960784314
+     }
+    }
+   ],
+   "layoutMode": "VERTICAL",
+   "primaryAxisSizingMode": "AUTO",
+   "counterAxisSizingMode": "FIXED",
+   "itemSpacing": 28.0,
+   "primaryAxisAlignItems": "MIN",
+   "counterAxisAlignItems": "MIN",
+   "clipsContent": false,
+   "paddingTop": 56.0,
+   "paddingRight": 56.0,
+   "paddingBottom": 56.0,
+   "paddingLeft": 56.0
+  },
+  {
+   "type": "FRAME",
+   "name": "Publication",
+   "width": 1440,
+   "height": 767,
+   "x": 0,
+   "y": 0,
+   "children": [
+    {
+     "type": "TEXT",
+     "name": "Section label",
+     "width": 1328,
+     "height": 19,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "06 / PUBLICATION",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.9450980392156862,
+        "g": 0.9490196078431372,
+        "b": 0.9254901960784314
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Medium"
+     },
+     "fontSize": 16.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 7.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 120.0
+     },
+     "textAutoResize": "HEIGHT"
+    },
+    {
+     "type": "TEXT",
+     "name": "Section heading",
+     "width": 1328,
+     "height": 90,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "Published research.",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.9450980392156862,
+        "g": 0.9490196078431372,
+        "b": 0.9254901960784314
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Black"
+     },
+     "fontSize": 86.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -5.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 105.0
+     },
+     "textAutoResize": "HEIGHT"
+    },
+    {
+     "type": "FRAME",
+     "name": "Citation card",
+     "width": 1328,
+     "height": 315,
+     "x": 0,
+     "y": 0,
+     "children": [
+      {
+       "type": "TEXT",
+       "name": "Journal",
+       "width": 1264,
+       "height": 24,
+       "x": 0,
+       "y": 0,
+       "children": [],
+       "characters": "BIOINSPIRATION & BIOMIMETICS  /  2026",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.7098039215686275,
+          "g": 0.7333333333333333,
+          "b": 0.6823529411764706
+         }
+        }
+       ],
+       "fontName": {
+        "family": "Inter",
+        "style": "Medium"
+       },
+       "fontSize": 20.0,
+       "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 4.0
+       },
+       "lineHeight": {
+        "unit": "PERCENT",
+        "value": 120.0
+       },
+       "textAutoResize": "HEIGHT"
+      },
+      {
+       "type": "TEXT",
+       "name": "Article title",
+       "width": 1264,
+       "height": 110,
+       "x": 0,
+       "y": 0,
+       "children": [],
+       "characters": "When animals turn inside out: the eversion of bloodworms",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.9450980392156862,
+          "g": 0.9490196078431372,
+          "b": 0.9254901960784314
+         }
+        }
+       ],
+       "fontName": {
+        "family": "Inter",
+        "style": "Bold"
+       },
+       "fontSize": 48.0,
+       "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -3.0
+       },
+       "lineHeight": {
+        "unit": "PERCENT",
+        "value": 115.0
+       },
+       "textAutoResize": "HEIGHT"
+      },
+      {
+       "type": "TEXT",
+       "name": "Citation",
+       "width": 1264,
+       "height": 35,
+       "x": 0,
+       "y": 0,
+       "children": [],
+       "characters": "Kim et al. (including Aditi Abhilash), Bioinspiration & Biomimetics 21(5), 056029. Published 22 October 2026.",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.9450980392156862,
+          "g": 0.9490196078431372,
+          "b": 0.9254901960784314
+         }
+        }
+       ],
+       "fontName": {
+        "family": "Inter",
+        "style": "Regular"
+       },
+       "fontSize": 24.0,
+       "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -1.0
+       },
+       "lineHeight": {
+        "unit": "PERCENT",
+        "value": 145.0
+       },
+       "textAutoResize": "HEIGHT"
+      },
+      {
+       "type": "TEXT",
+       "name": "Read article",
+       "width": 1264,
+       "height": 34,
+       "x": 0,
+       "y": 0,
+       "children": [],
+       "characters": "Read the journal article ↗  ·  10.1088/1748-3190/ae5e34",
+       "fills": [
+        {
+         "type": "SOLID",
+         "color": {
+          "r": 0.9450980392156862,
+          "g": 0.9490196078431372,
+          "b": 0.9254901960784314
+         }
+        }
+       ],
+       "fontName": {
+        "family": "Inter",
+        "style": "Medium"
+       },
+       "fontSize": 25.0,
+       "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0.0
+       },
+       "lineHeight": {
+        "unit": "PERCENT",
+        "value": 135.0
+       },
+       "hyperlink": {
+        "type": "URL",
+        "value": "https://doi.org/10.1088/1748-3190/ae5e34"
+       },
+       "textAutoResize": "HEIGHT"
+      }
+     ],
+     "characters": "",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.20784313725490197,
+        "g": 0.24705882352941178,
+        "b": 0.16862745098039217
+       }
+      }
+     ],
+     "layoutMode": "VERTICAL",
+     "primaryAxisSizingMode": "AUTO",
+     "counterAxisSizingMode": "FIXED",
+     "itemSpacing": 16.0,
+     "primaryAxisAlignItems": "MIN",
+     "counterAxisAlignItems": "MIN",
+     "clipsContent": false,
+     "paddingTop": 32.0,
+     "paddingRight": 32.0,
+     "paddingBottom": 32.0,
+     "paddingLeft": 32.0
+    },
+    {
+     "type": "TEXT",
+     "name": "Verification / context note",
+     "width": 1328,
+     "height": 58,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "Illustrations and summary charts on this page are original reconstructions from published descriptions and summary values. The original figures and raw data are available through the cited article and associated materials where published.",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.7098039215686275,
+        "g": 0.7333333333333333,
+        "b": 0.6823529411764706
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Medium"
+     },
+     "fontSize": 20.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 145.0
+     },
+     "textAutoResize": "HEIGHT"
+    },
+    {
+     "type": "RECTANGLE",
+     "name": "Divider",
+     "width": 1328,
+     "height": 1,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.7098039215686275,
+        "g": 0.7333333333333333,
+        "b": 0.6823529411764706
+       }
+      }
+     ]
+    },
+    {
+     "type": "TEXT",
+     "name": "Back link",
+     "width": 219,
+     "height": 32,
+     "x": 0,
+     "y": 0,
+     "children": [],
+     "characters": "← back to portfolio",
+     "fills": [
+      {
+       "type": "SOLID",
+       "color": {
+        "r": 0.9450980392156862,
+        "g": 0.9490196078431372,
+        "b": 0.9254901960784314
+       }
+      }
+     ],
+     "fontName": {
+      "family": "Inter",
+      "style": "Medium"
+     },
+     "fontSize": 24.0,
+     "letterSpacing": {
+      "unit": "PERCENT",
+      "value": 0.0
+     },
+     "lineHeight": {
+      "unit": "PERCENT",
+      "value": 135.0
+     },
+     "textAutoResize": "WIDTH_AND_HEIGHT"
+    }
+   ],
+   "characters": "",
+   "fills": [
+    {
+     "type": "SOLID",
+     "color": {
+      "r": 0.34901960784313724,
+      "g": 0.4196078431372549,
+      "b": 0.27058823529411763
+     }
+    }
+   ],
+   "layoutMode": "VERTICAL",
+   "primaryAxisSizingMode": "AUTO",
+   "counterAxisSizingMode": "FIXED",
+   "itemSpacing": 28.0,
+   "primaryAxisAlignItems": "MIN",
+   "counterAxisAlignItems": "MIN",
+   "clipsContent": false,
+   "paddingTop": 56.0,
+   "paddingRight": 56.0,
+   "paddingBottom": 56.0,
+   "paddingLeft": 56.0
+  }
+ ],
+ "characters": "",
+ "fills": [
+  {
+   "type": "SOLID",
+   "color": {
+    "r": 0.9450980392156862,
+    "g": 0.9490196078431372,
+    "b": 0.9254901960784314
+   }
+  }
+ ],
+ "layoutMode": "VERTICAL",
+ "primaryAxisSizingMode": "AUTO",
+ "counterAxisSizingMode": "FIXED",
+ "itemSpacing": 0.0,
+ "primaryAxisAlignItems": "MIN",
+ "counterAxisAlignItems": "MIN",
+ "clipsContent": false,
+ "paddingTop": 0.0,
+ "paddingRight": 0.0,
+ "paddingBottom": 0.0,
+ "paddingLeft": 0.0
+}

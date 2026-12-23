@@ -1,0 +1,46 @@
+/* Case studies. Values come from Figma through inline variables (see src/figma_case.py):
+   --w --h --g --p --fs are Figma pixels, --x --y --q place layers inside a drawing. */
+@font-face{font-family:'Inter 3';src:url('/assets/fonts/Inter319-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Inter 3';src:url('/assets/fonts/Inter319-500.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Inter 3';src:url('/assets/fonts/Inter319-500i.woff2') format('woff2');font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:'Inter 3';src:url('/assets/fonts/Inter319-600.woff2') format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Inter 3';src:url('/assets/fonts/Inter319-700.woff2') format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'Inter 3';src:url('/assets/fonts/Inter319-900.woff2') format('woff2');font-weight:900;font-display:swap}
+.case-body{--u:calc(min(100vw,1600px)/1440);font-family:'Inter 3',Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.case-wrap{display:flex;flex-direction:column;align-items:flex-start;box-sizing:border-box;margin:0 auto}
+.t{margin:0;white-space:pre-wrap;flex:none}.t.hug{white-space:pre}.t a{text-decoration:none}
+.node{display:flex;flex:none;box-sizing:border-box;min-width:0}.col{flex-direction:column;align-items:flex-start}.row{align-items:flex-start}
+.mid{align-items:center}.apart{justify-content:space-between}.clip{overflow:hidden}
+.shape,.draw{flex:none}.draw svg{display:block;width:100%;height:100%}
+.case-photo{display:block;object-fit:contain;max-width:none}
+.art{position:relative;container-type:inline-size}
+.art>.at{position:absolute;left:calc(var(--x)*1cqw);top:calc(var(--y)*1cqw)}
+.art>.at:not(.t){width:calc(var(--w)*var(--q)*1cqw);height:calc(var(--h)*var(--q)*1cqw)}
+.art>.t{width:auto;font-size:calc(var(--fs)*var(--q)*1cqw)!important;white-space:pre}
+.table-scroll{flex:none;max-width:100%}
+.t a:hover{text-decoration:underline;text-underline-offset:.2em}
+@media(min-width:1024px){
+.case-wrap{width:calc(1440*var(--u));padding:calc(var(--p)*var(--u));gap:calc(var(--g)*var(--u))}
+.t{font-size:calc(var(--fs)*var(--u));width:calc(var(--w)*var(--u))}.t.hug{width:auto}
+.node{width:calc(var(--w)*var(--u));gap:calc(var(--g)*var(--u));padding:calc(var(--p)*var(--u))}
+.fixed,.t.set{height:calc(var(--h)*var(--u))}
+.row>.col{min-height:calc(var(--h)*var(--u))}.flat{margin-bottom:calc(-1*var(--h)*var(--u))}
+.art{padding:0;height:calc(var(--h)*var(--u))}
+.shape:not(.at),.draw:not(.at),.case-photo:not(.at){width:calc(var(--w)*var(--u));height:calc(var(--h)*var(--u))}
+.line:not(.at){height:max(1px,calc(var(--h)*var(--u)))}
+}
+@media(max-width:1023.98px){
+.case-wrap{padding:clamp(22px,4vw,44px) clamp(20px,4vw,44px);gap:clamp(18px,2.6vw,26px);align-items:stretch}
+.t{font-size:clamp(calc(var(--m)*1px),calc(var(--m)*1px + (var(--fs)*.76 - var(--m))*(100vw - 390px)/634),max(calc(var(--m)*1px),calc(var(--fs)*.76px)));overflow-wrap:break-word}
+.case-title{font-size:clamp(34px,calc(11.4vw),84px)}
+.node{width:100%;gap:min(calc(var(--g)*1px),24px);padding:min(calc(var(--p)*1px),24px)}
+.col,.row:not(.mid){align-items:stretch}
+.row>*{flex:0 1 auto;min-width:0}.row>.node,.row>.t:not(.hug),.row>.shape,.row>.draw{flex:var(--w) 1 0;width:auto}
+.row.stack{flex-wrap:wrap}.row.stack>.node{flex:1 1 min(260px,100%)}
+.t.hug:not(.at){white-space:pre-wrap;min-width:0}.case-nav .eyebrow{text-align:right}.case-nav .back-link{flex:none}
+.art{padding:0;height:auto;aspect-ratio:var(--w)/var(--h)}.row.stack>.art{flex-basis:min(320px,100%)}
+.shape:not(.at),.draw:not(.at),.case-photo:not(.at){width:100%;height:auto;aspect-ratio:var(--w)/var(--h)}.line:not(.at){height:1px;aspect-ratio:auto}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.table{min-width:660px}.table .node{padding:min(calc(var(--p)*1px),12px)}
+}
+@media(max-width:700px){.table-scroll{margin-right:calc(-1*clamp(20px,4vw,44px));max-width:none}}
