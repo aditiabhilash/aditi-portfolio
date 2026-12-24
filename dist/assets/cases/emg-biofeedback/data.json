@@ -2,7 +2,7 @@
  "type": "FRAME",
  "name": "Harvard Bionics — Product case study V2",
  "width": 1440,
- "height": 13736,
+ "height": 13783,
  "x": 0,
  "y": 0,
  "children": [
@@ -10,7 +10,7 @@
    "type": "FRAME",
    "name": "Project header",
    "width": 1440,
-   "height": 760,
+   "height": 807,
    "x": 0,
    "y": 0,
    "children": [
@@ -284,16 +284,16 @@
     {
      "type": "FRAME",
      "name": "Project metadata",
-     "width": 1328,
-     "height": 97,
+     "width": 1200,
+     "height": 144,
      "x": 0,
      "y": 0,
      "children": [
       {
        "type": "FRAME",
        "name": "ROLE",
-       "width": 421.33,
-       "height": 77,
+       "width": 350,
+       "height": 89,
        "x": 0,
        "y": 0,
        "children": [
@@ -371,7 +371,7 @@
        "layoutMode": "VERTICAL",
        "primaryAxisSizingMode": "AUTO",
        "counterAxisSizingMode": "FIXED",
-       "itemSpacing": 8.0,
+       "itemSpacing": 20.0,
        "primaryAxisAlignItems": "MIN",
        "counterAxisAlignItems": "MIN",
        "clipsContent": false,
@@ -383,8 +383,8 @@
       {
        "type": "FRAME",
        "name": "OWNERSHIP",
-       "width": 421.33,
-       "height": 97,
+       "width": 350,
+       "height": 109,
        "x": 0,
        "y": 0,
        "children": [
@@ -462,7 +462,7 @@
        "layoutMode": "VERTICAL",
        "primaryAxisSizingMode": "AUTO",
        "counterAxisSizingMode": "FIXED",
-       "itemSpacing": 8.0,
+       "itemSpacing": 20.0,
        "primaryAxisAlignItems": "MIN",
        "counterAxisAlignItems": "MIN",
        "clipsContent": false,
@@ -474,8 +474,8 @@
       {
        "type": "FRAME",
        "name": "DOMAIN",
-       "width": 421.33,
-       "height": 97,
+       "width": 285,
+       "height": 144,
        "x": 0,
        "y": 0,
        "children": [
@@ -517,11 +517,11 @@
          "type": "TEXT",
          "name": "Metadata value",
          "width": 421.33,
-         "height": 70,
+         "height": 105,
          "x": 0,
          "y": 0,
          "children": [],
-         "characters": "healthtech / human–computer interaction",
+         "characters": "healthtech / \nhuman–computer \ninteraction",
          "fills": [
           {
            "type": "SOLID",
@@ -553,7 +553,98 @@
        "layoutMode": "VERTICAL",
        "primaryAxisSizingMode": "AUTO",
        "counterAxisSizingMode": "FIXED",
-       "itemSpacing": 8.0,
+       "itemSpacing": 20.0,
+       "primaryAxisAlignItems": "MIN",
+       "counterAxisAlignItems": "MIN",
+       "clipsContent": false,
+       "paddingTop": 0.0,
+       "paddingRight": 0.0,
+       "paddingBottom": 0.0,
+       "paddingLeft": 0.0
+      },
+      {
+       "type": "FRAME",
+       "name": "SOURCE CODE",
+       "width": 350,
+       "height": 74,
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "TEXT",
+         "name": "Metadata label",
+         "width": 421.33,
+         "height": 19,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "SOURCE CODE",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.34901960784313724,
+            "g": 0.4196078431372549,
+            "b": 0.27058823529411763
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Medium"
+         },
+         "fontSize": 16.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 5.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 120.0
+         },
+         "textAutoResize": "HEIGHT"
+        },
+        {
+         "type": "TEXT",
+         "name": "Metadata value",
+         "width": 421.33,
+         "height": 35,
+         "x": 0,
+         "y": 0,
+         "children": [],
+         "characters": "github ↗",
+         "fills": [
+          {
+           "type": "SOLID",
+           "color": {
+            "r": 0.09019607843137255,
+            "g": 0.10196078431372549,
+            "b": 0.08235294117647059
+           }
+          }
+         ],
+         "fontName": {
+          "family": "Inter",
+          "style": "Semi Bold"
+         },
+         "fontSize": 27.0,
+         "letterSpacing": {
+          "unit": "PERCENT",
+          "value": -2.0
+         },
+         "lineHeight": {
+          "unit": "PERCENT",
+          "value": 130.0
+         },
+         "textAutoResize": "HEIGHT"
+        }
+       ],
+       "characters": "",
+       "fills": [],
+       "layoutMode": "VERTICAL",
+       "primaryAxisSizingMode": "AUTO",
+       "counterAxisSizingMode": "FIXED",
+       "itemSpacing": 20.0,
        "primaryAxisAlignItems": "MIN",
        "counterAxisAlignItems": "MIN",
        "clipsContent": false,
@@ -568,7 +659,7 @@
      "layoutMode": "HORIZONTAL",
      "primaryAxisSizingMode": "FIXED",
      "counterAxisSizingMode": "AUTO",
-     "itemSpacing": 32.0,
+     "itemSpacing": 24.0,
      "primaryAxisAlignItems": "MIN",
      "counterAxisAlignItems": "MIN",
      "clipsContent": false,

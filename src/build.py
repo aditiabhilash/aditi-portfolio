@@ -38,10 +38,12 @@ def toc(names):
  ticks=''.join(f'<a href="#s{i}"><span>{t}</span></a>' for i,t in enumerate(names))
  rows=''.join(f'<li><a href="#s{i}">{t}</a></li>' for i,t in enumerate(names))
  return f'<div class="progress" aria-hidden="true"></div><nav class="ticks" aria-label="Sections">{ticks}</nav><nav class="toc" aria-label="Sections"><details><summary aria-label="Sections"><span class="at">1</span> / {n}</summary><ol>{rows}</ol></details></nav>'
+# Links that are not set on the Figma text itself.
+links=json.loads((ROOT/'src/figma-links.json').read_text(encoding='utf-8')).get('case_links',{})
 for slug,(title,subtitle,asset,category) in cases.items():
  names=[]
  dat=json.loads((A/'cases'/slug/'data.json').read_text());sections=[]
- for ix,(bg,pad,gap,html) in enumerate(figma_case.render(dat,slug,'/#'+category.lower(),figma_home.go)):
+ for ix,(bg,pad,gap,html) in enumerate(figma_case.render(dat,slug,'/#'+category.lower(),figma_home.go,links.get(slug,{}))):
   dark=sum(int(bg[i:i+2],16) for i in(1,3,5))<384
   names.append(plain(re.search(r'<h[12][^>]*>(.*?)</h[12]>',html,re.S)[1]))
   sections.append(f'<section id="s{ix}" class="case-section {"is-dark" if dark else ""} {"case-intro" if ix==0 else ""}" style="background:{bg}"><div class="case-wrap" style="--p:{pad};--g:{gap}">{html}</div></section>')

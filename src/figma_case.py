@@ -19,7 +19,7 @@ def small(fs):
     for top,px in((100,46),(70,35),(50,40),(32,21),(30,19),(24,17),(22,16),(19,14.5),(0,13)):
         if fs>=top:return px
 class Case:
-    def __init__(s,slug,home,go):s.slug,s.home,s.go=slug,home,go
+    def __init__(s,slug,home,go,links):s.slug,s.home,s.go,s.links=slug,home,go,links
     def runs(s,n):
         """Text with more than one style: the first style is the base, the others become spans."""
         out,i,t=[],0,n['characters'].encode('utf-16-le');G=n['segments']
@@ -36,7 +36,7 @@ class Case:
     def text(s,n,cq=None):
         name,t,fs=n['name'],n['characters'],n['fontSize'];col=paint(n);body=s.go(esc(t))
         if n.get('segments'):body=s.runs(n)
-        link=(n.get('hyperlink') or {}).get('value','')
+        link=(n.get('hyperlink') or {}).get('value','') or s.links.get(t.strip(),'')
         if link.startswith('https://'):body=f'<a href="{esc(link)}" target="_blank" rel="noopener noreferrer">{body}</a>'
         tag,cls='p','t'
         if name=='Project title':tag,cls='h1','t case-title'
@@ -88,6 +88,7 @@ class Case:
         elif head or name.startswith('Row '):cls.append('tr');role=' role="row"'
         elif row and sum(k['type'] in('FRAME','COMPONENT') and k['width']>=240 for k in kids)>1:cls.append('stack')
         if name=='Page navigation':cls.append('case-nav')
+        if name=='Project metadata' and len(kids)==4:cls.append('four')
         out=''
         for i,k in enumerate(kids):
             h=s.draw(k,None)
@@ -95,7 +96,7 @@ class Case:
             out+=h
         body=f'<div class="{" ".join(cls)}"{role} style="{style()}">{out}</div>'
         return f'<div class="table-scroll">{body}</div>' if name=='Editable table' else body
-def render(data,slug,home,go):
+def render(data,slug,home,go,links={}):
     """Yields (background, padding, gap, html) for each top-level section."""
-    c=Case(slug,home,go)
+    c=Case(slug,home,go,links)
     for s in data['children']:yield paint(s) or paint(data),s['paddingLeft'],s['itemSpacing'],''.join(c.draw(k) for k in s['children'])

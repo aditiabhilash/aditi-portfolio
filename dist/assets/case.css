@@ -27,6 +27,8 @@
 .row>.col{min-height:calc(var(--h)*var(--u))}.flat{margin-bottom:calc(-1*var(--h)*var(--u))}
 .art{padding:0;height:calc(var(--h)*var(--u))}
 .shape:not(.at),.draw:not(.at),.case-photo:not(.at){width:calc(var(--w)*var(--u));height:calc(var(--h)*var(--u))}
+/* Four columns: text wraps inside its own column, and the last column's empty space stops at the page margin. */
+.row.four>:last-child{width:calc(271*var(--u))}.row.four .t{max-width:100%}
 .line:not(.at){height:max(1px,calc(var(--h)*var(--u)))}
 }
 @media(max-width:1023.98px){
@@ -37,6 +39,7 @@
 .col,.row:not(.mid){align-items:stretch}
 .row>*{flex:0 1 auto;min-width:0}.row>.node,.row>.t:not(.hug),.row>.shape,.row>.draw{flex:var(--w) 1 0;width:auto}
 .row.stack{flex-wrap:wrap}.row.stack>.node{flex:1 1 min(260px,100%)}
+.row.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
 .t.hug:not(.at){white-space:pre-wrap;min-width:0}.case-nav .eyebrow{text-align:right}.case-nav .back-link{flex:none}
 .art{padding:0;height:auto;aspect-ratio:var(--w)/var(--h)}.row.stack>.art{flex-basis:min(320px,100%)}
 .shape:not(.at),.draw:not(.at),.case-photo:not(.at){width:100%;height:auto;aspect-ratio:var(--w)/var(--h)}.line:not(.at){height:1px;aspect-ratio:auto}
