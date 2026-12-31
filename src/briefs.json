@@ -17,7 +17,7 @@
   },
   "autonomous-scoring-robot": {
     "line": "redesigning an autonomous robotic system to improve performance and reliability.",
-    "skills": ["team leadership", "requirements prioritization", "embedded programming"]
+    "skills": ["requirements prioritization", "embedded programming", "failure analysis"]
   },
   "robotic-motion-control": {
     "line": "modeling and programming automated robotic movement.",
