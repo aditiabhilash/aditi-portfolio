@@ -9,6 +9,7 @@ from html import escape
 from pathlib import Path
 SRC=Path(__file__).resolve().parent
 ARROWS='↗↓↑→←↘↙↖'
+MARGIN=56 # every section's outer edges line up here, whatever small offsets the design has
 esc=lambda s:escape(str(s),quote=True)
 num=lambda v:('%.3f'%v).rstrip('0').rstrip('.') if abs(v)>5e-4 else '0'
 
@@ -24,7 +25,7 @@ class Box:
     def __init__(s,n,o,z):
         b=n['absoluteBoundingBox'];s.n=n;s.id=n['id'];s.z=z;s.type=n['type'];s.text=n.get('characters','')
         s.x=b['x']-o['x'];s.y=b['y']-o['y'];s.w=b['width'];s.h=b['height'];s.cx=s.x+s.w/2;s.cy=s.y+s.h/2
-        s.size=n.get('style',{}).get('fontSize',0)
+        s.size=n.get('style',{}).get('fontSize',0);s.pin=False
     def has(s,o):return s.x-1<=o.cx<=s.x+s.w+1 and s.y-1<=o.cy<=s.y+s.h+1
     @property
     def arrow(s):return s.type=='TEXT' and s.text.strip() in ARROWS and bool(s.text.strip())
@@ -34,8 +35,8 @@ def go(h):
 def key(t):return re.sub(r'[^a-z0-9]+','-',re.sub(f'[{ARROWS}]','',t).lower()).strip('-')
 
 class Page:
-    def __init__(s,snap,cfg,assets,contact,cases):
-        s.snap,s.cfg,s.assets,s.contact,s.cases=snap,cfg,assets,contact,cases
+    def __init__(s,snap,cfg,assets,contact,cases,interests):
+        s.snap,s.cfg,s.assets,s.contact,s.cases,s.interests,s.roles=snap,cfg,assets,contact,cases,interests,[]
         s.css=[];s.desk=[];s.wires={};s.warn=[];s.unit='u'
     # ---- CSS for one layer
     def place(s,b,extra='',size=True,anchor=None,dx=0,dy=0):
@@ -45,6 +46,7 @@ class Page:
             if a=='left':pos=f'left:calc({num(b.x)}*var(--u))'
             elif a=='right':pos=f'right:calc({num(s.W-s.edge)}*var(--u) + {num(s.edge-b.x-b.w)}*{U})'
             else:pos=f'left:calc(50% + {num(b.x-s.W/2)}*{U})'
+        elif b.pin:pos=f'right:calc({num(s.W-b.x-b.w)}*{U})'
         else:pos=f'left:calc({num(b.x+dx)}*{U})'
         r=f'{pos};top:calc({num(b.y+dy)}*{U});z-index:{b.z};'
         if size:r+=f'width:calc({num(b.w)}*{U});height:calc({num(b.h)}*{U});'
@@ -125,7 +127,20 @@ class Page:
             out.append(b)
         s.rows=[]
         for n in sec.get('children',[]):walk(n,1)
-        return out
+        s.square(out);return out
+    def square(s,L):
+        """Line outer edges up on the page margin. Oversized headings keep their optical offset, so their letters line up."""
+        rings=[(e,a) for e in L if e.type=='ELLIPSE' for a in L if a.arrow and e.has(a)];held={id(a) for _,a in rings}
+        for b in L:
+            x,w=b.x,b.w;end=s.W-MARGIN;big=b.size>100
+            if id(b) in held:continue # moves with its circle, below
+            if b.type=='LINE' and w>.8*s.W:b.x,b.w=MARGIN,end-MARGIN
+            elif abs(x-MARGIN)<=10 and w<.8*s.W:b.x=48 if big else MARGIN
+            elif abs(x+w-end)<=16 and not image(b.n) and (b.arrow or b.type=='ELLIPSE' or b.type=='TEXT' and b.n['style'].get('textAutoResize')=='WIDTH_AND_HEIGHT'):
+                b.x=end-w;b.pin=b.type=='TEXT'
+                for e,a in rings:
+                    if e is b:a.x+=b.x-x;a.cx+=b.x-x
+            b.cx+=b.x-x+(b.w-w)/2
     def button(s,L,cls,href,label):
         """A circle with an arrow in it."""
         for e in L:
@@ -181,10 +196,19 @@ class Page:
             lines=[x for x in b.text.split('\n') if x.strip()]
             if lines and all(s.link(x) or key(x) in s.contact for x in lines):
                 take(b);s.place(b,s.font(b),size=False);h+=f'<div class="hero-social" data-n="{b.id}">'+''.join(s.anchor(x,go(esc(x))) for x in lines)+'</div>'
-            elif len(lines)>1:take(b);h+=s.txt(b,'div','hero-roles')
+            elif len(lines)>1:
+                take(b);t=s.txt(b,'div','hero-roles')
+                for x in map(str.strip,lines): # the words that open a description; same text, same place
+                    if key(x) in s.interests:t=t.replace(esc(x),f'<button type="button" class="role" data-interest="{key(x)}" aria-expanded="false" aria-controls="interest-{key(x)}">{esc(x)}</button>',1);s.roles.append(x)
+                if s.roles:t=t[:-6]+'<span class="explore"><span class="by-mouse">click to explore</span><span class="by-touch">tap to explore</span></span></div>'
+                h+=t
         h+=btn+s.rest(L);H=sec['absoluteBoundingBox']['height']
         s.css.append(f'.home-body .hero{{background:{paint(sec) or "transparent"}}}');s.desk.append(f'.home-body .hero{{height:calc({num(H)}*var(--hu))}}')
-        return f'<header class="hero" id="top">{h}</header>'
+        return f'<header class="hero" id="top">{h}</header>'+s.about()
+    def about(s):
+        """What each hero word opens. The text comes from src/interests.json, and home.js places it beside the words."""
+        if not s.roles:return ''
+        return '<div class="interest" aria-live="polite">'+''.join(f'<p id="interest-{key(x)}">{esc(s.interests[key(x)])}</p>' for x in s.roles)+'</div>'
     def cards(s,L,sid):
         """A colour field, whatever clip sits on it, and the captions under it."""
         rects=[b for b in L if b.type in('RECTANGLE','FRAME') and b.w>120 and b.h>80]
@@ -210,7 +234,9 @@ class Page:
             h=f'<div class="media{" over" if spill else ""}" data-n="{f.id}">{img}</div>'
             if words or arrows:h+='<div class="card-caption">'+(s.txt(words[0]) if words else '')+''.join(s.txt(a,cls='arrow') for a in arrows)+'</div>'
             h+=''.join(s.txt(t,'div','card-subtitle') for t in words[1:])
-            if slug:h=f'<a class="project-card" href="/case-studies/{slug}/" aria-label="Read case study: {esc(title)}">{h}</a>'
+            if slug: # the whole card is the link, including the gaps between picture and caption
+                t=words+arrows+[f];h=s.hit(f.x,f.y,max(b.x+b.w for b in t)-f.x,max(b.y+b.h for b in t)-f.y,f.id.replace(':','-'))+h
+                h=f'<a class="project-card" href="/case-studies/{slug}/" aria-label="Read case study: {esc(title)}">{h}</a>'
             else:h=f'<div class="project-card future">{h}</div>'
             out.append((f,h))
         out.sort(key=lambda c:(round(c[0].y/40),c[0].x));return out
@@ -363,4 +389,4 @@ def wireframe(b,warn):
 
 def render(contact,cases):
     J=lambda f:json.loads((SRC/f).read_text(encoding='utf-8'))
-    p=Page(J('figma.json'),J('figma-links.json'),J('figma-assets.json'),contact,cases);return (*p.render(),list(dict.fromkeys(p.warn)))
+    p=Page(J('figma.json'),J('figma-links.json'),J('figma-assets.json'),contact,cases,J('interests.json'));return (*p.render(),list(dict.fromkeys(p.warn)))

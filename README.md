@@ -22,7 +22,7 @@ Two further projects, signal and relay, are in progress.
 ## Highlights
 
 - **Design fidelity.** Position, size, color, type and copy come from the Figma layers instead of being recreated by hand.
-- **Interactive wireframes.** The homepage line art is drawn on canvas from the original Figma curves. The hero turns in 3D with the cursor.
+- **Interactive wireframes.** The homepage line art is drawn on canvas from the original Figma curves. The hero leans toward the cursor and can be dragged to rotate in 3D, and pointing at product, strategy or engineering reshapes it. Clicking one opens a short description beside the words.
 - **Considered motion.** Scroll reveals, count-up metrics, section navigation and page transitions, all switched off for visitors who prefer reduced motion.
 - **Responsive.** Exact Figma proportions on desktop, with separate layouts for tablet and phone.
 - **No runtime dependencies.** No framework, package manager or third-party scripts.
@@ -95,7 +95,8 @@ dist/                      The finished site, ready for any static host
     figma.css              Homepage layout (generated)
     wireframe-data.js      Homepage curves (generated)
     home.css, case.css     Smaller layouts and shared styles
-    motion.css, site.js    Interactions
+    motion.css, site.js    Shared interactions
+    home-motion.css, home.js  Homepage interactions
     cases/                 Case-study layer data and images
     home/, fonts/          Homepage media and fonts
 src/
@@ -107,6 +108,7 @@ src/
   figma_import.py          Case-study import
   figma-links.json         Which card opens which case study
   contact.json             Contact links
+  interests.json           Text behind the three hero words
 ```
 
 Files marked as generated are overwritten on every build.

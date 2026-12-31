@@ -1,0 +1,80 @@
+/* Homepage interactions. Loaded after motion.css (shared with the case studies) and home.css.
+   Everything moves with transform, opacity or a mask, so nothing changes size or position. */
+
+/* Hero: the wireframe can be turned. Vertical swipes still scroll the page. */
+.hero-art,.hero-name,.hero .wireframe{touch-action:pan-y pinch-zoom}
+
+/* Project cards */
+.media.over{overflow:clip;overflow-clip-margin:1px}
+.project-card .media img{transition:scale .6s var(--out)}
+.project-card .hit{outline:none!important}
+.project-card:focus-visible .media{-webkit-mask:none!important;mask:none!important}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+.project-card:hover .media img,.project-card:focus-visible .media img{scale:1.035}
+}
+@media(hover:none) and (prefers-reduced-motion:no-preference){a.project-card:active .media img{scale:1.025}}
+
+/* Diagonal arrows lift up and to the right, everywhere on the page. */
+.home-body .go:has([data-a="↗"]){clip-path:none}
+.home-body .go [data-a="↗"]{--x:.11em;--y:-.11em;transition-duration:.35s}.home-body .go [data-a="↗"]::after{content:none}
+@media(prefers-reduced-motion:no-preference){.home-body a:focus-visible .go [data-a="↗"]{transform:translate(var(--x),var(--y))}}
+
+/* One underline for every text link, drawn from the left. The navigation keeps it under the current section. */
+.home-body :is(.hero nav a>[data-n],.hero-social a,.publication strong,a.contact-row>[data-n]:not(.external),a.project-card .card-caption>:first-child){background:linear-gradient(currentColor,currentColor) 0 94%/0 max(1px,.055em) no-repeat;transition:background-size .4s var(--out),color .2s}
+.home-body :is(.hero nav a[aria-current]>[data-n],a:focus-visible>[data-n]:not(.external,.arrow),.hero-social a:focus-visible,.publication:focus-visible strong,a.project-card:focus-visible .card-caption>:first-child){background-size:100% max(1px,.055em)}
+@media(hover:hover){.home-body :is(.hero nav a:hover>[data-n],.hero-social a:hover,.publication:hover strong,a.contact-row:hover>[data-n]:not(.external),a.project-card:hover .card-caption>:first-child){background-size:100% max(1px,.055em)}
+.home-body .contact-row:hover>[data-n]:not(.external){translate:none}}
+.home-body :is(.scroll-arrow,.top-arrow)>[data-n]{background:none!important}
+
+/* Hero words: buttons that keep the design's text exactly as it is. */
+.role{-webkit-appearance:none;appearance:none;margin:0;padding:0;border:0;border-radius:0;background:none;color:inherit;font:inherit;letter-spacing:inherit;text-align:left;cursor:pointer}
+.role{position:relative;display:inline;vertical-align:baseline;white-space:inherit;touch-action:manipulation}
+.role::after{content:"";position:absolute;inset:0 -40px 0 -20px}.role:first-child::after{top:-14px}.role:last-of-type::after{bottom:-6px}
+.role{transition:color .3s ease}.home-body :is(.role[aria-expanded=true],.role.hot){color:var(--olive)}
+.home-body .role:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+
+/* Caption under the words. It hangs below them, so nothing else moves. */
+.explore{position:absolute;left:0;top:calc(100% + 12px);color:var(--olive);font-size:14px;font-weight:400;line-height:1.2;letter-spacing:0;white-space:nowrap;transition:opacity .3s ease}.hero-roles.open .explore{opacity:0}
+.by-touch{display:none}@media(hover:none){.by-mouse{display:none}.by-touch{display:inline}}
+
+/* The description a word opens. home.js measures the space around the words and sets its place and width;
+   it unfolds from the top while it fades in. The three texts share one cell, so switching only cross-fades. */
+.interest{position:absolute;z-index:3;left:0;top:0;display:grid;color:var(--ink);font-size:clamp(15px,4.1vw,16px);font-weight:400;line-height:1.45;letter-spacing:-.018em;opacity:0;visibility:hidden;clip-path:inset(0 -8px 100%);transition:opacity .3s ease,clip-path .3s var(--both),visibility 0s .3s}
+.interest.open{opacity:1;visibility:visible;clip-path:inset(0 -8px);transition-delay:0s}
+.interest p{grid-area:1/1;margin:0;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s}
+.interest p.on{opacity:1;visibility:inherit;transition-delay:0s}
+.interest.above p{align-self:end}
+.interest p::before{content:"";float:right;width:var(--cut,0);height:var(--deep,0)}
+.hero{transition:margin-bottom .3s var(--both)}.hero-roles,.hero .shape{transition:translate .3s var(--both)}
+@media(min-width:761px){.interest{font-size:clamp(16px,17*var(--hu),18px)}}
+/* Short phones have no room for both, so the links and arrow step aside while a description is open. */
+.hero :is(.hero-social,.scroll-arrow){transition:opacity .3s ease,visibility 0s,background .2s}.hero.tight :is(.hero-social,.scroll-arrow){opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s}
+@media(prefers-reduced-motion:reduce){.interest,.interest p,.hero,.hero-roles,.hero .shape,.explore,.role,.hero :is(.hero-social,.scroll-arrow){transition:none!important}}
+@media(max-width:760px){.interest{line-height:1.4}.hero-roles .explore{left:12px;top:calc(100% + 10px)}}
+
+/* Reading progress */
+.read{position:fixed;z-index:20;inset:0 0 auto;height:2px;background:var(--olive);transform:scaleX(0);transform-origin:0 0;pointer-events:none;transition:background .3s}
+.read.on-olive{background:var(--sage)}
+
+/* Reveals, once each. Headings rise from behind a fixed edge: the mask moves opposite to the text. */
+.motion .home-body .display{clip-path:inset(-5% -5% 103% -5%);translate:0 115%;transition:clip-path .6s var(--out),translate .6s var(--out)}
+.motion .home-body .display.in{clip-path:inset(-5% -5% -12% -5%);translate:none}
+.motion .home-body .project-card .media{transition-duration:.6s;transition-delay:var(--s,0s)}
+.motion .home-body .project-card :is(.card-caption,.card-subtitle){transition:opacity .4s ease calc(var(--s,0s) + .12s)}
+.even-grid>:nth-child(2),.side>:nth-child(1){--s:.09s}.even-grid>:nth-child(3),.side>:nth-child(2){--s:.18s}.side>:nth-child(3){--s:.27s}.side>:nth-child(4){--s:.36s}
+.motion .home-body .rule{transition-duration:.6s}.contact-links~.rule:nth-of-type(2){transition-delay:.08s}.contact-links~.rule:nth-of-type(3){transition-delay:.16s}
+.motion :is(.about-copy>*,.experience [data-n],.publication [data-n],.contact-row>[data-n]):not(.in){opacity:0}
+.motion :is(.about-copy>*,.experience [data-n],.publication [data-n],.contact-row>[data-n]).in{animation:rise .55s var(--out) var(--s,0s) backwards}
+.motion .home-body .still{transition:none!important;animation:none!important}
+@keyframes rise{from{opacity:0;translate:0 18px}}
+@media print{.motion .home-body *{opacity:1!important;clip-path:none!important;translate:none!important;-webkit-mask:none!important;mask:none!important}.read{display:none}}
+
+/* Phones draw the dividers as borders, so the same line is drawn on top of a clear border. */
+@media(max-width:760px){
+.motion :is(.publication,.experience,.contact-row){position:relative;border-top-color:transparent}
+.motion :is(.publication,.experience,.contact-row)::before{content:"";position:absolute;inset:-1px 0 auto;height:1px;background:var(--line);transform-origin:0 0}
+.motion :is(.publication,.experience){--line:var(--rule)}.motion .contact-row{--line:var(--row-rule)}
+.motion :is(.publication,.experience,.contact-row):not(:has(.in))::before{transform:scaleX(0)}
+.motion :is(.publication,.experience,.contact-row):has(.in)::before{transition:transform .6s var(--both)}
+.motion :is(.publication,.experience,.contact-row):has(.still)::before{transition:none}
+}
