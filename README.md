@@ -109,6 +109,7 @@ src/
   figma-links.json         Which card opens which case study
   contact.json             Contact links
   interests.json           Text behind the three hero words
+  briefs.json              Summaries on the project cards
 ```
 
 Files marked as generated are overwritten on every build.

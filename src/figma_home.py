@@ -35,8 +35,8 @@ def go(h):
 def key(t):return re.sub(r'[^a-z0-9]+','-',re.sub(f'[{ARROWS}]','',t).lower()).strip('-')
 
 class Page:
-    def __init__(s,snap,cfg,assets,contact,cases,interests):
-        s.snap,s.cfg,s.assets,s.contact,s.cases,s.interests,s.roles=snap,cfg,assets,contact,cases,interests,[]
+    def __init__(s,snap,cfg,assets,contact,cases,interests,briefs):
+        s.snap,s.cfg,s.assets,s.contact,s.cases,s.interests,s.briefs,s.roles=snap,cfg,assets,contact,cases,interests,briefs,[]
         s.css=[];s.desk=[];s.wires={};s.warn=[];s.unit='u'
     # ---- CSS for one layer
     def place(s,b,extra='',size=True,anchor=None,dx=0,dy=0):
@@ -230,16 +230,26 @@ class Page:
                 fit={'FIT':'contain'}.get(image(c.n).get('scaleMode'),'cover')
                 alt=f'{title} — conceptual illustration'
                 img+=f'<img {s.src(image(c.n))} alt="{esc(alt)}" loading="lazy" style="left:{num((c.x-f.x)/f.w*100)}%;top:{num((c.y-f.y)/f.h*100)}%;width:{num(c.w/f.w*100)}%;height:{num(c.h/f.h*100)}%;object-fit:{fit}">'
+            bid,brief=s.brief(title,slug,paint(f.n))
             s.place(f);s.css.append(f'.home-body [data-n="{f.id}"]{{background:{paint(f.n) or "transparent"};aspect-ratio:{num(f.w)}/{num(f.h)}}}')
-            h=f'<div class="media{" over" if spill else ""}" data-n="{f.id}">{img}</div>'
+            h=f'<div class="media{" over" if spill else ""}" data-n="{f.id}">{img}{brief}</div>'
             if words or arrows:h+='<div class="card-caption">'+(s.txt(words[0]) if words else '')+''.join(s.txt(a,cls='arrow') for a in arrows)+'</div>'
             h+=''.join(s.txt(t,'div','card-subtitle') for t in words[1:])
-            if slug: # the whole card is the link, including the gaps between picture and caption
+            if slug or brief: # the whole card responds, including the gaps between picture and caption
                 t=words+arrows+[f];h=s.hit(f.x,f.y,max(b.x+b.w for b in t)-f.x,max(b.y+b.h for b in t)-f.y,f.id.replace(':','-'))+h
-                h=f'<a class="project-card" href="/case-studies/{slug}/" aria-label="Read case study: {esc(title)}">{h}</a>'
+            if slug:h=f'<a class="project-card" href="/case-studies/{slug}/" aria-label="Read case study: {esc(title)}"{bid}>{h}</a>'
             else:h=f'<div class="project-card future">{h}</div>'
             out.append((f,h))
         out.sort(key=lambda c:(round(c[0].y/40),c[0].x));return out
+    def brief(s,title,slug,field):
+        """The summary a card shows on hover, focus or tap. The text comes from src/briefs.json."""
+        k=max((k for k in s.briefs if key(title).startswith(k)),key=len,default=None)
+        if not k:return '',''
+        d=s.briefs[k];i='brief-'+k;about=f' aria-describedby="{i}"'
+        light=re.match(r'#[0-9a-f]{6}$',field or '') and sum(int(field[i:i+2],16)*w for i,w in((1,.3),(3,.59),(5,.11)))>140 # dark text on light cards
+        h=f'<div class="brief{" on-light" if light else ""}" id="{i}"><p>{esc(d["line"])}</p><ul class="skills" role="list">'+''.join(f'<li>{esc(x)}</li>' for x in d['skills'])+'</ul></div>'
+        # A finished project's card is a link already. The others get an invisible control, so keyboards and touch can reach the summary.
+        return about,h if slug else f'<button type="button" class="peek" aria-label="About {esc(title)}" aria-expanded="false"{about}></button>'+h
     def hit(s,x,y,w,h,k):
         s.desk.append(f'.home-body .hit-{k}{{position:absolute;left:calc({num(x)}*var(--u));top:calc({num(y)}*var(--u));width:calc({num(w)}*var(--u));height:calc({num(h)}*var(--u))}}');return f'<span class="hit hit-{k}"></span>'
     def section(s,sec,sid):
@@ -389,4 +399,4 @@ def wireframe(b,warn):
 
 def render(contact,cases):
     J=lambda f:json.loads((SRC/f).read_text(encoding='utf-8'))
-    p=Page(J('figma.json'),J('figma-links.json'),J('figma-assets.json'),contact,cases,J('interests.json'));return (*p.render(),list(dict.fromkeys(p.warn)))
+    p=Page(J('figma.json'),J('figma-links.json'),J('figma-assets.json'),contact,cases,J('interests.json'),J('briefs.json'));return (*p.render(),list(dict.fromkeys(p.warn)))

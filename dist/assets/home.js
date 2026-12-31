@@ -205,6 +205,38 @@
  });
  addEventListener('pagehide',()=>cards.forEach(off=>off()));calm.addEventListener('change',()=>cards.forEach(off=>off()));
 
+ // ---- Project cards, summaries: the artwork makes way for a short summary. One card at a time, for mouse, keyboard and touch alike.
+ const briefs=$$('.brief').map(b=>b.closest('.project-card'));
+ if(briefs.length){
+  let shown=null,touch=false;
+  // Sizes and centres the artwork in whatever space the text leaves, so one rule serves every card shape.
+  const fit=card=>{
+   const media=$('.media',card),img=$('img',media),free=media.clientHeight-$('.brief',card).offsetHeight,h=img.offsetHeight;
+   media.style.setProperty('--fit',Math.max(.42,Math.min(.72,free/h*(media.clientWidth>media.clientHeight*1.3?1.1:1.3))).toFixed(3));media.style.setProperty('--lift',(free/2+3-img.offsetTop-h/2).toFixed(1)+'px');
+  };
+  const show=card=>{
+   if(card===shown)return;shown=card;if(card)fit(card);
+   briefs.forEach(c=>{c.classList.toggle('open',c===card);$('.peek',c)?.setAttribute('aria-expanded',c===card)});
+  };
+  const inside=(card,e)=>{const r=$('.media',card).getBoundingClientRect();return e.clientX>=r.left&&e.clientX<=r.right&&e.clientY>=r.top&&e.clientY<=r.bottom};
+  document.addEventListener('pointerdown',e=>{touch=e.pointerType!=='mouse'},{capture:true,passive:true});
+  briefs.forEach(card=>{
+   const peek=$('.peek',card),hide=()=>{if(shown===card)show(null)};
+   card.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')show(card)});
+   card.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')hide()});
+   card.addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))show(card)});
+   card.addEventListener('focusout',hide);
+   card.addEventListener('click',e=>{
+    if(peek){if(touch||!e.detail)show(shown===card?null:card)}
+    else if(e.detail&&touch&&shown!==card&&inside(card,e)){e.preventDefault();show(card)} // first tap shows the summary, the next one opens the case study; the title always opens it
+   });
+  });
+  document.addEventListener('click',e=>{if(touch&&shown&&!shown.contains(e.target))show(null)});
+  document.addEventListener('keydown',e=>{touch=false;if(e.key==='Escape')show(null)});
+  addEventListener('resize',()=>{if(shown)fit(shown)});
+  addEventListener('pagehide',()=>show(null));
+ }
+
  // Cards and rows are placed layer by layer, so the link itself has no box for the browser to scroll to.
  // The browser starts scrolling to the wrong place, so take over once it has begun, and check again after it ends.
  $$('a.project-card,a.publication,a.contact-row').forEach(a=>a.addEventListener('focus',()=>{

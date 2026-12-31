@@ -1,0 +1,46 @@
+{
+  "signal": {
+    "line": "decision intelligence for marketplace operations.",
+    "skills": ["market analysis", "competitive research", "feature prioritization", "sql & analytics"]
+  },
+  "emg-biofeedback-platform": {
+    "line": "personalized muscle training through interactive gameplay.",
+    "skills": ["user discovery", "requirements definition", "product iteration", "usability testing"]
+  },
+  "relay": {
+    "line": "enterprise ai agent evaluation and deployment readiness.",
+    "skills": ["competitive analysis", "product strategy", "ai evaluation", "risk assessment"]
+  },
+  "robotic-workcell-optimization": {
+    "line": "reducing operational disruptions through maintenance-focused design.",
+    "skills": ["root cause analysis", "cost-benefit analysis", "process optimization", "prototype validation"]
+  },
+  "autonomous-scoring-robot": {
+    "line": "redesigning an autonomous robotic system to improve performance and reliability.",
+    "skills": ["team leadership", "requirements prioritization", "embedded programming"]
+  },
+  "robotic-motion-control": {
+    "line": "modeling and programming automated robotic movement.",
+    "skills": ["mathematical modeling", "algorithm development", "matlab programming"]
+  },
+  "bloodworm-eversion": {
+    "line": "investigating biological mechanisms for bio-inspired engineering.",
+    "skills": ["experimental research", "kinematic analysis", "data visualization", "biomechanics"]
+  },
+  "product-analytics": {
+    "line": "investigating how engineers evaluate early-stage product concepts.",
+    "skills": ["survey design", "quantitative analysis", "product evaluation"]
+  },
+  "manufacturing": {
+    "line": "developing robotic solutions for aerospace manufacturing.",
+    "skills": ["robotic systems", "fixture design", "technical development"]
+  },
+  "systems-modeling": {
+    "line": "modeling complex aerospace systems and subsystem requirements.",
+    "skills": ["systems engineering", "mbse & sysml", "system architecture"]
+  },
+  "emg-biofeedback": {
+    "line": "investigating independent muscle activation for sensorimotor training.",
+    "skills": ["signal processing", "experimental design", "human-machine interaction"]
+  }
+}

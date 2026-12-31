@@ -111,6 +111,7 @@
 .home-body [data-n="4:11"]{position:absolute;left:calc(56*var(--u));top:calc(774*var(--u));z-index:7;font-size:calc(30*var(--u));line-height:1.1;white-space:pre;}
 .home-body [data-n="4:19"]{position:absolute;left:calc(443*var(--u));top:calc(774*var(--u));z-index:10;font-size:calc(30*var(--u));line-height:1.5;white-space:pre;}
 .home-body [data-n="4:26"]{position:absolute;left:calc(56*var(--u));top:calc(819*var(--u));z-index:13;font-size:calc(20*var(--u));line-height:1.5;white-space:pre;}
+.home-body .hit-4-5{position:absolute;left:calc(56*var(--u));top:calc(340*var(--u));width:calc(416*var(--u));height:calc(509*var(--u))}
 .home-body [data-n="4:6"]{position:absolute;left:calc(512*var(--u));top:calc(340*var(--u));z-index:3;width:calc(416*var(--u));height:calc(412*var(--u));}
 .home-body [data-n="4:12"]{position:absolute;left:calc(512*var(--u));top:calc(774*var(--u));z-index:8;font-size:calc(30*var(--u));line-height:1.1;white-space:pre;}
 .home-body [data-n="4:21"]{position:absolute;left:calc(899*var(--u));top:calc(774*var(--u));z-index:11;font-size:calc(30*var(--u));line-height:1.5;white-space:pre;}
@@ -120,6 +121,7 @@
 .home-body [data-n="4:14"]{position:absolute;left:calc(968*var(--u));top:calc(774*var(--u));z-index:9;font-size:calc(30*var(--u));line-height:1.1;white-space:pre;}
 .home-body [data-n="4:23"]{position:absolute;right:calc(56*var(--u));top:calc(774*var(--u));z-index:12;font-size:calc(30*var(--u));line-height:1.5;white-space:pre;}
 .home-body [data-n="4:29"]{position:absolute;left:calc(971*var(--u));top:calc(819*var(--u));z-index:15;font-size:calc(20*var(--u));line-height:1.5;white-space:pre;}
+.home-body .hit-4-8{position:absolute;left:calc(968*var(--u));top:calc(340*var(--u));width:calc(416*var(--u));height:calc(509*var(--u))}
 .home-body #engineering .wrap{height:calc(900*var(--u))}
 .home-body [data-n="4:33"]{position:absolute;left:calc(56*var(--u));top:calc(48*var(--u));z-index:2;font-size:calc(22*var(--u));line-height:1.1;white-space:pre;}
 .home-body [data-n="4:31"]{position:absolute;left:calc(48*var(--u));top:calc(100*var(--u));z-index:1;font-size:calc(180*var(--u));line-height:1.1;white-space:pre;}

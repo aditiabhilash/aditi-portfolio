@@ -9,15 +9,44 @@
 .project-card .media img{transition:scale .6s var(--out)}
 .project-card .hit{outline:none!important}
 .project-card:focus-visible .media{-webkit-mask:none!important;mask:none!important}
-@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
-.project-card:hover .media img,.project-card:focus-visible .media img{scale:1.035}
+
+/* Project cards: the artwork moves up and a summary rises from the bottom edge, in the card's own colour.
+   Text sizes follow the card's size, so it fits every shape and the card never changes. home.js sets --fit and --lift. */
+.media:has(.brief){container-type:size}
+.project-card .media:has(.brief) img{transition:scale .36s var(--both),translate .36s var(--both)}
+.home-body .project-card.open .media:has(.brief) img{scale:var(--fit,.7);translate:0 var(--lift,-25%)}
+.open .media.over{overflow-clip-margin:0px}
+.brief{position:absolute;z-index:1;inset:auto 0 0;padding:0 clamp(12px,6.25cqw,28px) clamp(11px,6cqw,26px);background:inherit;color:var(--cream);translate:0 100%;visibility:hidden;pointer-events:none;transition:translate .36s var(--both),visibility 0s .36s}
+.open .brief{translate:none;visibility:visible;transition-delay:0s}
+.brief.on-light{color:var(--ink)}
+.brief p{margin:0;padding-top:clamp(8px,3cqw,14px);font-size:clamp(12.5px,7px + 2.9cqw,20px);font-weight:500;line-height:1.25;letter-spacing:-.03em;text-wrap:balance}
+.skills{position:relative;margin:clamp(6px,3.6cqw,17px) 0 0;padding:clamp(6px,3.4cqw,16px) 0 0;list-style:none;font-size:clamp(12px,8.5px + 1.65cqw,16px);font-weight:400;line-height:1.45;letter-spacing:-.02em}
+.skills::before{content:"";position:absolute;inset:0 0 auto;height:1px;background:var(--sage);opacity:.45}.on-light .skills::before{background:var(--ink);opacity:.3}
+.peek{-webkit-appearance:none;appearance:none;position:absolute;z-index:2;inset:0;margin:0;padding:0;border:0;border-radius:0;background:none;cursor:auto;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.home-body .peek:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+/* Half-width Product cards on phones. */
+@container (max-width:200px){.brief p{line-height:1.2}.skills{line-height:1.3}}
+@container (max-width:145px){.brief{padding:0 8px 8px}.brief p,.skills{font-size:11px;line-height:1.2}.brief p{padding-top:6px;letter-spacing:-.04em}}
+/* The large Engineering and Research cards, once they get short. */
+@container (min-aspect-ratio:5/4) and (max-height:380px){.brief{padding-bottom:6cqh}.brief p{font-size:min(20px,5px + 4.2cqh)}.skills{margin-top:3.6cqh;padding-top:3.4cqh;font-size:min(16px,8px + 2.2cqh);line-height:1.4}}
+/* Wide, short cards: the smaller ones in Engineering and Research. */
+@container (min-aspect-ratio:13/10) and (max-height:245px){
+.brief{padding:0 clamp(7px,5cqw,24px) clamp(5px,6cqh,14px)}
+.brief p{padding-top:clamp(3px,3.5cqh,9px);font-size:max(10px,6px + 2.9cqh + .7cqw);line-height:1.2}
+.skills{margin-top:clamp(3px,3.6cqh,9px);padding-top:clamp(3px,3.4cqh,8px);font-size:max(11px,7px + 2.2cqh + .4cqw);line-height:1.3}
 }
-@media(hover:none) and (prefers-reduced-motion:no-preference){a.project-card:active .media img{scale:1.025}}
+@container (min-aspect-ratio:13/10) and (max-width:200px){.brief p{font-size:11px;letter-spacing:-.045em}.skills{line-height:1.25}}
+@container (min-aspect-ratio:13/10) and (max-width:160px){.brief p,.skills{font-size:10.5px;line-height:1.18}}
+@container (min-aspect-ratio:13/10) and (max-width:145px){.brief{padding:0 6px 5px}.brief p,.skills{font-size:9.75px;line-height:1.15;letter-spacing:-.05em}}
 
 /* Diagonal arrows lift up and to the right, everywhere on the page. */
 .home-body .go:has([data-a="↗"]){clip-path:none}
 .home-body .go [data-a="↗"]{--x:.11em;--y:-.11em;transition-duration:.35s}.home-body .go [data-a="↗"]::after{content:none}
 @media(prefers-reduced-motion:no-preference){.home-body a:focus-visible .go [data-a="↗"]{transform:translate(var(--x),var(--y))}}
+
+/* On project cards the arrow is part of the reveal: same trigger, same timing, 3px up and to the right. */
+.home-body .project-card .go [data-a="↗"]{--x:3px;--y:-3px;transform:none;transition:transform .36s var(--both)}
+@media(prefers-reduced-motion:no-preference){.home-body .project-card.open .go [data-a="↗"]{transform:translate(var(--x),var(--y))}}
 
 /* One underline for every text link, drawn from the left. The navigation keeps it under the current section. */
 .home-body :is(.hero nav a>[data-n],.hero-social a,.publication strong,a.contact-row>[data-n]:not(.external),a.project-card .card-caption>:first-child){background:linear-gradient(currentColor,currentColor) 0 94%/0 max(1px,.055em) no-repeat;transition:background-size .4s var(--out),color .2s}
