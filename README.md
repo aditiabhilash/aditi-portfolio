@@ -102,6 +102,8 @@ dist/                      The finished site, ready for any static host
 src/
   build.py                 Generates the site
   figma_home.py            Figma layers to homepage
+  strategy.py, strategy.json  Strategy section, until it is in Figma
+  lowercase.py             Lowercase style, and the names that keep capitals
   figma_case.py            Figma layers to case studies
   figma_sync.py            Homepage sync through the Figma REST API
   figma_export.js          Case-study export, run inside Figma

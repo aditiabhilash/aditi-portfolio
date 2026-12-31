@@ -114,6 +114,9 @@
 .featured-grid .featured{--cap:10px}.side,.side.cols-2{margin-top:0}
 .even-grid,.side.cols-2{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}
 .even-grid .project-card:nth-child(2){grid-column:1/-1;grid-row:1}
+/* Strategy: three equal cards, one under the other, in order. */
+.strategy .even-grid{grid-template-columns:minmax(0,1fr);gap:28px}.strategy .even-grid .project-card:nth-child(2){grid-row:auto}
+.strategy .even-grid .card-caption{font-size:19px;gap:12px}.strategy .even-grid .project-card .media{aspect-ratio:5/4}
 .card-caption{font-size:19px}.research .card-caption{font-size:18px}
 .side.cols-2 .card-caption{font-size:clamp(13.5px,3.9vw,18px);gap:4px}.even-grid .future .card-caption{font-size:clamp(14px,4vw,19px);gap:4px}
 .card-subtitle{margin-top:3px}
@@ -134,3 +137,9 @@
 .pub-note{display:block;margin-top:8px;font-size:15px}.pub-label{display:block}
 .extra{margin-top:20px;font-size:17px;line-height:1.4}
 }
+
+/* Headings: 90% of the sizes above, with the first letter's edge on the margin. */
+@media(max-width:760px){.home-body .home-section .display{margin-left:var(--edge);font-size:clamp(43px,14vw,106px)}}
+/* Six navigation items: one line on large phones, two even rows on small ones. */
+@media(min-width:481px) and (max-width:760px){.hero nav{font-size:2.5vw}}
+@media(max-width:480px){.hero nav{display:grid;grid-template-columns:repeat(3,auto)}.hero nav a{padding:8px 0}.hero nav a::after{inset:0 -3px}}

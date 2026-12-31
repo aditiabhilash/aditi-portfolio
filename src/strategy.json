@@ -1,0 +1,15 @@
+{
+  "title": "Strategy",
+  "background": "#B5BBAE",
+  "heading": "#171A15",
+  "period": "#596B45",
+  "label": "#171A15",
+  "secondary": "#353F2B",
+  "nav_width": 112,
+  "height": 900,
+  "cards": [
+    {"title": "mercor", "status": "in progress", "subtitle": "marketplace strategy", "background": "#171A15", "box": [56, 340, 416, 412], "wireframe": "#82966D"},
+    {"title": "airbnb", "status": "in progress", "subtitle": "product-led growth", "background": "#F1F2EC", "box": [512, 340, 416, 412], "wireframe": "#596B45"},
+    {"title": "sierra", "status": "in progress", "subtitle": "enterprise ai deployment", "background": "#353F2B", "box": [968, 340, 416, 412], "wireframe": "#B5BBAE"}
+  ]
+}

@@ -11,6 +11,11 @@
  const frame=ms=>{raf=0;const dt=last?Math.min((ms-last)/1000,.05):0;last=ms;for(const j of jobs)j(dt);if(jobs.size)raf=requestAnimationFrame(frame);else last=0};
  const run=(j,on)=>{on?jobs.add(j):jobs.delete(j);if(jobs.size&&!raf){last=0;raf=requestAnimationFrame(frame)}};
 
+ // Turning things in space, shared by the hero and the Strategy wireframes: x is right, y down, z toward the viewer.
+ const mul=(a,b)=>[0,1,2].flatMap(r=>[0,1,2].map(c=>a[r*3]*b[c]+a[r*3+1]*b[3+c]+a[r*3+2]*b[6+c]));
+ const rx=a=>[1,0,0,0,Math.cos(a),Math.sin(a),0,-Math.sin(a),Math.cos(a)],ry=a=>[Math.cos(a),0,Math.sin(a),0,1,0,-Math.sin(a),0,Math.cos(a)],rz=a=>[Math.cos(a),-Math.sin(a),0,Math.sin(a),Math.cos(a),0,0,0,1];
+ const unit=v=>{const l=Math.hypot(...v)||1;return v.map(q=>q/l)},cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+
  // ---- Hero. At rest it is the Figma drawing exactly, with its slow turn along the surface.
  // The cursor leans it, a drag rotates it, and it settles back to the design when left alone.
  // Each word beside it has its own form, drawn with the same lines: every point has a place in all four, and they blend.
@@ -26,9 +31,6 @@
 
   // The first set of lines are rings around a closed tube and the second run along it, so a point is (u along, v around).
   // x is right, y down, z toward the viewer. Points are worked out once; each frame only turns them.
-  const mul=(a,b)=>[0,1,2].flatMap(r=>[0,1,2].map(c=>a[r*3]*b[c]+a[r*3+1]*b[3+c]+a[r*3+2]*b[6+c]));
-  const rx=a=>[1,0,0,0,Math.cos(a),Math.sin(a),0,-Math.sin(a),Math.cos(a)],ry=a=>[Math.cos(a),0,Math.sin(a),0,1,0,-Math.sin(a),0,Math.cos(a)],rz=a=>[Math.cos(a),-Math.sin(a),0,Math.sin(a),Math.cos(a),0,0,0,1];
-  const unit=v=>{const l=Math.hypot(...v)||1;return v.map(q=>q/l)},cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
   // Product: one tube, woven through itself.
   const knot=u=>{const a=u*TAU;return [Math.sin(a)+2*Math.sin(2*a),Math.cos(a)-2*Math.cos(2*a),-Math.sin(3*a)*1.15]};
   const weave=(u,v)=>{const p=knot(u),q=knot(u+1e-4),T=unit(q.map((k,i)=>k-p[i])),N=unit(cross(T,[0,0,1])),B=cross(T,N),r=.6;return p.map((k,i)=>k+r*(N[i]*Math.cos(v*TAU)+B[i]*Math.sin(v*TAU)))};
@@ -188,9 +190,48 @@
   },true);
  }
 
+ // ---- Strategy: three sculptures, each a set of lines on a mathematical surface, drawn like the hero with one thin colour.
+ // Lines further away are drawn fainter, so the depth reads without shading. They only run while on screen.
+ const lines=(n,m,at)=>Array.from({length:n},(_,i)=>Array.from({length:m+1},(_,j)=>at(i/n,j/m)));
+ // mercor: one skin that forms two rings, set at right angles, and passes through itself where they meet.
+ const loop=u=>{const a=u*TAU,x=Math.sin(a),y=Math.sin(a)*Math.cos(a)*1.3,q=.62*Math.tanh(x*2.4);return [x*1.08,y*Math.cos(q),y*Math.sin(q)]};
+ const rings=(u,v)=>{const p=loop(u),q=loop(u+1e-3),T=unit(q.map((k,i)=>k-p[i])),N=unit(cross(T,[.2,.25,1])),B=cross(T,N),r=.13+.15*Math.sin(u*TAU)**2;return p.map((k,i)=>k+r*(N[i]*Math.cos(v*TAU)+B[i]*Math.sin(v*TAU)))};
+ // airbnb: a waisted surface with three soft lobes; its lengthwise lines wind up and unwind a little.
+ const waist=(h,v,t)=>{const a=v*TAU+h*(1.15+.3*Math.sin(t*.45)),r=Math.sqrt(.05+.62*h*h)*(1+.13*Math.cos(3*v*TAU));return [r*.95*Math.cos(a),h*.95,r*.95*Math.sin(a)]};
+ // sierra: five woven sheets, widest in the middle, held together by lines that run through all of them.
+ const sheet=(k,x,z,t)=>{const e=k-2,s=[.6,.84,1,.84,.6][k]*.8,a=e*.1+.07*Math.sin(t*.5+k*1.1),X=x*s,Z=z*s;return [X*Math.cos(a)-Z*Math.sin(a),e*.46+.035*Math.sin(t*.7+k*1.7)+.035*(x*x-z*z),X*Math.sin(a)+Z*Math.cos(a)]};
+ const sculptures={
+  mercor:{lines:[...lines(64,28,rings),...lines(12,128,(v,u)=>rings(u,v))],turn:t=>mul(rz(-.62),mul(ry(.35*Math.sin(t*.21)),rx(.5+t*.24)))},
+  airbnb:{at:t=>[...lines(25,72,(i,v)=>waist(i*25/24*2-1,v,t)),...lines(36,40,(v,h)=>waist(h*2-1,v,t))],turn:t=>mul(rz(.2),mul(rx(-.42),ry(t*.22)))},
+  sierra:{at:t=>[0,1,2,3,4].flatMap(k=>[0,1,2,3,4,5].flatMap(i=>{const q=i/2.5-1;return [Array.from({length:13},(_,j)=>sheet(k,q,j/6-1,t)),Array.from({length:13},(_,j)=>sheet(k,j/6-1,q,t))]}))
+   .concat([-1,0,1].flatMap(x=>[-1,0,1].map(z=>[0,1,2,3,4].map(k=>sheet(k,x,z,t))))),turn:t=>mul(rz(.12),mul(rx(-.3),ry(.5+t*.2)))}
+ };
+ $$('canvas.sculpture').forEach(canvas=>{
+  const form=sculptures[canvas.dataset.form],ctx=canvas.getContext('2d');if(!form)return;let t=0,seen=false;
+  const draw=()=>{
+   // Always 2x, like the hero, at the size it is shown: hairlines break into dots if the browser shrinks them for a summary.
+   const shown=parseFloat(getComputedStyle(canvas).scale)||1,size=Math.round(canvas.clientWidth*2*(shown<.95?Math.ceil(shown*20)/20:1));if(!size)return;if(canvas.width!==size)canvas.width=canvas.height=size;
+   const m=form.turn(t),k=size*.29,bands=[[],[],[],[]];
+   for(const line of form.lines||form.at(t)){
+    let px,py,pz,was=-1;
+    for(const [X,Y,Z] of line){
+     const x=(m[0]*X+m[1]*Y+m[2]*Z)*k,y=(m[3]*X+m[4]*Y+m[5]*Z)*k,z=m[6]*X+m[7]*Y+m[8]*Z;
+     if(px!==undefined){const b=Math.max(0,Math.min(3,Math.floor(((z+pz)/2+1.1)/2.2*4)));if(b!==was)bands[b].push(0,px,py);bands[b].push(1,x,y);was=b}
+     px=x;py=y;pz=z;
+    }
+   }
+   ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,size,size);ctx.translate(size/2,size/2);ctx.strokeStyle=canvas.dataset.color;ctx.lineWidth=Math.max(1.3,size/480);ctx.lineJoin='round';
+   bands.forEach((b,i)=>{ctx.globalAlpha=[.34,.52,.74,.95][i];ctx.beginPath();for(let j=0;j<b.length;j+=3)b[j]?ctx.lineTo(b[j+1],b[j+2]):ctx.moveTo(b[j+1],b[j+2]);ctx.stroke()});
+  };
+  const tick=dt=>{t+=dt;draw()},wake=()=>{if(calm.matches)t=0;draw();run(tick,seen&&!calm.matches)};
+  new IntersectionObserver(es=>{seen=es.at(-1).isIntersecting;wake()}).observe(canvas);new ResizeObserver(draw).observe(canvas);
+  canvas.addEventListener('fit',()=>calm.matches&&requestAnimationFrame(draw));
+  calm.addEventListener('change',wake);addEventListener('pagehide',()=>run(tick,false));addEventListener('pageshow',wake);
+ });
+
  // ---- Project cards: the artwork leans toward the cursor. Only transforms change; the clips keep playing at their own speed.
- const cards=$$('.project-card .media').map(media=>{
-  const img=$('img',media);let on=false,at=[0,0],x=0,y=0;
+ const cards=$$('.project-card .media').filter(m=>$('img,canvas',m)).map(media=>{
+  const img=$('img,canvas',media);let on=false,at=[0,0],x=0,y=0;
   const tick=dt=>{
    const r=media.getBoundingClientRect();
    x=ease(x,on?clamp((at[0]-r.left)/r.width*2-1,1):0,dt,7);y=ease(y,on?clamp((at[1]-r.top)/r.height*2-1,1):0,dt,7);
@@ -211,12 +252,13 @@
   let shown=null,touch=false;
   // Sizes and centres the artwork in whatever space the text leaves, so one rule serves every card shape.
   const fit=card=>{
-   const media=$('.media',card),img=$('img',media),free=media.clientHeight-$('.brief',card).offsetHeight,h=img.offsetHeight;
+   const media=$('.media',card),img=$('img,canvas',media);if(!img)return; // a plain card has no artwork to move
+   const free=media.clientHeight-$('.brief',card).offsetHeight,h=img.offsetHeight;
    media.style.setProperty('--fit',Math.max(.42,Math.min(.72,free/h*(media.clientWidth>media.clientHeight*1.3?1.1:1.3))).toFixed(3));media.style.setProperty('--lift',(free/2+3-img.offsetTop-h/2).toFixed(1)+'px');
   };
   const show=card=>{
    if(card===shown)return;shown=card;if(card)fit(card);
-   briefs.forEach(c=>{c.classList.toggle('open',c===card);$('.peek',c)?.setAttribute('aria-expanded',c===card)});
+   briefs.forEach(c=>{c.classList.toggle('open',c===card);$('.peek',c)?.setAttribute('aria-expanded',c===card);$('canvas',c)?.dispatchEvent(new Event('fit'))});
   };
   const inside=(card,e)=>{const r=$('.media',card).getBoundingClientRect();return e.clientX>=r.left&&e.clientX<=r.right&&e.clientY>=r.top&&e.clientY<=r.bottom};
   document.addEventListener('pointerdown',e=>{touch=e.pointerType!=='mouse'},{capture:true,passive:true});

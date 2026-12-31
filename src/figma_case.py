@@ -3,6 +3,7 @@
 Sizes, spacing, fonts, colours and words are the Figma values, untouched. From 1024px up the page is
 the Figma frame, scaled by --u (one Figma pixel). Below that, case.css stacks the same layers.
 """
+import lowercase
 import re
 from html import escape
 esc=lambda s:escape(str(s),quote=True)
@@ -34,7 +35,7 @@ class Case:
             out.append(f'<span style="{";".join(st)}">{part}</span>' if st else part)
         return ''.join(out)
     def text(s,n,cq=None):
-        name,t,fs=n['name'],n['characters'],n['fontSize'];col=paint(n);body=s.go(esc(t))
+        n=dict(n,characters=lowercase.case_text(n));name,t,fs=n['name'],n['characters'],n['fontSize'];col=paint(n);body=s.go(esc(t))
         if n.get('segments'):body=s.runs(n)
         link=(n.get('hyperlink') or {}).get('value','') or s.links.get(t.strip(),'')
         if link.startswith('https://'):body=f'<a href="{esc(link)}" target="_blank" rel="noopener noreferrer">{body}</a>'

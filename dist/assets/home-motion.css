@@ -6,6 +6,8 @@
 
 /* Project cards */
 .media.over{overflow:clip;overflow-clip-margin:1px}
+/* The Strategy wireframes are drawn by home.js in the same square the Product artwork uses. */
+.sculpture{position:absolute;top:3%;left:calc(50% - 47cqh);width:94cqh;height:94%}
 .project-card .media img{transition:scale .6s var(--out)}
 .project-card .hit{outline:none!important}
 .project-card:focus-visible .media{-webkit-mask:none!important;mask:none!important}
@@ -13,8 +15,8 @@
 /* Project cards: the artwork moves up and a summary rises from the bottom edge, in the card's own colour.
    Text sizes follow the card's size, so it fits every shape and the card never changes. home.js sets --fit and --lift. */
 .media:has(.brief){container-type:size}
-.project-card .media:has(.brief) img{transition:scale .36s var(--both),translate .36s var(--both)}
-.home-body .project-card.open .media:has(.brief) img{scale:var(--fit,.7);translate:0 var(--lift,-25%)}
+.project-card .media:has(.brief) :is(img,canvas){transition:scale .36s var(--both),translate .36s var(--both)}
+.home-body .project-card.open .media:has(.brief) :is(img,canvas){scale:var(--fit,.7);translate:0 var(--lift,-25%)}
 .open .media.over{overflow-clip-margin:0px}
 .brief{position:absolute;z-index:1;inset:auto 0 0;padding:0 clamp(12px,6.25cqw,28px) clamp(11px,6cqw,26px);background:inherit;color:var(--cream);translate:0 100%;visibility:hidden;pointer-events:none;transition:translate .36s var(--both),visibility 0s .36s}
 .open .brief{translate:none;visibility:visible;transition-delay:0s}

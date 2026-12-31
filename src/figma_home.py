@@ -5,11 +5,14 @@ from Figma. This file only decides what each layer *is*: a nav link, a card, a h
 Layers it does not recognise are still drawn, at their Figma position.
 """
 import cmath,copy,json,math,re
+import lowercase,strategy
 from html import escape
 from pathlib import Path
 SRC=Path(__file__).resolve().parent
 ARROWS='↗↓↑→←↘↙↖'
 MARGIN=56 # every section's outer edges line up here, whatever small offsets the design has
+HEADING=.9 # section headings are set a little smaller than in Figma; home.css does the same on phones
+BEARING={'p':.055,'s':.0309,'e':.0341,'r':.055,'a':.0295,'c':.0341} # blank space left of each heading's first letter (Inter 800, in em)
 esc=lambda s:escape(str(s),quote=True)
 num=lambda v:('%.3f'%v).rstrip('0').rstrip('.') if abs(v)>5e-4 else '0'
 
@@ -25,7 +28,7 @@ class Box:
     def __init__(s,n,o,z):
         b=n['absoluteBoundingBox'];s.n=n;s.id=n['id'];s.z=z;s.type=n['type'];s.text=n.get('characters','')
         s.x=b['x']-o['x'];s.y=b['y']-o['y'];s.w=b['width'];s.h=b['height'];s.cx=s.x+s.w/2;s.cy=s.y+s.h/2
-        s.size=n.get('style',{}).get('fontSize',0);s.pin=False
+        s.size=n.get('style',{}).get('fontSize',0);s.pin=False;s.hold=None
     def has(s,o):return s.x-1<=o.cx<=s.x+s.w+1 and s.y-1<=o.cy<=s.y+s.h+1
     @property
     def arrow(s):return s.type=='TEXT' and s.text.strip() in ARROWS and bool(s.text.strip())
@@ -40,16 +43,20 @@ class Page:
         s.css=[];s.desk=[];s.wires={};s.warn=[];s.unit='u'
     # ---- CSS for one layer
     def place(s,b,extra='',size=True,anchor=None,dx=0,dy=0):
-        u=s.unit;U=f'var(--{u})'
+        u=s.unit;U=f'var(--{u})';V='var(--v)' if u=='u' else U
         if u=='hu':
             a=anchor or ('left' if b.cx<360 else 'right' if b.cx>1250 else 'mid')
             if a=='left':pos=f'left:calc({num(b.x)}*var(--u))'
             elif a=='right':pos=f'right:calc({num(s.W-s.edge)}*var(--u) + {num(s.edge-b.x-b.w)}*{U})'
             else:pos=f'left:calc(50% + {num(b.x-s.W/2)}*{U})'
         elif b.pin:pos=f'right:calc({num(s.W-b.x-b.w)}*{U})'
-        else:pos=f'left:calc({num(b.x+dx)}*{U})'
-        r=f'{pos};top:calc({num(b.y+dy)}*{U});z-index:{b.z};'
-        if size:r+=f'width:calc({num(b.w)}*{U});height:calc({num(b.h)}*{U});'
+        else:
+            # Type and round things follow --v, the space across follows --u. "hold" is the part of a layer that keeps its
+            # place across the page when the two differ: the right edge of an arrow, the middle of a wireframe.
+            hold=b.hold*b.w if b.hold is not None else b.w if b.arrow or b.type=='ELLIPSE' else b.w/2 if b.type=='WIRE' else MARGIN-b.x if b.size>100 and b.x<MARGIN else 0
+            pos=f'left:calc({num(b.x+dx+hold)}*{U}'+(f' - {num(hold)}*{V})' if hold>0 else f' + {num(-hold)}*{V})' if hold else ')')
+        r=f'{pos};top:calc({num(b.y+dy)}*{V});z-index:{b.z};'
+        if size:r+=f'width:calc({num(b.w)}*{V if b.type in("ELLIPSE","WIRE") else U});height:calc({num(b.h)}*{V});'
         s.desk.append(f'.home-body [data-n="{b.id}"]{{position:absolute;{r}{extra}}}')
     def font(s,b):
         t=b.n['style'];fs=t['fontSize']
@@ -57,7 +64,7 @@ class Page:
         s.css.append(f'.home-body [data-n="{b.id}"]{{color:{paint(b.n) or "transparent"};font-weight:{t["fontWeight"]};letter-spacing:{num(t.get("letterSpacing",0)/fs)}em'
           +(f';opacity:{num(b.n["opacity"])}' if b.n.get('opacity',1)<1 else '')+'}')
         wrap=t.get('textAutoResize')!='WIDTH_AND_HEIGHT';al=t.get('textAlignHorizontal','LEFT').lower()
-        r=f'font-size:calc({num(fs)}*var(--{s.unit}));line-height:{num(t["lineHeightPx"]/fs)};white-space:{"pre-wrap" if wrap else "pre"};'
+        r=f'font-size:calc({num(fs)}*var(--{"v" if s.unit=="u" else s.unit}));line-height:{num(t["lineHeightPx"]/fs)};white-space:{"pre-wrap" if wrap else "pre"};'
         if wrap or al!='left':r+=f'width:calc({num(b.w)}*var(--{s.unit}));'
         # Figma ignores the tracking after a line's last letter; CSS counts it.
         if al in('center','right'):r+=f'text-align:{al};padding-right:{num(-t.get("letterSpacing",0)/fs)}em;'
@@ -85,7 +92,7 @@ class Page:
         if b.type=='LINE' or b.h==0 or b.w==0:
             t=b.n.get('strokeWeight',1);c=paint(b.n,'strokes')
             if not c:return ''
-            v=b.w==0;s.place(b,f'top:calc({num(b.y)}*var(--{s.unit}) - {num(t)}px);{"width" if v else "height"}:{num(t)}px;background:{c}')
+            v=b.w==0;s.place(b,f'top:calc({num(b.y)}*var(--{"v" if s.unit=="u" else s.unit}) - {num(t)}px);{"width" if v else "height"}:{num(t)}px;background:{c}')
             return f'<i class="{cls} rule" data-n="{b.id}"></i>'
         p=image(b.n)
         if b.type in('VECTOR','BOOLEAN_OPERATION','STAR','REGULAR_POLYGON'):
@@ -147,9 +154,9 @@ class Page:
             if e.type!='ELLIPSE':continue
             for a in L:
                 if a.arrow and e.has(a):
-                    L.remove(e);L.remove(a);t=e.n.get('strokeWeight',1);c=paint(e.n,'strokes') or paint(a.n)
+                    L.remove(e);L.remove(a);t=e.n.get('strokeWeight',1);c=paint(e.n,'strokes') or paint(a.n);v='v' if s.unit=='u' else s.unit
                     s.css.append(f'.home-body .{cls}{{border:{num(t)}px solid {c};--ring:{c}}}');s.place(e);f=s.font(a)
-                    s.desk.append(f'.home-body [data-n="{a.id}"]{{position:absolute;left:calc({num(a.x-e.x)}*var(--{s.unit}) - {num(t)}px);top:calc({num(a.y-e.y)}*var(--{s.unit}) - {num(t)}px);{f}}}')
+                    s.desk.append(f'.home-body [data-n="{a.id}"]{{position:absolute;left:calc({num(a.x-e.x)}*var(--{v}) - {num(t)}px);top:calc({num(a.y-e.y)}*var(--{v}) - {num(t)}px);{f}}}')
                     return f'<a href="{href}" class="{cls}" data-n="{e.id}" aria-label="{label}"><span data-n="{a.id}" aria-hidden="true">{go(esc(a.text))}</span></a>'
         return ''
     def link(s,t):
@@ -175,7 +182,9 @@ class Page:
         if paint(name.n)!=paint(inner.n) and name.z>inner.z:name,inner=inner,name
         btn=s.button(L,'scroll-arrow','#'+next(iter(ids),'main'),'Scroll to '+next(iter(ids),'content').title())
         h='<nav aria-label="Main navigation">'
-        for b in sorted(nav,key=lambda b:b.x):take(b);h+=f'<a href="#{key(b.text)}">'+s.txt(b,anchor='right')+'</a>'
+        nav.sort(key=lambda b:b.x);gap=min((b.x-a.x-a.w for a,b in zip(nav,nav[1:])),default=0) # a row with even gaps, whatever the words measure
+        if nav:s.desk.append(f'.home-body .hero nav{{position:absolute;z-index:{nav[0].z};right:calc({num(s.W-s.edge)}*var(--u));top:calc({num(nav[0].y)}*var(--hu));display:flex;gap:calc({num(gap)}*var(--hu))}}')
+        for b in nav:take(b);s.desk.append(f'.home-body [data-n="{b.id}"]{{position:relative;display:block;{s.font(b)}}}');h+=f'<a href="#{key(b.text)}"><span data-n="{b.id}">{s.words(b)}</span></a>'
         h+='</nav>'
         panel=max((b for b in L if b.type=='RECTANGLE' and not b.n.get('isMask') and paint(b.n)),key=lambda b:b.w*b.h,default=None)
         wire=next((b for b in L if b.type=='WIRE'),None);art=''
@@ -230,6 +239,9 @@ class Page:
                 fit={'FIT':'contain'}.get(image(c.n).get('scaleMode'),'cover')
                 alt=f'{title} — conceptual illustration'
                 img+=f'<img {s.src(image(c.n))} alt="{esc(alt)}" loading="lazy" style="left:{num((c.x-f.x)/f.w*100)}%;top:{num((c.y-f.y)/f.h*100)}%;width:{num(c.w/f.w*100)}%;height:{num(c.h/f.h*100)}%;object-fit:{fit}">'
+                # Card heights follow the window, so the artwork is sized from the card's height and keeps its shape and centre.
+                s.desk.append(f'.home-body [data-n="{f.id}"] img:nth-of-type({pics.index(c)+1}){{width:{num(c.w/f.h*100)}cqh!important;left:calc({num((c.cx-f.x)/f.w*100)}% - {num(c.w/f.h*50)}cqh)!important}}')
+            if f.n.get('wire'):img+=f'<canvas class="sculpture" data-form="{esc(f.n["wire"]["form"])}" data-color="{esc(f.n["wire"]["color"])}" aria-hidden="true"></canvas>'
             bid,brief=s.brief(title,slug,paint(f.n))
             s.place(f);s.css.append(f'.home-body [data-n="{f.id}"]{{background:{paint(f.n) or "transparent"};aspect-ratio:{num(f.w)}/{num(f.h)}}}')
             h=f'<div class="media{" over" if spill else ""}" data-n="{f.id}">{img}{brief}</div>'
@@ -247,15 +259,20 @@ class Page:
         if not k:return '',''
         d=s.briefs[k];i='brief-'+k;about=f' aria-describedby="{i}"'
         light=re.match(r'#[0-9a-f]{6}$',field or '') and sum(int(field[i:i+2],16)*w for i,w in((1,.3),(3,.59),(5,.11)))>140 # dark text on light cards
-        h=f'<div class="brief{" on-light" if light else ""}" id="{i}"><p>{esc(d["line"])}</p><ul class="skills" role="list">'+''.join(f'<li>{esc(x)}</li>' for x in d['skills'])+'</ul></div>'
+        h=f'<div class="brief{" on-light" if light else ""}" id="{i}"><p>{esc(d["line"])}</p>'+('<ul class="skills" role="list">'+''.join(f'<li>{esc(x)}</li>' for x in d['skills'])+'</ul>' if d.get('skills') else '')+'</div>'
         # A finished project's card is a link already. The others get an invisible control, so keyboards and touch can reach the summary.
         return about,h if slug else f'<button type="button" class="peek" aria-label="About {esc(title)}" aria-expanded="false"{about}></button>'+h
     def hit(s,x,y,w,h,k):
-        s.desk.append(f'.home-body .hit-{k}{{position:absolute;left:calc({num(x)}*var(--u));top:calc({num(y)}*var(--u));width:calc({num(w)}*var(--u));height:calc({num(h)}*var(--u))}}');return f'<span class="hit hit-{k}"></span>'
+        s.desk.append(f'.home-body .hit-{k}{{position:absolute;left:calc({num(x)}*var(--u));top:calc({num(y)}*var(--v));width:calc({num(w)}*var(--u));height:calc({num(h)}*var(--v))}}');return f'<span class="hit hit-{k}"></span>'
     def section(s,sec,sid):
         s.unit='u';L=s.leaves(sec);T=[b for b in L if b.type=='TEXT'];H=sec['absoluteBoundingBox']['height'];h=''
-        s.css.append(f'.home-body #{sid}{{background:{paint(sec) or "transparent"}}}');s.desk.append(f'.home-body #{sid} .wrap{{height:calc({num(H)}*var(--u))}}')
+        s.css.append(f'.home-body #{sid}{{background:{paint(sec) or "transparent"}}}');s.desk.append(f'.home-body #{sid} .wrap{{height:calc({num(H)}*var(--v))}}')
         lab=next((b for b in T if re.match(r'\d\d\s*/',b.text)),None);big=max(T,key=lambda b:b.size,default=None)
+        if big and big.size>100: # the first letter's edge, not its box, sits on the page margin
+            edge=BEARING.get(big.text[:1],.04);big.n=copy.deepcopy(big.n);big.size*=HEADING;big.x=MARGIN-edge*big.size;s.css.append(f'.home-body [data-n="{big.id}"]{{--edge:{num(-edge)}em}}')
+            for t in [big.n['style'],*(big.n.get('styleOverrideTable') or {}).values()]:
+                for k in('fontSize','lineHeightPx','letterSpacing'):
+                    if k in t:t[k]*=HEADING
         for b,tag,c in((lab,'div','section-label'),(big,'h2','display')):
             if b in L:L.remove(b);h+=s.txt(b,tag,c)
         top=s.button(L,'top-arrow','#top','Back to top')
@@ -292,7 +309,9 @@ class Page:
             w=next((b for b in L if b.type=='WIRE'),None);h3=max(intro,key=lambda t:t.size,default=None)
             h+='<div class="about-copy">'+''.join(s.txt(t,'h3' if t is h3 and len(intro)>1 else 'p') for t in intro)+'</div>'
             if w:L.remove(w);h+=s.wire(w,sid);s.css.append(f'.home-body #{sid} .wireframe{{aspect-ratio:{num(w.w)}/{num(w.h)}}}')
-            row=[t for r in s.rows for t in r.kids];names=[t for t in after if t in row];head=[t for t in after if t not in row]
+            row=[t for r in s.rows for t in r.kids];names=[t for t in after if t in row];xs=[t.x for t in names]
+            for t in names:t.hold=(t.x-min(xs))/((max(xs)-min(xs)) or 1) # the row still ends on the right margin
+            head=[t for t in after if t not in row]
             if after:h+=''.join(s.shape(r) for r in rules)+f'<div class="experience" style="--rule:{paint(rules[0].n,"strokes")}">'+''.join(s.txt(t) for t in head)+'<div>'+''.join(s.txt(t,'strong') for t in sorted(names,key=lambda t:t.x))+'</div></div>'
             for b in intro+after+(rules if after else []):L.remove(b)
         h+=top+s.rest(L)
@@ -307,6 +326,9 @@ class Page:
         top=s.hero(secs[0],ids);main=''.join(s.section(n,i) for i,n in ids.items());fh=secs[0]['absoluteBoundingBox']['height']
         css=(f'/* Generated from Figma by src/build.py. Do not edit: change the design in Figma and sync. */\n'
           f'.home-body{{--u:calc(min(100vw,{num(s.W/.9)}px)/{num(s.W)})}}\n@media(min-width:761px){{.home-body{{--hu:min(var(--u),calc(max(100svh,560px)/{num(fh)}))}}}}\n'
+          # Below the hero: --u spaces the page across. --v is for type, card heights and vertical space, and shrinks when the
+          # window is shorter than a section, down to a readable minimum. When there is room the two are equal, as in Figma.
+          f'@media(min-width:761px){{.home-body{{--v:min(var(--u),calc(max(100svh,600px)/{num(fh)}))}}}}\n'
           +'\n'.join(s.css)+'\n@media(min-width:761px){\n'+'\n'.join(s.desk)+'\n}\n')
         return top+f'<main id="main">{main}</main>',css,'// Generated from Figma by src/build.py.\nwindow.WIREFRAMES='+json.dumps(s.wires,separators=(',',':'))+';\n'
 
@@ -399,4 +421,4 @@ def wireframe(b,warn):
 
 def render(contact,cases):
     J=lambda f:json.loads((SRC/f).read_text(encoding='utf-8'))
-    p=Page(J('figma.json'),J('figma-links.json'),J('figma-assets.json'),contact,cases,J('interests.json'),J('briefs.json'));return (*p.render(),list(dict.fromkeys(p.warn)))
+    p=Page(lowercase.homepage(strategy.add(J('figma.json'))),J('figma-links.json'),J('figma-assets.json'),contact,cases,J('interests.json'),J('briefs.json'));return (*p.render(),list(dict.fromkeys(p.warn)))
