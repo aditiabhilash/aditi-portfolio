@@ -12,6 +12,3 @@ venv/
 .vscode/
 .idea/
 .claude/
-
-# Design references, kept on this computer only
-references/

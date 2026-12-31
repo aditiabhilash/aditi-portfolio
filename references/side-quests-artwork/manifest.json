@@ -1,0 +1,19 @@
+{
+  "cities": [
+    {"slug":"bengaluru","file":"Glasshouse Lalbagh.jpg","author":"Swathi ural","license":"CC BY-SA 4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","subject":"Lalbagh glasshouse"},
+    {"slug":"chicago","file":"Chicago River and downtown skyline at night (49768092838).jpg","author":"Matt Kieffer","license":"CC BY-SA 2.0","license_url":"https://creativecommons.org/licenses/by-sa/2.0/","subject":"Chicago River at night"},
+    {"slug":"orlando","file":"CinderellaCastle-0910.jpg","author":"Loadmaster (David R. Tribble)","license":"CC BY-SA 3.0","license_url":"https://creativecommons.org/licenses/by-sa/3.0/","subject":"Cinderella Castle at night"},
+    {"slug":"atlanta","file":"Ponce City Market, ATL.jpg","author":"JJonahJackalope","license":"CC BY-SA 4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","subject":"Ponce City Market"},
+    {"slug":"boston","file":"Acorn Street, Beacon Hill, Boston.jpg","author":"R Boed","license":"CC BY 2.0","license_url":"https://creativecommons.org/licenses/by/2.0/","subject":"Acorn Street, Beacon Hill"}
+  ],
+  "albums": [
+    {"slug":"requiem","title":"Requiem","artist":"keshi","spotify_id":"5DfKDonIvNlxlzA4ORIOFm"},
+    {"slug":"life-of-a-don","title":"Life of a DON","artist":"Don Toliver","spotify_id":"5jV74gyNk85DPEXuL9rfOt"},
+    {"slug":"take-care","title":"Take Care","artist":"Drake","spotify_id":"0NGwRz0semIXUCSxR0uffa"},
+    {"slug":"pnd2","title":"PARTYNEXTDOOR TWO","artist":"PARTYNEXTDOOR","spotify_id":"1xwhNJCfTwuRia7Cpo7IbJ"},
+    {"slug":"for-all-the-dogs","title":"For All The Dogs","artist":"Drake","spotify_id":"4czdORdCWP9umpbhFXK2fW"},
+    {"slug":"private-blizzard","title":"Private Blizzard","artist":"Dhruv","spotify_id":"2QjELGScW9xUk3I2eu7nze"},
+    {"slug":"blonde","title":"Blonde","artist":"Frank Ocean","spotify_id":"3mH6qwIy9crq0I9YQbOuDf"},
+    {"slug":"wasteland","title":"WASTELAND","artist":"Brent Faiyaz","spotify_id":"0PHMNbcgHfzSUALlfk7wGg"}
+  ]
+}

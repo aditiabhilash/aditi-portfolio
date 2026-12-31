@@ -1,0 +1,111 @@
+{
+  "caption": "little moments, usually over an iced latte. occasionally behind the espresso machine.",
+  "defaultFilter": "contrast(0.91) sepia(0.11)",
+  "photos": [
+    {
+      "file": "coffee-photos/01-golden-gate-bridge.webp",
+      "alt": "golden gate bridge",
+      "brightness": 1.23,
+      "saturation": 0.86,
+      "rotateDegrees": 0
+    },
+    {
+      "file": "coffee-photos/02-coffee-and-flowers.webp",
+      "alt": "coffee and flowers",
+      "brightness": 1.3,
+      "saturation": 0.86,
+      "rotateDegrees": 0
+    },
+    {
+      "file": "coffee-photos/03-coffee-with-a-friend.webp",
+      "alt": "coffee with a friend",
+      "brightness": 1.18,
+      "saturation": 0.91,
+      "rotateDegrees": 0
+    },
+    {
+      "file": "coffee-photos/04-qreate-coffee.webp",
+      "alt": "qreate coffee",
+      "brightness": 1.02,
+      "saturation": 0.82,
+      "rotateDegrees": 0
+    },
+    {
+      "file": "coffee-photos/05-coffee-at-sunset.webp",
+      "alt": "coffee at sunset",
+      "brightness": 1.0,
+      "saturation": 0.9,
+      "rotateDegrees": 90
+    },
+    {
+      "file": "coffee-photos/06-a-quiet-matcha.webp",
+      "alt": "a quiet matcha",
+      "brightness": 1.04,
+      "saturation": 0.82,
+      "rotateDegrees": 0
+    },
+    {
+      "file": "coffee-photos/07-coffee-by-the-city-window.webp",
+      "alt": "coffee by the city window",
+      "brightness": 1.08,
+      "saturation": 0.86,
+      "rotateDegrees": 0
+    },
+    {
+      "file": "coffee-photos/08-a-smile-across-the-caf.webp",
+      "alt": "a smile across the caf\u00e9",
+      "brightness": 1.09,
+      "saturation": 0.87,
+      "rotateDegrees": 0
+    },
+    {
+      "file": "coffee-photos/09-coffee-beneath-red-neon.webp",
+      "alt": "coffee beneath red neon",
+      "brightness": 1.03,
+      "saturation": 0.86,
+      "rotateDegrees": 0
+    },
+    {
+      "file": "coffee-photos/10-three-coffees-at-tatte.webp",
+      "alt": "three coffees at tatte",
+      "brightness": 1.02,
+      "saturation": 0.87,
+      "rotateDegrees": 0
+    },
+    {
+      "file": "coffee-photos/11-tadaima-matcha.webp",
+      "alt": "tadaima matcha",
+      "brightness": 1.12,
+      "saturation": 0.83,
+      "rotateDegrees": 0
+    },
+    {
+      "file": "coffee-photos/12-coffee-with-a-skyline.webp",
+      "alt": "coffee with a skyline",
+      "brightness": 0.99,
+      "saturation": 0.78,
+      "rotateDegrees": 0
+    },
+    {
+      "file": "coffee-photos/13-an-afternoon-at-caf-thuma.webp",
+      "alt": "an afternoon at caf\u00e9 thuma",
+      "brightness": 1.14,
+      "saturation": 0.81,
+      "rotateDegrees": 0
+    },
+    {
+      "file": "coffee-photos/14-coffee-at-the-wooden-counter.webp",
+      "alt": "coffee at the wooden counter",
+      "brightness": 1.02,
+      "saturation": 0.87,
+      "rotateDegrees": 0
+    },
+    {
+      "file": "coffee-photos/15-the-chai-box.webp",
+      "alt": "the chai box",
+      "brightness": 1.05,
+      "saturation": 0.8,
+      "rotateDegrees": 0
+    }
+  ]
+}
