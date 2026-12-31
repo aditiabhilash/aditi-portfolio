@@ -1,7 +1,7 @@
 from pathlib import Path
 from html import escape as E
 import hashlib,json,re
-import figma_case,figma_home
+import figma_case,figma_home,side_quests
 ROOT=Path(__file__).resolve().parents[1];D=ROOT/'dist'
 A=D/'assets'
 cases={
@@ -20,7 +20,7 @@ def e(v):return E(str(v),quote=True)
 # Runs before first paint: hidden-until-revealed styles apply only if scripts work and motion is welcome.
 HEAD='''<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver'in window)document.documentElement.classList.add('motion');
 addEventListener('pagereveal',e=>{if(!e.viewTransition||!e.viewTransition.types)return;const c=u=>u.includes('/case-studies/'),f=(window.navigation&&navigation.activation&&navigation.activation.from||{}).url||'';e.viewTransition.types.add(c(location.pathname)&&!c(f)?'open':'close')})</script><script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>'''
-HOME_JS='''<script src="/assets/wireframe-data.js" defer></script><script src="/assets/home.js" defer onerror="document.documentElement.classList.remove('motion')"></script>'''
+HOME_JS='''<script src="/assets/wireframe-data.js" defer></script><script src="/assets/about-morph.js" defer></script><script src="/assets/home.js" defer onerror="document.documentElement.classList.remove('motion')"></script>'''
 def stamp(page):
  # Version each stylesheet and script by content, so browsers never show an old copy after a rebuild.
  return re.sub(r'(href|src)="/assets/([\w-]+\.(?:css|js))"',lambda m:f'{m[1]}="/assets/{m[2]}?v={hashlib.sha1((A/m[2]).read_bytes()).hexdigest()[:8]}"',page)
@@ -50,4 +50,8 @@ for slug,(title,subtitle,asset,category) in cases.items():
   sections.append(f'<section id="s{ix}" class="case-section {"is-dark" if dark else ""} {"case-intro" if ix==0 else ""}" style="background:{bg}"><div class="case-wrap" style="--p:{pad};--g:{gap}">{html}</div></section>')
  directory=D/'case-studies'/slug;directory.mkdir(parents=True,exist_ok=True)
  (directory/'index.html').write_text(stamp(base(title+' — Aditi Abhilash',toc(names)+'<main id="main">'+''.join(sections)+'</main>',subtitle,True)))
-print('Built homepage and',len(cases),'case studies')
+# The personal page. See src/side_quests.py and src/side-quests.json.
+body,notes=side_quests.page();(D/'side-quests').mkdir(exist_ok=True)
+(D/'side-quests/index.html').write_text(stamp(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="aditi abhilash — records, postcards and coffee."><title>side quests — Aditi Abhilash</title>{HEAD}<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/motion.css"><link rel="stylesheet" href="/assets/side-quests.css"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><script src="/assets/side-quests.js" defer></script></head><body class="side-body"><a class="skip" href="#main">skip to content</a>{body}</body></html>'''),encoding='utf-8')
+for note in notes:print('  note:',note)
+print('Built homepage,',len(cases),'case studies and side quests')

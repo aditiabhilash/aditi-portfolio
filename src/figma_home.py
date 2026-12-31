@@ -308,7 +308,8 @@ class Page:
             y=rules[0].y if rules else 1e9;intro=[t for t in words if t.y<y];after=[t for t in words if t.y>=y]
             w=next((b for b in L if b.type=='WIRE'),None);h3=max(intro,key=lambda t:t.size,default=None)
             h+='<div class="about-copy">'+''.join(s.txt(t,'h3' if t is h3 and len(intro)>1 else 'p') for t in intro)+'</div>'
-            if w:L.remove(w);h+=s.wire(w,sid);s.css.append(f'.home-body #{sid} .wireframe{{aspect-ratio:{num(w.w)}/{num(w.h)}}}')
+            if w: # the wireframe is also the way in to /side-quests/; the link takes its place in the layout, with its name under the drawing
+                L.remove(w);at=f' data-n="{w.id}"';h+=f'<a class="side-door"{at} href="/side-quests/">'+s.wire(w,sid).replace(at,'')+'<span class="door-sign"><span class="door-name">beyond the résumé</span> <span class="door-arrow" aria-hidden="true">'+go('↗')+'</span></span><span class="door-note">music · coffee · little moments</span></a>';s.css.append(f'.home-body #{sid} .wireframe{{aspect-ratio:{num(w.w)}/{num(w.h)}}}')
             row=[t for r in s.rows for t in r.kids];names=[t for t in after if t in row];xs=[t.x for t in names]
             for t in names:t.hold=(t.x-min(xs))/((max(xs)-min(xs)) or 1) # the row still ends on the right margin
             head=[t for t in after if t not in row]
@@ -421,4 +422,4 @@ def wireframe(b,warn):
 
 def render(contact,cases):
     J=lambda f:json.loads((SRC/f).read_text(encoding='utf-8'))
-    p=Page(lowercase.homepage(strategy.add(J('figma.json'))),J('figma-links.json'),J('figma-assets.json'),contact,cases,J('interests.json'),J('briefs.json'));return (*p.render(),list(dict.fromkeys(p.warn)))
+    p=Page(lowercase.homepage(strategy.add(J('figma.json')),J('wording.json')['text']),J('figma-links.json'),J('figma-assets.json'),contact,cases,J('interests.json'),J('briefs.json'));return (*p.render(),list(dict.fromkeys(p.warn)))

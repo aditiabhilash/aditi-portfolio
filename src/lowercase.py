@@ -17,9 +17,10 @@ def label(t):return t==t.upper() and bool(re.search('[A-Z]{2}',t))
 def case_text(n):
     return lower(n['characters']) if n['name'] in('Project title','Section heading') or label(n['characters']) else n['characters']
 
-def homepage(snap):
-    snap=copy.deepcopy(snap)
+def homepage(snap,wording=()):
+    snap=copy.deepcopy(snap);newer={w['figma']:w['site'] for w in wording}
     def walk(n):
+        if n['type']=='TEXT':n['characters']=newer.get(n['characters'],n['characters'])
         if n['type']=='TEXT' and 'Aditi' not in n['characters']:
             t=n['characters'].lower();m=re.match(r'(\d\d)\s*/\s*(.+)$',t)
             n['characters']=f'{m[1]} / {"about me" if m[2]=="about" else m[2]}' if m else t

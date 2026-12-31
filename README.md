@@ -80,10 +80,10 @@ Requires Python 3.9 or later. There is nothing to install.
 ```sh
 git clone https://github.com/aditiabhilash/aditi-portfolio.git
 cd aditi-portfolio
-python3 -m http.server 8000 --directory dist --bind 127.0.0.1
+python3 src/preview.py
 ```
 
-Open <http://localhost:8000>. After changing the generator, layer data or links, run `python3 src/build.py` and refresh.
+Open <http://127.0.0.1:8001>. After changing the generator, layer data or links, run `python3 src/build.py` and refresh.
 
 ## Project structure
 
@@ -91,14 +91,16 @@ Open <http://localhost:8000>. After changing the generator, layer data or links,
 dist/                      The finished site, ready for any static host
   index.html               Homepage (generated)
   case-studies/            Case-study pages (generated)
+  side-quests/             Personal page (generated)
   assets/
     figma.css              Homepage layout (generated)
     wireframe-data.js      Homepage curves (generated)
     home.css, case.css     Smaller layouts and shared styles
     motion.css, site.js    Shared interactions
-    home-motion.css, home.js  Homepage interactions
+    home-motion.css, home.js, about-morph.js  Homepage interactions
     cases/                 Case-study layer data and images
-    home/, fonts/          Homepage media and fonts
+    side-quests.css, .js   The personal page
+    home/, side-quests/, fonts/  Media and fonts
 src/
   build.py                 Generates the site
   figma_home.py            Figma layers to homepage
@@ -112,6 +114,9 @@ src/
   contact.json             Contact links
   interests.json           Text behind the three hero words
   briefs.json              Summaries on the project cards
+  preview.py               Local preview server
+  wording.json             Homepage text newer than the Figma file
+  side_quests.py, side-quests.json  The personal page: albums, postcards, photo settings and note
 ```
 
 Files marked as generated are overwritten on every build.

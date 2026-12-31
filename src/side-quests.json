@@ -1,0 +1,48 @@
+{
+  "_albums": "Only add covers you have permission to publish: put a square picture in dist/assets/side-quests/albums/ named after the id, such as take-care.webp, and rebuild. Until then a plain sleeve in the tone below is shown.",
+  "albums": [
+    {"id": "take-care", "title": "take care", "artist": "drake", "tone": "#645445", "link": "https://open.spotify.com/album/0NGwRz0semIXUCSxR0uffa"},
+    {"id": "partynextdoor-two", "title": "partynextdoor two", "artist": "partynextdoor", "tone": "#6e503e", "link": "https://open.spotify.com/album/1xwhNJCfTwuRia7Cpo7IbJ"},
+    {"id": "life-of-a-don", "title": "life of a don", "artist": "don toliver", "tone": "#6d604d", "link": "https://open.spotify.com/album/5jV74gyNk85DPEXuL9rfOt"},
+    {"id": "requiem", "title": "requiem", "artist": "keshi", "tone": "#685856", "link": "https://open.spotify.com/album/5DfKDonIvNlxlzA4ORIOFm"},
+    {"id": "for-all-the-dogs", "title": "for all the dogs", "artist": "drake", "tone": "#34332e", "link": "https://open.spotify.com/album/4czdORdCWP9umpbhFXK2fW"},
+    {"id": "private-blizzard", "title": "private blizzard", "artist": "dhruv", "tone": "#68777a", "link": "https://open.spotify.com/album/2QjELGScW9xUk3I2eu7nze"},
+    {"id": "blonde", "title": "blonde", "artist": "frank ocean", "tone": "#6c755b", "link": "https://open.spotify.com/album/3mH6qwIy9crq0I9YQbOuDf"},
+    {"id": "wasteland", "title": "wasteland", "artist": "brent faiyaz", "tone": "#4a4841", "link": "https://open.spotify.com/album/0PHMNbcgHfzSUALlfk7wGg"}
+  ],
+  "_postcards": "Photos: put a landscape picture in dist/assets/side-quests/postcards/ named after the id, such as chicago.webp, and rebuild. confirm_dates only prints a reminder when building; remove it once the years are checked.",
+  "postcards": [
+    {"id": "bengaluru", "city": "bengaluru, india", "years": "2005–2008", "caption": "where it all began.", "alt": "the glasshouse at lalbagh botanical garden behind a fountain", "tone": "#877759", "confirm_dates": true, "credit": {"subject": "lalbagh glasshouse", "author": "Swathi ural", "source": "https://commons.wikimedia.org/wiki/File:Glasshouse_Lalbagh.jpg", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"}},
+    {"id": "chicago", "city": "chicago, il.", "years": "2008–2009", "caption": "a childhood home i've gotten to rediscover.", "alt": "the chicago river and downtown towers at night", "tone": "#828d8a", "confirm_dates": true, "credit": {"subject": "chicago river at night", "author": "Matt Kieffer", "source": "https://commons.wikimedia.org/wiki/File:Chicago_River_and_downtown_skyline_at_night_%2849768092838%29.jpg", "license": "CC BY-SA 2.0", "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"}},
+    {"id": "orlando", "city": "orlando, fl.", "years": "2009–2023", "caption": "where i grew up, somewhere between palm trees and disney fireworks.", "alt": "cinderella castle lit up at night", "tone": "#a98c82", "confirm_dates": true, "credit": {"subject": "cinderella castle at night", "author": "Loadmaster (David R. Tribble)", "source": "https://commons.wikimedia.org/wiki/File:CinderellaCastle-0910.jpg", "license": "CC BY-SA 3.0", "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"}},
+    {"id": "atlanta", "city": "atlanta, ga.", "years": "2023–present", "caption": "came for college, stayed for the people.", "alt": "ponce city market", "tone": "#8b9274", "credit": {"subject": "ponce city market", "author": "JJonahJackalope", "source": "https://commons.wikimedia.org/wiki/File:Ponce_City_Market%2C_ATL.jpg", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"}},
+    {"id": "boston", "city": "boston, ma.", "years": "2025", "caption": "learning to survive a real winter.", "alt": "acorn street, a cobbled lane in beacon hill", "tone": "#927865", "credit": {"subject": "acorn street, beacon hill", "author": "R Boed", "source": "https://commons.wikimedia.org/wiki/File:Acorn_Street%2C_Beacon_Hill%2C_Boston.jpg", "license": "CC BY 2.0", "license_url": "https://creativecommons.org/licenses/by/2.0/"}},
+    {"id": "bay-area", "city": "bay area, ca.", "years": "2026", "caption": "a little change of scenery, 3,000 miles from home.", "alt": "the golden gate bridge under a cloudy sky, with a flag in front", "tone": "#778366"}
+  ],
+  "coffee": {
+    "filter": "contrast(0.91) sepia(0.11)",
+    "photos": [
+      {"file": "01-golden-gate-bridge.webp", "place": "equator coffee · san francisco", "memory": "coffee with a golden gate view.", "alt": "golden gate bridge", "brightness": 1.23, "saturation": 0.86, "rotate": 0},
+      {"file": "02-coffee-and-flowers.webp", "place": "shoji · san francisco", "memory": "one of many coffee dates with my cali roommates.", "alt": "coffee and flowers", "brightness": 1.3, "saturation": 0.86, "rotate": 0},
+      {"file": "03-coffee-with-a-friend.webp", "place": "schaf shop · atlanta", "memory": "pre-finals fuel with yoojin.", "alt": "coffee with a friend", "brightness": 1.18, "saturation": 0.91, "rotate": 0},
+      {"file": "04-qreate-coffee.webp", "place": "qreate coffee · orlando", "memory": "thanksgiving break with my sister.", "alt": "qreate coffee", "brightness": 1.02, "saturation": 0.82, "rotate": 0},
+      {"file": "05-coffee-at-sunset.webp", "place": "crucial coffee · st. augustine", "memory": "christmas coffee with my sister.", "alt": "coffee at sunset", "brightness": 1.0, "saturation": 0.9, "rotate": 90},
+      {"file": "06-a-quiet-matcha.webp", "place": "qishr coffee house · san jose", "memory": "a little break from optimus.", "alt": "a quiet matcha", "brightness": 1.04, "saturation": 0.82, "rotate": 0},
+      {"file": "07-coffee-by-the-city-window.webp", "place": "10000 coffee · new york", "memory": "a little escape to the city.", "alt": "coffee by the city window", "brightness": 1.08, "saturation": 0.86, "rotate": 0},
+      {"file": "08-a-smile-across-the-caf.webp", "place": "café seesaw · suwanee", "memory": "catching up with an old high school friend.", "alt": "a smile across the café", "brightness": 1.09, "saturation": 0.87, "rotate": 0},
+      {"file": "09-coffee-beneath-red-neon.webp", "place": "san francisco coffee · atlanta", "memory": "the start of senior year.", "alt": "coffee beneath red neon", "brightness": 1.03, "saturation": 0.86, "rotate": 0},
+      {"file": "10-three-coffees-at-tatte.webp", "place": "tatte · boston", "memory": "a boston non-negotiable.", "alt": "three coffees at tatte", "brightness": 1.02, "saturation": 0.87, "rotate": 0},
+      {"file": "11-tadaima-matcha.webp", "place": "tadaima · san francisco", "memory": "a little catch-up over coffee in sf.", "alt": "tadaima matcha", "brightness": 1.12, "saturation": 0.83, "rotate": 0},
+      {"file": "12-coffee-with-a-skyline.webp", "place": "starbucks · atlanta", "memory": "another finals season with yoojin.", "alt": "coffee with a skyline", "brightness": 0.99, "saturation": 0.78, "rotate": 0},
+      {"file": "13-an-afternoon-at-caf-thuma.webp", "place": "café thuma · soho", "memory": "a coffee break in soho.", "alt": "an afternoon at café thuma", "brightness": 1.14, "saturation": 0.81, "rotate": 0},
+      {"file": "14-coffee-at-the-wooden-counter.webp", "place": "maman · new york", "memory": "a weekend away from boston to visit rishita.", "alt": "coffee at the wooden counter", "brightness": 1.02, "saturation": 0.87, "rotate": 0},
+      {"file": "15-the-chai-box.webp", "place": "the chai box · atlanta", "memory": "a very necessary debrief.", "alt": "the chai box", "brightness": 1.05, "saturation": 0.8, "rotate": 0}
+    ]
+  },
+  "note": [
+    "i have a soft spot for little coffee shops, long dinners with friends, and songs that remind me of specific moments in my life.",
+    "usually at the gym, looking for a new place to eat, or capturing my days on my digi cam.",
+    "a few little things that make me, me."
+  ],
+  "signature": "aditi"
+}
